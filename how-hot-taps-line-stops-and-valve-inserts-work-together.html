@@ -18,15 +18,53 @@
 .comparison-body h3 {margin: 1.5rem 0 .5rem;}
 .comparison-footer {padding: 2rem 0; border-top: 1px solid var(--line);}
 </style>
+<style>
+.site-header.comparison-nav {position:relative}
+.comparison-hero {
+  position:relative;
+  isolation:isolate;
+  overflow:hidden;
+  padding:clamp(42px,7vw,86px) 0 clamp(36px,6vw,72px);
+  background:#0a1119;
+}
+.comparison-hero-photo {
+  position:absolute;
+  inset:0 0 0 auto;
+  z-index:-2;
+  width:72%;
+  height:100%;
+  object-fit:cover;
+  object-position:center 71%;
+}
+.comparison-hero::before {
+  position:absolute;
+  inset:0;
+  z-index:-1;
+  content:"";
+  background:linear-gradient(90deg,#0a1119 20%,rgba(10,17,25,.95) 41%,rgba(10,17,25,.24) 83%),
+             linear-gradient(0deg,rgba(10,17,25,.42),transparent 60%);
+}
+.comparison-hero h1 {max-width:700px;font-size:clamp(2.15rem,5.25vw,4.5rem)}
+.comparison-hero p {max-width:580px;color:#e2edf7}
+.comparison-hero .eyebrow {color:#8bccff}
+.comparison-photo {max-width:600px;margin:18px 0 28px}
+.comparison-photo img {display:block;width:auto;max-width:100%;height:auto;max-height:430px;object-fit:contain;border-radius:10px}
+.comparison-photo figcaption {margin-top:8px;color:#c1cbd7;line-height:1.55}
+@media(max-width:700px) {
+  .comparison-hero-photo {width:100%;object-position:center 72%}
+  .comparison-hero::before {background:linear-gradient(0deg,rgba(10,17,25,.98),rgba(10,17,25,.84) 67%,rgba(10,17,25,.56))}
+}
+</style>
 </head>
 <body>
-<header class="site-header">
+<header class="site-header comparison-nav">
   <a class="brand" href="index.html" aria-label="Under Pressure USA home"><img src="assets/images/logo.png" alt="Under Pressure USA"></a>
   <nav aria-label="Main navigation"><a href="index.html">Home</a><a href="learn.html">Learn</a><a class="shop-nav" href="shop.html">Shop</a></nav>
 </header>
 <main>
 <article>
   <header class="comparison-hero">
+    <img src="assets/images/Field-photos/line-stop-jobsite.webp" width="1536" height="1152" alt="Water utility jobsite with line-stop equipment and a water tower in the background." class="comparison-hero-photo" fetchpriority="high">
     <div class="container">
       <p class="eyebrow blue">Knowledge Center / Field Operations</p>
       <h1>How Hot Taps, Line Stops, and Valve Inserts Work Together</h1>
@@ -42,11 +80,14 @@
       <h3>The hot tap gives the crew access</h3>
       <p>A <a href="hot-tapping-water-mains.html">hot tap</a> creates an opening while the main is under pressure. On another job, that opening might become a branch connection. Here, it gives the line-stop equipment a way into the main.</p>
 
-      <h3>The line stop isolates the work</h3>
+      <figure class="comparison-photo"><img src="assets/images/Field-photos/hot-tap-operator.webp" width="1536" height="1152" alt="Crew member beside tapping equipment connected to an exposed pipe." loading="lazy" decoding="async"><figcaption>Hot tapping equipment gives the crew a way into the pressurized main. The opening can later be used for line-stop equipment or for a new branch.</figcaption></figure>
+<h3>The line stop isolates the work</h3>
       <p>A <a href="line-stopping-water-mains.html">line stop</a> uses a stopping head to temporarily block flow at a selected point. If water can feed the repair from both ends, the utility needs an isolation point on each feed. That could mean two line stops, or a line stop paired with an existing valve that holds. Where needed and feasible, a bypass can keep customers supplied around the isolated section. Once the work is complete, the stopping equipment comes out.</p>
 
-      <h3>A valve insert can make the next shutdown smaller</h3>
+      <figure class="comparison-photo"><img src="assets/images/line-stopping/folding-head.webp" width="900" height="1200" alt="Open folding line stop head with two hinged sections." loading="lazy" decoding="async"><figcaption>An open folding head. This is the part that seals inside the main for temporary isolation.</figcaption></figure>
+<h3>A valve insert can make the next shutdown smaller</h3>
       <p>If the same area is difficult to isolate every time, the utility can look at adding a <a href="valve-inserts.html">valve insert</a>. The sleeve and operating valve stay in the main and give operators another shutoff point. A valve near the junction could let them isolate one street on a future repair, provided the other isolation points hold and the network layout supports it. The utility can plan that improvement separately from the immediate repair.</p>
+<figure class="comparison-photo"><img src="assets/images/Field-photos/valve-insert-sleeve-hero.webp" width="1152" height="648" alt="Crew working beside a red valve-insertion sleeve on an exposed main." loading="lazy" decoding="async"><figcaption>A valve-insertion sleeve on an existing main. It houses the operating valve that stays after the installation equipment comes off.</figcaption></figure>
     </section>
     <section class="comparison-copy">
       <h2>Start with the shutdown map</h2>

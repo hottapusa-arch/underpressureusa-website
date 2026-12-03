@@ -1,0 +1,120 @@
+#!/usr/bin/env python3
+"""Run from any directory with Python 3 and lxml to refresh Knowledge Center search.
+
+Add published articles to sitemap.xml as usual, then run this script before
+uploading. It refreshes the local index and adds the search assets to new pages.
+"""
+import json
+from pathlib import Path
+import re
+from urllib.parse import urlsplit
+import xml.etree.ElementTree as ET
+
+from lxml import html
+
+ROOT = Path(__file__).resolve().parents[1]
+SITE = "underpressureusa.us"
+EXCLUDED = {"/", "/learn", "/shop", "/partner"}
+ALIASES = {
+    "/folding-line-stop-head-setup": [
+        "cheater plate", "cheaters", "back plate", "backplate", "folding head setup",
+        "line stop cup", "folding head cup",
+    ],
+    "/why-a-line-stop-head-can-pass-water": [
+        "bleed by", "bleedby", "bleeding by", "leak by", "leakby", "passing water",
+        "line stop leak", "line stop head leaking",
+    ],
+    "/line-stop-head-types": ["pivot head", "folding head", "line stop head type"],
+    "/line-stops": ["line stop", "linestop", "line stopping", "pipeline isolation"],
+    "/hot-tapping-water-mains": ["hot tap", "hottap", "wet tap", "wet tapping", "live tap"],
+    "/valve-inserts": ["valve insert", "insertion valve", "insert valve", "valve insertion"],
+    "/measure-pipe-outside-diameter": ["pipe od", "outside diameter", "od tape", "pi tape"],
+    "/hot-tap-cutter-types": ["hot tap bit", "annular cutter", "hole saw", "tapping cutter"],
+    "/troubleshooting-water-main-fitting-leaks": ["leak sleeve", "sleeve leak", "fitting leak"],
+    "/anatomy-of-a-stainless-steel-tapping-sleeve": ["throat gasket", "sleeve seal"],
+    "/testing-a-pccp-tapping-sleeve": ["pccp sleeve test", "test pressure versus line pressure"],
+    "/temporary-water-bypass-systems": ["temporary bypass", "bypass piping", "bypass line"],
+    "/temporary-water-storage-and-hydropneumatic-trailers": [
+        "temporary water storage", "water tank trailer", "hydropneumatic trailer",
+    ],
+    "/sewer-lift-stations": ["lift station", "sewage pump station"],
+    "/sewer-force-mains": ["force main", "sewer pressure main"],
+    "/tapping-sleeve-manufacturers": ["jcm", "smith blair", "tapping sleeve brands"],
+}
+ASSETS = (
+    '<link rel="stylesheet" href="/assets/knowledge-search.css" data-knowledge-search>\n'
+    '<script defer src="/assets/knowledge-search.js"></script>\n'
+)
+
+
+def clean(value):
+    return " ".join(value.split())
+
+
+def read_page(path):
+    return html.fromstring(path.read_text(encoding="utf-8"))
+
+
+def make_record(url, doc):
+    headline = clean(doc.xpath("string(//main//h1[1])"))
+    main = doc.find(".//main")
+    if not headline or main is None or doc.xpath(
+        '//meta[translate(@name,"ABCDEFGHIJKLMNOPQRSTUVWXYZ","abcdefghijklmnopqrstuvwxyz")="robots" and contains(@content,"noindex")]'
+    ):
+        return None
+
+    for node in main.xpath(
+        './/script | .//style | .//header | .//footer | .//nav | '
+        './/*[contains(concat(" ",normalize-space(@class)," ")," upusa-related-reading ")]'
+    ):
+        node.drop_tree()
+
+    desc = clean(doc.xpath('string(//meta[@name="description"]/@content)'))
+    if not desc:
+        desc = clean(main.xpath("string(.//p[1])"))[:180]
+    headings = clean(" ".join(node.text_content() for node in main.xpath(".//h2 | .//h3")))
+    body = clean(" ".join(main.itertext()))
+    return {"url": url, "title": headline, "description": desc, "headings": headings,
+            "body": body, "aliases": ALIASES.get(url, [])}
+
+
+def install_assets(path):
+    original = path.read_bytes()
+    if b'data-knowledge-search' in original:
+        return
+    match = re.search(br"</head\s*>", original, re.IGNORECASE)
+    if not match:
+        raise ValueError(f"No closing head tag in {path}")
+    newline = "\r\n" if b"\r\n" in original else "\n"
+    addition = newline + ASSETS.replace("\n", newline)
+    path.write_bytes(original[:match.start()] + addition.encode() + original[match.start():])
+
+
+def build():
+    records = []
+    pages = {ROOT / "index.html", ROOT / "learn.html"}
+    urls = {
+        parsed.path
+        for node in ET.parse(ROOT / "sitemap.xml").findall(".//{*}loc")
+        if node.text and (parsed := urlsplit(node.text.strip())).hostname == SITE
+    }
+    for url in sorted(urls - EXCLUDED):
+        path = ROOT / (url.lstrip("/").removesuffix(".html") + ".html")
+        if not path.is_file():
+            continue
+        doc = read_page(path)
+        record = make_record(url, doc)
+        if record:
+            records.append(record)
+            pages.add(path)
+
+    for path in sorted(pages):
+        install_assets(path)
+    output = ROOT / "assets/knowledge-search-index.json"
+    output.write_text(json.dumps(records, ensure_ascii=False, separators=(",", ":")) + "\n",
+                      encoding="utf-8")
+    print(f"Indexed {len(records)} pages and enabled search on {len(pages)} pages.")
+
+
+if __name__ == "__main__":
+    build()

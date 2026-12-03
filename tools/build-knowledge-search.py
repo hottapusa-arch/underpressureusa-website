@@ -18,7 +18,8 @@ EXCLUDED = {"/", "/learn", "/shop", "/partner"}
 ALIASES = {
     "/why-tapping-sleeves-leak-during-a-tap": ["tapping sleeve leaks during a tap", "sleeve alignment ring"],
     "/what-a-hot-tap-coupon-can-tell-you": ["hot tap coupon", "spring ring", "recovered coupon"],
-    "/pressure-equalization-water-mains": ["pressure equalization", "equal pressure on both sides", "jumper hose"],
+    "/pressure-equalization-water-mains": ["pressure equalization", "jumper hose"],
+    "/line-stop-completion-plug": ["completion plug", "line stop completion plug", "line stop fitting closure"],
     "/fire-hydrant-repair": ["fire hydrant repair", "hydrant replacement", "repair or replace a hydrant"],
     "/water-pressure-surges": ["surge pressure", "surge pressures", "pressure surge investigation"],
     "/water-main-breaks-and-repairs": ["water main break", "broken water main"],

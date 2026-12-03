@@ -16,6 +16,7 @@ ROOT = Path(__file__).resolve().parents[1]
 SITE = "underpressureusa.us"
 EXCLUDED = {"/", "/learn", "/shop", "/partner"}
 ALIASES = {
+    "/single-double-line-stop-or-bypass": ["one line stop", "two line stops", "single line stop", "double line stop", "line stop bypass"],
     "/why-tapping-sleeves-leak-during-a-tap": ["tapping sleeve leaks during a tap", "sleeve alignment ring"],
     "/what-a-hot-tap-coupon-can-tell-you": ["hot tap coupon", "spring ring", "recovered coupon"],
     "/pressure-equalization-water-mains": ["pressure equalization", "jumper hose"],

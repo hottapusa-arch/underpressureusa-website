@@ -75,7 +75,13 @@
     return element;
   }
 
-  function searchInterface(prefix) {
+  function trackSearchEvent(event, surface) {
+    if (typeof window.gtag === "function") {
+      window.gtag("event", event, { search_surface: surface });
+    }
+  }
+
+  function searchInterface(prefix, surface) {
     const region = make("div", "ks-search");
     const form = make("form", "ks-form");
     form.setAttribute("role", "search");
@@ -102,12 +108,23 @@
 
     let timer;
     let revision = 0;
+    let lastTrackedQuery = "";
+
+    // Use the query locally to avoid duplicate counts. Only the surface is sent.
+    function trackCompletedSearch(query, hasResults) {
+      const normalizedQuery = phrase(query);
+      if (normalizedQuery === lastTrackedQuery) return;
+      lastTrackedQuery = normalizedQuery;
+      trackSearchEvent("kc_search", surface);
+      if (!hasResults) trackSearchEvent("kc_search_no_results", surface);
+    }
 
     async function run(focusResult, request) {
       const query = field.value.trim();
       results.replaceChildren();
       results.hidden = true;
       if (!words(query).some((word) => !stopWords.has(word))) {
+        if (!query) lastTrackedQuery = "";
         status.textContent = query ? "Try a topic or equipment name." : "";
         return;
       }
@@ -116,6 +133,7 @@
         const records = await getIndex();
         if (request !== revision) return;
         const matches = rank(records, query);
+        if (focusResult) trackCompletedSearch(query, matches.length > 0);
         const visible = matches.slice(0, 12);
         const list = document.createDocumentFragment();
 
@@ -123,6 +141,14 @@
           const item = make("li");
           const link = make("a", "ks-result");
           link.href = record.url;
+          function trackClick() {
+            trackCompletedSearch(query, true);
+            trackSearchEvent("kc_search_result_click", surface);
+          }
+          link.addEventListener("click", trackClick);
+          link.addEventListener("auxclick", (event) => {
+            if (event.button === 1) trackClick();
+          });
           link.append(make("strong", "", record.title));
           if (record.description) link.append(make("span", "", record.description));
           item.append(link);
@@ -161,7 +187,7 @@
 
   const hero = document.querySelector(".learn-hero .container");
   if (hero) {
-    const inline = searchInterface("ks-inline");
+    const inline = searchInterface("ks-inline", "knowledge_center");
     const topicsLink = hero.querySelector('a[href="#topics"]');
     hero.insertBefore(inline.region, topicsLink);
   }
@@ -188,7 +214,7 @@
   close.type = "button";
   close.setAttribute("aria-label", "Close search");
   top.append(heading, close);
-  const modal = searchInterface("ks-modal");
+  const modal = searchInterface("ks-modal", "header");
   dialog.append(top, modal.region);
   document.body.append(dialog);
   nav.classList.add("ks-nav");

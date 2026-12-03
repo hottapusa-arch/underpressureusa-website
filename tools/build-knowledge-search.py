@@ -37,6 +37,7 @@ ALIASES = {
     "/temporary-water-storage-and-hydropneumatic-trailers": [
         "temporary water storage", "water tank trailer", "hydropneumatic trailer",
     ],
+    "/fire-hydrant-pressure": ["fire hydrant pressure", "hydrant psi", "fire hydrant water pressure"],
     "/sewer-lift-stations": ["lift station", "sewage pump station"],
     "/sewer-force-mains": ["force main", "sewer pressure main"],
     "/tapping-sleeve-manufacturers": ["jcm", "smith blair", "tapping sleeve brands"],

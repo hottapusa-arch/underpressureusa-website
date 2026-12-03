@@ -16,6 +16,9 @@ ROOT = Path(__file__).resolve().parents[1]
 SITE = "underpressureusa.us"
 EXCLUDED = {"/", "/learn", "/shop", "/partner"}
 ALIASES = {
+    "/water-pressure-surges": ["surge pressure", "surge pressures", "pressure surge investigation"],
+    "/water-main-breaks-and-repairs": ["water main break", "broken water main"],
+    "/fire-hydrant-flow-test-report": ["fire hydrant flow test report", "hydrant flow test report"],
     "/folding-line-stop-head-setup": [
         "cheater plate", "cheaters", "back plate", "backplate", "folding head setup",
         "line stop cup", "folding head cup",

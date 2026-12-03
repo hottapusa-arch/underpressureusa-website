@@ -16,6 +16,9 @@ ROOT = Path(__file__).resolve().parents[1]
 SITE = "underpressureusa.us"
 EXCLUDED = {"/", "/learn", "/shop", "/partner"}
 ALIASES = {
+    "/why-tapping-sleeves-leak-during-a-tap": ["tapping sleeve leaks during a tap", "sleeve alignment ring"],
+    "/what-a-hot-tap-coupon-can-tell-you": ["hot tap coupon", "spring ring", "recovered coupon"],
+    "/pressure-equalization-water-mains": ["pressure equalization", "equal pressure on both sides", "jumper hose"],
     "/fire-hydrant-repair": ["fire hydrant repair", "hydrant replacement", "repair or replace a hydrant"],
     "/water-pressure-surges": ["surge pressure", "surge pressures", "pressure surge investigation"],
     "/water-main-breaks-and-repairs": ["water main break", "broken water main"],

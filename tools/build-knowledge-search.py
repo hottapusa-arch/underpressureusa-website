@@ -16,6 +16,17 @@ ROOT = Path(__file__).resolve().parents[1]
 SITE = "underpressureusa.us"
 EXCLUDED = {"/", "/learn", "/shop", "/partner"}
 ALIASES = {
+    "/utility-career-paths": ["utility careers", "water and sewer jobs", "utility construction career path"],
+    "/get-hired-underground-utility-laborer": ["pipe crew jobs", "utility helper", "entry-level utility construction"],
+    "/how-to-become-a-utility-pipelayer": ["pipe layer", "pipelayer training", "pipe crew advancement"],
+    "/how-to-become-a-utility-crew-lead": ["leadman", "lead hand", "lead worker"],
+    "/how-to-become-a-utility-foreman": ["pipe foreman", "pipeline foreman", "utility crew supervisor"],
+    "/how-to-become-a-utility-superintendent": ["utility construction superintendent", "pipeline superintendent", "foreman to superintendent"],
+    "/water-main-valve-box-access": ["valve box", "valve key won’t reach", "operating nut", "valve box alignment"],
+    "/insertion-valve-handover": ["insertion valve handover", "valve insert closeout"],
+    "/when-a-hot-tap-coupon-is-not-recovered": ["missing hot tap coupon", "lost tapping coupon"],
+    "/hot-tap-cutter-and-valve-clearance": ["hot tap cutter clearance", "hot tap machine travel"],
+    "/hot-tap-location-field-checks": ["hot tap location", "where to put a hot tap"],
     "/valve-insert-location-field-checks": ["valve insert location", "insertion valve location", "valve insertion site checks"],
     "/single-double-line-stop-or-bypass": ["one line stop", "two line stops", "single line stop", "double line stop", "line stop bypass"],
     "/why-tapping-sleeves-leak-during-a-tap": ["tapping sleeve leaks during a tap", "sleeve alignment ring"],

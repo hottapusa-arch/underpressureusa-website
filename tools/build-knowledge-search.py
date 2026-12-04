@@ -16,6 +16,11 @@ ROOT = Path(__file__).resolve().parents[1]
 SITE = "underpressureusa.us"
 EXCLUDED = {"/", "/learn", "/shop", "/partner"}
 ALIASES = {
+    "/how-to-work-in-water-distribution": ["distribution operator", "hydrant maintenance jobs", "water utility technician"],
+    "/how-to-work-in-wastewater-collection": ["sewer maintenance jobs", "collection system operator", "wastewater collections trainee"],
+    "/how-to-become-a-cctv-sewer-technician": ["sewer camera operator", "CCTV sewer inspection jobs", "camera truck technician"],
+    "/how-to-become-a-water-meter-technician": ["meter technician jobs", "water meter installer", "municipal meter services"],
+    "/how-to-become-an-underground-utility-locator": ["utility locator jobs", "811 locator", "water sewer locator trainee"],
     "/field-to-utility-estimating": ["utility estimator", "takeoff technician", "estimating trainee", "field to office"],
     "/crew-lead-to-utility-foreman": ["leadman to foreman", "utility foreman promotion", "first time supervisor"],
     "/superintendent-to-utility-project-manager": ["superintendent to PM", "utility construction project manager", "assistant project manager"],

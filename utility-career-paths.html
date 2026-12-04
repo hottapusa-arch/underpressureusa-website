@@ -49,6 +49,17 @@
     </section>
   </main>
   <footer class="topic-footer"><div class="container"><p><a href="/learn">Knowledge Center</a> · <a href="/">Home</a></p><small>© 2026 Under Pressure USA</small></div></footer>
+<script>
+  document.querySelector('.topic-main article').addEventListener('click', (event) => {
+    const link = event.target.closest('li a[href]');
+    if (!link || link.origin !== window.location.origin || typeof window.gtag !== 'function') return;
+
+    window.gtag('event', 'career_guide_click', {
+      guide_path: link.pathname
+    });
+  });
+</script>
 </body>
 </html>
+
 

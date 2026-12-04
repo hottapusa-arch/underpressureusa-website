@@ -26,6 +26,24 @@
 
 <link rel="stylesheet" href="/assets/knowledge-search.css" data-knowledge-search>
 <script defer src="/assets/knowledge-search.js"></script>
+<style>
+  .topic-hero .topic-hero-with-photo {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 480px);
+    align-items: center;
+    gap: clamp(1.5rem, 5vw, 4rem);
+  }
+  .topic-hero-with-photo img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 12px;
+  }
+  @media (max-width: 800px) {
+    .topic-hero .topic-hero-with-photo { grid-template-columns: 1fr; }
+    .topic-hero-with-photo img { width: min(100%, 480px); }
+  }
+</style>
 </head>
 <body>
   <header class="site-header">
@@ -34,9 +52,11 @@
   </header>
   <main>
     <section class="topic-hero">
-      <div class="container">
-        <p class="eyebrow blue">Knowledge Center</p>
-        <h1>Utility Career Paths</h1><p>Career ideas for underground utility construction and public water and wastewater work. These are ways to get started or make your next move. What works depends on the employer, the opening, and the experience you bring.</p><a href="/learn" class="topic-back">← Knowledge Center</a></div></section>
+      <div class="container topic-hero-with-photo">
+      <div><p class="eyebrow blue">Knowledge Center</p>
+        <h1>Utility Career Paths</h1><p>Career ideas for underground utility construction and public water and wastewater work. These are ways to get started or make your next move. What works depends on the employer, the opening, and the experience you bring.</p><a href="/learn" class="topic-back">← Knowledge Center</a></div>
+      <img src="/assets/images/utility-crew-jobsite-planning.webp" width="900" height="675" alt="Utility crew gathered beside a residential excavation" decoding="async">
+    </div></section>
     <section class="topic-main">
       <div class="container" style="max-width:860px">
         <article>
@@ -61,5 +81,6 @@
 </script>
 </body>
 </html>
+
 
 

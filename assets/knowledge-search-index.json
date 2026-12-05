@@ -1846,5 +1846,79 @@
       "trench soil",
       "competent person"
     ]
+  },
+  {
+    "url": "/underground-boring-for-utility-crossings",
+    "title": "Underground Boring for Utility Crossings",
+    "description": "What crews mean by “bore it,” and what changes when the pipe goes under a road instead of through an open trench.",
+    "headings": "Directional drilling and auger boring What can change the plan? Ask what comes out the other side",
+    "body": "You’re running a line down one side of a road and the tie-in is on the other. Somebody looks at the traffic and says, “We’ll bore it.” That tells you the plan is to cross without opening a trench across the whole road. The next question is what kind of bore the job calls for. Horizontal directional drilling, or HDD, uses a steerable pilot bore. The path can be enlarged as needed before the product pipe is pulled back. It’s a method you’ll hear about on utility crossings where the route has to follow a planned path below grade. The drill needs room to set up, and the pipe may need room to be staged on the other side. The job also has to account for drilling fluid and what happens if it shows up somewhere unexpected. With conventional auger boring, a rotating auger removes soil while a casing is advanced from a launch pit. Think about the pit, the casing alignment, and where the machine will be recovered. When the drawings say jack and bore, read the detail for the actual method and casing requirements. The words alone don’t tell you what the finished crossing looks like. Existing utilities are a big part of the decision. A mark on the pavement helps identify a route at the surface. The crossing plan needs reliable location and depth information where the new bore could come near existing facilities. Follow the applicable locating and exposure requirements. Get the crossing points sorted out before the bore starts, when there is still time to adjust the plan. Soil, groundwater, required grade, and available room on both ends all matter. Getting a pressure line across a road and holding grade on a gravity sewer are different jobs. A crossing also needs to land where the next crew can make the connection. A successful bore that comes out behind an obstruction can leave you with another excavation problem. Is the bore installing the product pipe directly, or is it installing a casing for a carrier pipe? Where do the tie-ins land? How will the crew verify the installed alignment? Those are good questions at the plan review. Once the machine is on site, the answers start costing time.",
+    "aliases": [
+      "boring",
+      "directional boring",
+      "hdd",
+      "horizontal directional drilling",
+      "auger boring",
+      "jack and bore",
+      "pilot bore",
+      "trenchless",
+      "road crossing"
+    ]
+  },
+  {
+    "url": "/traffic-control-devices-on-utility-jobs",
+    "title": "Traffic Control Devices on Utility Jobs",
+    "description": "What signs, cones, drums, barricades, and arrow boards do on a water or sewer job.",
+    "headings": "Each device has a job Follow the plan for that street Check the setup as the work moves",
+    "body": "The crew is looking at the hole. A driver coming around the corner is looking for a way through. A traffic control setup has to make sense to that driver well before they get to the work. The same goes for somebody walking down the sidewalk who suddenly finds a trench, a hose, or a closed crossing. Advance warning signs tell people what they’re approaching. Cones and drums help show the path they’re expected to follow. Barricades can mark a closure or identify where people are meant to stop or stay out, depending on the device and the plan. An arrow board communicates a prescribed direction or caution in the situations where the plan calls for it. A device can be in plain view and still send the wrong message if it doesn’t match the rest of the setup. Flaggers are part of certain operations, including some jobs where opposing traffic takes turns using a single lane. Think about how a driver knows when to stop, when to move, and where to go next. A parked truck or spool that blocks the view can change what the driver sees, even when the devices are where they were originally placed. Device choice and layout depend on the approved traffic control plan and the road authority’s requirements. Speed, visibility, curves, intersections, driveways, and pedestrians affect the setup. A layout you remember from a residential water service may be wrong for a similar repair on a busier road. If the drawing and the street don’t agree, get the discrepancy resolved with the person responsible for traffic control. A special word about sidewalks. A sign telling people a sidewalk is closed is only part of the job. The plan needs to say where pedestrians go and how the route stays usable, including for people using mobility devices. Look at the whole trip, including the point where people have to cross or turn. A crew may shift the excavation, bring in another truck, or run a hose across an area that was clear an hour ago. Look at the setup again when that happens. Ask what the driver or pedestrian sees first and whether the next move is clear. That’s the view that matters to the person trying to get past you.",
+    "aliases": [
+      "traffic control",
+      "mot",
+      "maintenance of traffic",
+      "work zone",
+      "cones",
+      "drums",
+      "barricades",
+      "arrow board",
+      "flagger",
+      "lane closure"
+    ]
+  },
+  {
+    "url": "/pumps-we-use-in-excavations",
+    "title": "Pumps We Use in Excavations",
+    "description": "How submersible, trash, and diaphragm pumps fit different jobs in a utility excavation.",
+    "headings": "Submersible pumps Trash pumps Diaphragm pumps Read the job as well as the nameplate",
+    "body": "You get to the hole and somebody says, “Bring a pump.” Before you start pulling hose off the truck, look at the water. Is it mostly clear? Is there sand moving with it? Does water keep coming in after the level drops? The pump that clears rainwater out of a low spot can have a rough day on a muddy hole that keeps filling. A submersible unit works down in the water and sends the discharge up the hose. That can be handy when the available space above the hole is tight or the low spot is well below grade. Choose a unit rated for the water and solids it will see. An electric pump also brings power and cord requirements that need to be accounted for at the job. A portable centrifugal trash pump is a common sight when a crew needs to move a fair amount of dirty water. The pump sits outside the water and draws through a suction hose. Check the model’s priming requirements, suction limits, and solids rating. The word “trash” on the side doesn’t tell you how it will handle every rock, rag, or pile of clay in the bottom. A diaphragm pump moves water in pulses. Some models fit muddy or intermittent inflow where moving a big volume fast is less important than dealing with the material coming in. Compare the specific unit’s capacity and solids limits. A small diaphragm pump can make sense for one hole and fall behind on the next one. The advertised maximum flow won’t tell you what comes out the end of a long hose that climbs out of the excavation. Elevation and hose losses affect what the pump delivers. Then there’s the question of how fast water is coming back in. If the level keeps rising while the pump is running, look at the source, the intake, and the discharge setup before assuming the answer is another pump of the same size. Know where the water is allowed to go before you start. Getting it out of the hole is only half the job.",
+    "aliases": [
+      "excavation pump",
+      "trash pump",
+      "submersible pump",
+      "diaphragm pump",
+      "sump pump",
+      "mud pump",
+      "dewatering pump",
+      "pump selection",
+      "discharge head"
+    ]
+  },
+  {
+    "url": "/dewatering-a-utility-excavation",
+    "title": "Dewatering a Utility Excavation",
+    "description": "How to tell what’s filling the hole and why the source matters more than how many pumps are on the truck.",
+    "headings": "Start with the source The discharge is part of the job Plan for the pump to stop",
+    "body": "You pump the hole down, turn around for five minutes, and the water is halfway back up the pipe. That’s the point to figure out where it’s coming from. Rain sitting in a low spot, groundwater feeding through the soil, and water from a main that’s still leaking give you three different jobs. Rain and runoff can collect in the cut or keep entering from the surface. Look at what drains toward the hole. A leaking main or service may need the utility to control the source. Groundwater can seep in steadily through the bottom or sides. On a planned job with sustained groundwater, the project may call for a designed system such as wellpoints to lower the water level around the excavation. An open sump collects water after it reaches a low point in the hole. Watch what the water carries. Sand or fines coming with the flow can be a sign that material is moving. A lower water level can look like progress while the ground around the excavation is changing. Report those changes to the competent person so the excavation and protective measures can be evaluated. Follow the project and applicable local requirements for where the water can go and what treatment it needs. The nearest storm drain may be the closest place to put a hose, but you still need an approved discharge location. Think about sediment, possible contamination, and where the water will travel once it leaves the hose. If you send it somewhere that drains back toward the cut, you may be pumping the same water twice. Think about what happens if an intake clogs, a hose gets pinched, power goes down, or inflow increases. Who’s watching the water and what’s the response if levels rise? OSHA addresses employee exposure to water accumulation and calls for the competent person to monitor water removal equipment and operations when that equipment is used to control or prevent accumulation. A dry spot at one end of the excavation is a moment in time. What matters is whether the plan can keep up as conditions change and where the crew still needs to work.",
+    "aliases": [
+      "dewatering",
+      "trench dewatering",
+      "water in excavation",
+      "groundwater",
+      "seepage",
+      "sump pumping",
+      "wellpoints",
+      "runoff",
+      "sediment",
+      "discharge"
+    ]
   }
 ]

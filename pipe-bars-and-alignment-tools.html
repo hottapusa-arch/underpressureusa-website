@@ -19,9 +19,20 @@
 .tools-guide p{margin:0 0 1em}
 .tools-guide a,.tools-hero a{text-decoration:underline;text-underline-offset:.16em}
 .tools-guide aside{border-top:1px solid #69737b;margin-top:2.2rem;padding-top:.2rem}
+/* Keep the navigation in flow above the article title. */
+body.tools-guide-page > .site-header {
+  position: relative;
+  inset: auto;
+  background: #080e14;
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+}
+body.tools-guide-page .tools-hero-copy {
+  padding-block: clamp(26px, 5vw, 64px);
+}
 </style>
 </head>
-<body>
+<body class="tools-guide-page">
 <header class="site-header">
   <a class="brand" href="index.html" aria-label="Under Pressure USA home"><img src="assets/images/logo.png" alt="Under Pressure USA logo"></a>
   <nav aria-label="Main navigation"><a href="index.html">Home</a><a href="learn.html">Learn</a><a class="shop-nav" href="shop.html">Shop</a></nav>

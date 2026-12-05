@@ -1920,5 +1920,57 @@
       "sediment",
       "discharge"
     ]
+  },
+  {
+    "url": "/potholing-existing-utilities",
+    "title": "Potholing Existing Utilities",
+    "description": "What paint marks can tell you, what a test hole confirms, and how a verified crossing can change the bore plan.",
+    "headings": "What a test hole tells you A road crossing that moves on paper first Make the information usable",
+    "body": "The paint is down, the bore crew is coming, and everybody can see where the existing line is supposed to cross. Then somebody asks how deep it is. If the answer is “it should be about four feet,” you still have a question to answer before the bore gets there. Potholing, sometimes called daylighting, means exposing a utility at a specific location so you can see what’s actually there. Paint gives you a reference at the surface. Records give you a place to start. A test hole at the right spot gives you something you can measure and tie back to the crossing plan. As excavation approaches an estimated utility location, OSHA requires its exact location to be determined by safe and acceptable means. Use the exposure method permitted by the utility owner and applicable requirements. Vacuum excavation is one method crews may use when approved. A depth by itself can be misleading. Was it measured from pavement, the bottom of a ditch, or a point that will be cut down later? Did you measure to the top of the utility or to a different point? Write down the reference and what you measured. If the depth gets passed from the locator to the foreman to the drill operator, the field note should still mean the same thing. Picture a crew setting up to bore a new water service across a road. The drawing shows an existing line running parallel to the curb. The test hole at the planned crossing finds that line where expected horizontally, but shallower than the profile shows. Now the crew has a decision to take back to the person responsible for the bore plan. Can the planned path still meet the required clearance, or does the crossing need to change? The value of the test hole is that you find out before the drill head gets there. Say the crew exposes the facility twenty feet away because that spot is easier to access. That still tells you something. It may tell you very little about the depth right where the bore crosses, especially if the old line bends or changes grade between the two points. Record where the exposure was made and ask whether it answers the question at the conflict. Photograph and document what was exposed, where you found it, and what still needs to be verified. If you can’t find the facility where the marks say it should be, keep that on the list as an unresolved conflict. The most useful thing you can hand the next crew is a location and elevation they can tie to their plan, along with a clear record of what you actually saw.",
+    "aliases": [
+      "potholing",
+      "test hole",
+      "daylighting",
+      "utility exposure",
+      "vacuum excavation",
+      "hydro excavation",
+      "soft dig",
+      "verify utility depth",
+      "bore crossing"
+    ]
+  },
+  {
+    "url": "/working-around-unmarked-or-abandoned-utilities",
+    "title": "Working Around Unmarked or Abandoned Utilities",
+    "description": "What to do when the bucket exposes a line that nobody expected, and why appearance alone won’t tell you its status.",
+    "headings": "Old, unmarked, and abandoned are different things The line that turns toward the building Give the next crew a better record",
+    "body": "The bucket comes up and there’s a line across the trench that wasn’t in the plan. Somebody says it looks old. Somebody else says there used to be a building there. Both may be right. You still need to find out what you’ve uncovered before the work around it continues. An unmarked line is one you didn’t have marked where you found it. That might be a live utility, a private service, an empty casing, or a facility that really was taken out of service. An old-looking line can still be feeding somebody. A line shown as abandoned in one record may have a connection or a segment that needs to be checked. Metal, plastic, color, rust, and the direction it runs are clues to pass along. None establishes the service status on its own. Stop work in the affected area, keep the crew and equipment clear of the line, and follow the site’s notification procedure. Get the responsible utility owner or operator involved as appropriate. Avoid guessing at identity by moving, opening, or cutting it. If a strike or release is suspected, follow the emergency plan and let responders and the utility determine the safe response. Picture a crew replacing a water service at a parcel that used to have two buildings. The newer service is on the plan and marked. During excavation, a second line shows up and turns toward the older side of the property. The first guess is that it served the building that came down. Then somebody points out the property still has an occupied shop on that side. The question changes from “How do we get this out of the way?” to “Who owns it and what could still be on it?” That’s a good time to send a location, a photo taken from a safe position, and a description of the line and the direction it runs. The operator can put that next to the records and decide what additional verification is needed. If the line does turn out to be out of service, get the disposition confirmed through the project before removing or working around it. Write down what was found and how its status was resolved. If the plan changed, show where. A note that just says “old pipe in trench” leaves everybody with the same questions on the next callout. A verified location, known owner or status, and a clear record of what the project did with it can save the next crew from having the same conversation.",
+    "aliases": [
+      "unmarked utility",
+      "unknown pipe",
+      "abandoned utility",
+      "old service",
+      "unidentified line",
+      "unexpected utility",
+      "utility conflict",
+      "active or abandoned"
+    ]
+  },
+  {
+    "url": "/supporting-existing-utilities-across-an-excavation",
+    "title": "Supporting Existing Utilities Across an Excavation",
+    "description": "What changes when digging removes the ground that was carrying an existing pipe, conduit, or service.",
+    "headings": "Plan for the exposed condition The joint you didn’t expect to find The handoff back to the ground",
+    "body": "You can see the old main crossing the hole and it looks like it’s holding itself up. An hour ago there was dirt supporting it. Now there’s open space under it, a joint you couldn’t see before, and a new line that still has to pass underneath. That’s the point to stop and think about what is carrying the old pipe. Ask how much of the utility will be exposed, what it’s made of, whether it’s in service, and where the joints are. The weight of the pipe and its contents is only part of the question. Joint condition, movement, nearby fittings or branches, and the way the ground was supporting the installation also matter. OSHA requires underground installations to be protected, supported, or removed as necessary to safeguard employees while the excavation is open. Get the support approach resolved with the utility owner and the appropriate project personnel before the excavation goes far enough to remove the support the line depends on. Temporary utility support and the trench protective system have different jobs. If somebody wants to use the protective system as part of the support, that load and connection have to be accounted for in the approved setup. A convenient place to hang something doesn’t tell you what it can carry. Picture a storm drain crew crossing under an in-service water main. The drawing gives the pipe size and shows a straight crossing. When the crew exposes it, there’s a joint close to the planned edge of the trench. Widening the cut for room to set the new pipe would expose more of the main and put the joint in a different position relative to the proposed support. That’s a change worth raising before the next bucket comes out. Get the actual condition in front of the people responsible for the utility and the support plan. The crew may also need the support to stay in place longer than the first shift. Think through where the pipe crew needs access, what happens if it rains overnight, and when someone is responsible for checking conditions again. Tell the next shift what has been approved and what still needs a decision. There’s a second transition at the end of the job. The existing utility has to regain the support called for by the project before temporary support comes out. Check how the crew is supposed to restore material under and around the line while it’s still possible to see the underside. Once the hole is covered, nobody gets a good look at what is carrying that pipe. Plan the return to permanent support as part of the job from the beginning.",
+    "aliases": [
+      "utility support",
+      "temporary utility support",
+      "unsupported pipe",
+      "exposed utility",
+      "utility crossing",
+      "support existing pipe",
+      "suspended utility",
+      "trench crossing"
+    ]
   }
 ]

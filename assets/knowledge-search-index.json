@@ -1792,5 +1792,59 @@
       "valve key extension",
       "tools in the hole"
     ]
+  },
+  {
+    "url": "/what-is-flowable-fill",
+    "title": "What Is Flowable Fill?",
+    "description": "Why a utility trench sometimes gets filled from a chute, and what that means for the next crew that has to dig it up.",
+    "headings": "What comes down the chute? Does the pipe still need bedding? Think about the next repair",
+    "body": "You’re done with the pipe and a truck backs up to the hole. Somebody drops a chute and starts pouring. From across the street it looks like they’re filling the trench with concrete. What they’re usually talking about is flowable fill. The question to ask is what the material is supposed to do after it goes in. Flowable fill is a cementitious slurry used as backfill. You may see it on the ticket as CLSM, short for controlled low-strength material. It flows into the space available and consolidates under its own weight. That’s the appeal in a narrow road cut or an irregular hole where there’s little room to get a compactor around existing utilities. With conventional backfill, the crew places material in layers and compacts it to the job requirements. Flowable fill changes that part of the work. The crew still has to confirm the mix, where it goes, when it can be covered or loaded, and what’s required above it for the pavement repair. The pour itself is only one step. Read the trench detail. One job may call for stone bedding and haunching around the pipe, then flowable fill above that. Another design may specify CLSM as part of the pipe embedment. Look at where the drawing starts and stops each material. If the spec says flowable fill for the road crossing, find the section view before assuming it goes from the bottom of the hole to the pavement. Fresh fill can make a light or empty pipe want to float. If a pipe rises during placement, the grade you checked before the truck got there may be gone. The placement plan needs to address buoyancy and movement where applicable. On a gravity line, that matters long after the truck pulls away. If this is an active utility corridor, somebody may be digging here again. Tell the supplier and the project team if the specification requires an excavatable mix, and check the approved mix against that requirement. Strength matters in both directions. The material has to support what goes over it, and on some jobs it also has to come out without turning the next service repair into a demolition job. Before the truck shows up, be able to answer four questions. What mix are we getting? Where does it start and stop? What keeps the pipe in position? When can the next operation start? Get those answered while there’s still time to act on them.",
+    "aliases": [
+      "flowable fill",
+      "clsm",
+      "controlled low strength material",
+      "controlled density fill",
+      "liquid dirt",
+      "excavatable fill",
+      "trench backfill"
+    ]
+  },
+  {
+    "url": "/pipe-bedding-haunching-and-backfill",
+    "title": "Pipe Bedding, Haunching, and Backfill",
+    "description": "What goes under the pipe, what belongs at its sides, and why those zones matter long after the trench is closed.",
+    "headings": "Start from the bottom What material goes there? Where the job goes sideways",
+    "body": "Walk up to a utility trench and ask what the pipe is sitting on. You might hear stone, sand, or the native bottom. Now ask what’s under the lower sides of the pipe. That answer matters just as much. You can see the top of the pipe from the street. The part that takes a little work to see is often the part doing the supporting. The foundation is the trench bottom or the improved material below the bedding when the design calls for it. A soft, disturbed bottom can need attention before the bedding goes down. The bedding is the layer that supports the barrel and helps establish line and grade. Where a bell sticks down past the barrel, the trench detail may call for a pocket so the pipe sits on the intended support instead of rocking on the bell. The haunches are the lower side areas between the bottom of the pipe and its widest point. Material can look like it’s up to the right height from above and still have a void back under the curve. That side support is especially important for flexible pipe, where the pipe and the surrounding embedment work together under load. Crushed aggregate, suitable sand or gravel, and approved native material can all show up on project details. The pipe, ground conditions, and specification determine what’s allowed. “Bring stone” doesn’t answer gradation, maximum particle size, or what has to happen to the material during placement. Get the actual detail out before ordering material or using what happens to be on the truck. Initial backfill covers the pipe zone above the haunches as shown on the detail. Final backfill fills the rest of the excavation and may have a separate requirement under a road or sidewalk. Crews sometimes call everything after the pipe goes in “backfill.” On the plans, those zones can have different material and compaction requirements. Picture a gravity sewer that checks out while it’s sitting on grade. The crew fills one side faster, or a bell rests high on the trench bottom. The pipe can move before the rest of the fill hides it. That’s why the order of the work matters. Check the support and grade when you can still see what is going on. Flowable fill is another reason to read the whole detail. It might begin above a conventional pipe zone, or the project may specify it around the pipe. Find the bedding, haunches, and top of embedment on the drawing. Those are the locations you’ll have to recognize when you’re looking at the actual hole.",
+    "aliases": [
+      "pipe bedding",
+      "types of bedding",
+      "stone bedding",
+      "haunching",
+      "embedment",
+      "initial backfill",
+      "final backfill",
+      "pipe support",
+      "trench detail",
+      "springline"
+    ]
+  },
+  {
+    "url": "/soil-classes-in-utility-excavations",
+    "title": "Soil Classes in Utility Excavations",
+    "description": "What crews mean by clay, sand, and fill, and how those descriptions fit into trench soil classification.",
+    "headings": "What A, B, and C are talking about Old utility work matters Bedding material is a different question",
+    "body": "The bucket comes out with a chunk of clay that holds together. Somebody says, “That’s good dirt.” Keep looking. There may be an old service trench through the wall, loose material above it, or water coming in along a layer you couldn’t see before the hole opened up. Calling it clay tells you something. It takes more information to classify it for excavation protection. When the protective system depends on OSHA soil classification, the competent person classifies the deposit using visual and manual analysis. The categories are stable rock and Types A, B, and C. Stable rock has a specific definition. A hard piece coming out of the bucket by itself tells you little about whether an exposed face will stay intact. Type A is the strongest cohesive soil category under the appendix, with conditions that can rule it out. Previously disturbed soil, fissures, or vibration are examples that can exclude soil from Type A. Type B includes intermediate-strength cohesive soil and certain other materials, including previously disturbed soil except where it meets Type C conditions. Type C includes weaker cohesive soils and materials such as sand and gravel, as well as soil with freely seeping water. Layered material takes its own assessment. The appendix explains how the layers and their direction affect the classification. Look for a different color or texture running through the cut, pieces of old asphalt in the soil, or a defined strip of stone. Those may be clues to a previous trench or fill. The crew installing today’s service can be standing beside material placed decades after the natural soil formed. One wall can have both, and conditions at the next crossing can be different again. Weather and water can change what the competent person is looking at. Seepage that shows up later, cracks near the edge, or material sloughing off the face are observations worth reporting right away. Where site conditions change in a way that could affect classification, OSHA calls for reevaluation and reclassification as necessary. You may also hear a material called suitable bedding or approved backfill. That is about whether it meets the pipe and project requirements where it will be placed. Type A, B, and C in the OSHA excavation context are about assessing soil for protective-system decisions. If somebody says “Type B” on a job, make sure you know which spec and which decision are on the table.",
+    "aliases": [
+      "soil classes",
+      "soil classification",
+      "type a soil",
+      "type b soil",
+      "type c soil",
+      "stable rock",
+      "disturbed soil",
+      "native soil",
+      "trench soil",
+      "competent person"
+    ]
   }
 ]

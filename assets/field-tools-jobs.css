@@ -16,3 +16,7 @@
 .jobs-hub [role=status],[data-jobs-save] [role=status]{color:#b6d7f1;margin:.55rem 0}
 .jobs-hub button:disabled,[data-jobs-save] button:disabled{opacity:.6;cursor:default}
 .jobs-hub .jobs-file{margin:.5rem 0}
+
+[data-jobs-save] fieldset{margin:.75rem 0;padding:.65rem;border:1px solid #425b74;border-radius:.4rem}
+[data-jobs-save] fieldset[hidden]{display:none!important}
+.cutter-panel [data-jobs-save] button[type=submit]{color:#fff;background:#075e9e}

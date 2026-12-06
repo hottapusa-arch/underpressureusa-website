@@ -274,9 +274,10 @@
 
   const calculator = document.querySelector('[data-jobs-save]');
   if (calculator) {
-    const picker = calculator.querySelector('select[name=job]');
+    const picker = calculator.elements.job;
+    const newJob = calculator.querySelector('[data-jobs-quick]');
+    const name = calculator.elements.newJobName;
     const status = calculator.querySelector('[role=status]');
-    const button = calculator.querySelector('button');
     const sharePanel = document.querySelector('[data-result-share]');
     const preview = sharePanel.querySelector('[data-result-preview]');
     const result = document.getElementById(sharePanel.dataset.resultId);
@@ -288,28 +289,70 @@
       attributes: true, attributeFilter: ['hidden'], childList: true, characterData: true, subtree: true,
     });
 
-    function loadJobs() {
-      try {
-        const selection = picker.value;
-        picker.replaceChildren(new Option('Select a job', ''),
-          ...read().sort((a, b) => b.updated.localeCompare(a.updated))
-            .map(job => new Option([job.name, job.town, job.street].filter(Boolean).join(' · '), job.id)));
-        picker.value = selection;
-        button.disabled = picker.options.length < 2;
-      } catch { status.textContent = 'Could not read jobs on this device.'; }
+    function syncNewJobFields() {
+      const creating = picker.value === 'new';
+      newJob.hidden = !creating;
+      newJob.disabled = !creating;
+      name.required = creating;
     }
-    window.addEventListener('pageshow', loadJobs);
-    window.addEventListener('storage', event => { if (event.key === storageKey) loadJobs(); });
-    loadJobs();
+
+    function loadJobs(selection = picker.value) {
+      const jobs = read().sort((a, b) => b.updated.localeCompare(a.updated));
+      picker.replaceChildren(new Option('Select a job', ''), new Option('Create a new job', 'new'),
+        ...jobs.map(job => new Option([job.name, job.town, job.street].filter(Boolean).join(' · '), job.id)));
+      picker.value = selection === 'new' || jobs.some(job => job.id === selection) ? selection : jobs.length ? '' : 'new';
+      syncNewJobFields();
+    }
+    function refreshJobs() {
+      try { loadJobs(); } catch { status.textContent = 'Could not read jobs on this device.'; }
+    }
+    window.addEventListener('pageshow', refreshJobs);
+    window.addEventListener('storage', event => { if (event.key === storageKey) refreshJobs(); });
+    picker.addEventListener('change', syncNewJobFields);
+    refreshJobs();
     calculator.onsubmit = event => {
       event.preventDefault();
-      if (result.hidden || !calculatedAt || !picker.value || !preview.value) return;
+      if (result.hidden || !calculatedAt || !preview.value) {
+        status.textContent = 'Run a calculation before saving.';
+        return;
+      }
+      if (!picker.value) {
+        status.textContent = 'Choose a job or create a new one.';
+        picker.focus();
+        return;
+      }
+      const creating = picker.value === 'new';
+      if (creating && !name.value.trim()) {
+        status.textContent = 'Enter a name for the new job.';
+        name.focus();
+        return;
+      }
       try {
-        appendJobRecord(picker.value, 'calculations', { id: id(), at: calculatedAt,
+        const jobs = read();
+        const job = creating ? {
+          id: id(), name: name.value.trim(), town: calculator.elements.newJobTown.value.trim(),
+          street: calculator.elements.newJobStreet.value.trim(), number: '', type: '', notes: '',
+          status: 'In Progress', pins: [], calculations: [],
+        } : jobs.find(item => item.id === picker.value);
+        if (!job) {
+          status.textContent = 'That job is no longer available. Choose another job.';
+          refreshJobs();
+          return;
+        }
+        job.calculations.push({ id: id(), at: calculatedAt,
           source: calculator.elements.source.value, detail: calculator.elements.detail.value.trim(),
           result: preview.value });
-        status.textContent = 'Calculation saved to My Jobs.';
-      } catch { status.textContent = 'Could not save this calculation. Check the job and device storage.'; }
+        job.updated = now();
+        if (creating) jobs.push(job);
+        write(jobs);
+        if (creating) {
+          name.value = '';
+          calculator.elements.newJobTown.value = '';
+          calculator.elements.newJobStreet.value = '';
+          loadJobs(job.id);
+        }
+        status.textContent = 'Calculation saved to ' + job.name + '.';
+      } catch { status.textContent = 'Could not save this calculation. Check available device storage and try again.'; }
     };
     calculator.hidden = false;
   }

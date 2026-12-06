@@ -47,6 +47,17 @@ gtag('config', 'G-RQNLJW3FHK');
 <meta property="og:image:width" content="1536">
 <meta property="og:image:height" content="1024">
 <meta property="og:image:alt" content="UPUSA shield and Field Tools title next to a red fitting on a blue water main">
+<link rel="manifest" href="/field-tools.webmanifest">
+<link rel="apple-touch-icon" href="/assets/images/field-tools-icon-180.png">
+<meta name="theme-color" content="#09111b">
+<script src="/assets/field-tools-app.js" defer></script>
+<style>
+  .field-tools-install { width:min(1100px,calc(100% - 2.5rem)); margin:1.25rem auto; }
+  .field-tools-install summary { cursor:pointer; min-height:44px; display:list-item; padding:.55rem 0; font-weight:700; }
+  .field-tools-install p { margin:.45rem 0; }
+  .field-tools-install [role="status"] { color:#b6d7f1; }
+  .field-tools-install button[hidden], .field-tools-install [hidden] { display:none!important; }
+</style>
 </head>
 <body class="field-tools-page">
 <header class="site-header">
@@ -78,6 +89,16 @@ gtag('config', 'G-RQNLJW3FHK');
       </header>
     </div>
   </div>
+  <aside class="field-tools-install" aria-label="Offline Field Tools">
+    <p role="status" data-tool-offline-status>Preparing the tools for offline use…</p>
+    <button class="btn primary" type="button" data-tool-install hidden>Install Field Tools</button>
+    <details data-tool-install-help>
+      <summary>Add Field Tools to your phone</summary>
+      <p>On iPhone, open Field Tools in Safari, choose Add to Home Screen from the share menu, then select Open as Web App. On Android, use Install Field Tools or your browser’s Add to Home screen option.</p>
+      <p>Open the app while online and wait for “Ready for offline use” before heading out. The four calculators and Pipe Spec Finder work offline. Knowledge Center articles and sending results need a connection or available messaging service.</p>
+    </details>
+    <noscript><p>Enable JavaScript to set up offline tools.</p></noscript>
+  </aside>
   <div class="tools-grid tool-list">
   <article class="tools-card">
     <h2><a href="/hot-tap-cutter-travel-calculator">Hot Tap Cutter Travel Calculator</a></h2>

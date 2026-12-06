@@ -1,0 +1,76 @@
+'use strict';
+
+const CACHE_PREFIX = 'upusa-field-tools-';
+const CACHE_NAME = CACHE_PREFIX + 'v1';
+const pages = new Set([
+  '/field-tools',
+  '/hot-tap-cutter-travel-calculator',
+  '/line-stop-flow-velocity-calculator',
+  '/water-in-a-pipe-calculator',
+  '/elevation-to-water-pressure-calculator',
+  '/pipe-spec-finder',
+]);
+const assets = new Set([
+  '/style.css',
+  '/assets/field-tools.css',
+  '/assets/field-tool-share.css',
+  '/assets/field-tool-share.js',
+  '/assets/field-tools-app.js',
+  '/assets/calculator-result-share.css',
+  '/assets/calculator-result-share.js?v=20261206-analytics',
+  '/assets/hot-tap-cutter-travel.js?v=20261206-analytics',
+  '/assets/cutter-travel-pipe-picker.js',
+  '/assets/line-stop-flow-velocity.js?v=20261206-analytics',
+  '/assets/water-in-a-pipe.js?v=20261206-analytics',
+  '/assets/elevation-to-water-pressure.js?v=20261206-analytics',
+  '/assets/pipe-spec-finder-standards.js',
+  '/assets/pipe-spec-standards.json',
+  '/assets/images/logo.png',
+  '/assets/images/Field-photos/field-tools-crew-at-excavation.webp',
+  '/assets/images/field-tools-icon-180.png',
+  '/assets/images/field-tools-icon-192.png',
+  '/assets/images/field-tools-icon-512.png',
+  '/field-tools.webmanifest',
+]);
+
+self.addEventListener('install', event => {
+  event.waitUntil((async () => {
+    const cache = await caches.open(CACHE_NAME);
+    const requests = [...pages, ...assets].map(path => new Request(
+      new URL(path, self.location.origin), { cache: 'reload' }
+    ));
+    await cache.addAll(requests);
+    await self.skipWaiting();
+  })());
+});
+
+self.addEventListener('activate', event => {
+  event.waitUntil((async () => {
+    const keys = await caches.keys();
+    await Promise.all(keys.filter(key => key.startsWith(CACHE_PREFIX) && key !== CACHE_NAME)
+      .map(key => caches.delete(key)));
+    await self.clients.claim();
+  })());
+});
+
+self.addEventListener('fetch', event => {
+  const { request } = event;
+  const url = new URL(request.url);
+  if (request.method !== 'GET' || url.origin !== self.location.origin) return;
+  const target = request.mode === 'navigate'
+    ? url.pathname.replace(/\/$/, '').replace(/\.html$/, '')
+    : url.pathname + url.search;
+  if (!(request.mode === 'navigate' ? pages : assets).has(target)) return;
+
+  event.respondWith((async () => {
+    try {
+      const response = await fetch(request);
+      if (response.status < 500) return response;
+    } catch {
+      // A fully installed offline snapshot is available below.
+    }
+    const cache = await caches.open(CACHE_NAME);
+    return await cache.match(target)
+      ?? new Response('Open Field Tools while online to download the offline tools.', { status: 503 });
+  })());
+});

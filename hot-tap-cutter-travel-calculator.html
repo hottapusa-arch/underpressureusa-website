@@ -78,8 +78,8 @@ gtag('config', 'G-RQNLJW3FHK');
 <meta property="og:image:width" content="1536">
 <meta property="og:image:height" content="1024">
 <meta property="og:image:alt" content="UPUSA shield and Field Tools title next to a red fitting on a blue water main">
-<link rel="stylesheet" href="/assets/field-tools-jobs.css?v=quick-job">
-<script src="/assets/field-tools-jobs.js?v=quick-job" defer></script>
+<link rel="stylesheet" href="/assets/field-tools-jobs.css?v=simple-save">
+<script src="/assets/field-tools-jobs.js?v=simple-save" defer></script>
 </head>
 <body class="cutter-page">
 <header class="site-header">
@@ -161,6 +161,21 @@ gtag('config', 'G-RQNLJW3FHK');
           <div><dt>From first pilot contact</dt><dd id="pilot-travel-result"></dd></div>
         </dl>
       </div>
+      <div class="jobs-result-actions">
+      <details class="result-share jobs-save-panel" data-jobs-panel data-jobs-source="cutter-applied-pipe" hidden>
+        <summary>Save to My Jobs</summary>
+        <form data-jobs-save hidden>
+          <label>Job <select name="job" required></select></label>
+          <fieldset data-jobs-quick hidden disabled>
+            <legend>New job</legend>
+            <label>Job name <input name="newJobName" maxlength="120"></label>
+            <label>Town <input name="newJobTown" maxlength="100"></label>
+            <label>Street <input name="newJobStreet" maxlength="160"></label>
+          </fieldset>
+          <button type="submit">Save calculation</button>
+          <p role="status"></p>
+        </form>
+      </details>
       <details class="result-share" data-result-share="cutter" data-form-id="cutter-form" data-result-id="result-values" data-title="Hot Tap Cutter Travel Calculator" data-url="https://underpressureusa.us/hot-tap-cutter-travel-calculator" hidden>
         <summary>Share Results</summary>
         <div class="result-share-panel">
@@ -174,32 +189,8 @@ gtag('config', 'G-RQNLJW3FHK');
           </div>
           <p class="result-share-status" data-result-status role="status"></p>
         </div>
-        <form data-jobs-save hidden>
-          <h3>Save to My Jobs</h3>
-          <label>Job <select name="job" required></select></label>
-          <fieldset data-jobs-quick hidden disabled>
-            <legend>New job</legend>
-            <label>Job name <input name="newJobName" maxlength="120"></label>
-            <label>Town <input name="newJobTown" maxlength="100"></label>
-            <label>Street <input name="newJobStreet" maxlength="160"></label>
-          </fieldset>
-          <label>Where did the inputs come from?
-            <select name="source" required>
-              <option value="">Select a source</option>
-              <option>Field measurements</option>
-              <option>Pipe Spec Finder or published specs</option>
-              <option>Field measurements and reference values</option>
-              <option>Example values</option>
-              <option>Other or unknown</option>
-            </select>
-          </label>
-          <label>Source detail <small>(optional)</small>
-            <input name="detail" type="text" maxlength="300" placeholder="Example: Measured OD, wall from pipe chart">
-          </label>
-          <button type="submit">Save calculation</button>
-          <p role="status"></p>
-        </form>
       </details>
+      </div>
     </section>
   </div>
   <section class="cutter-notes" aria-labelledby="verify">

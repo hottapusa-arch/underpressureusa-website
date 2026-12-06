@@ -58,6 +58,8 @@ gtag('config', 'G-RQNLJW3FHK');
   .field-tools-install [role="status"] { color:#b6d7f1; }
   .field-tools-install button[hidden], .field-tools-install [hidden] { display:none!important; }
 </style>
+<link rel="stylesheet" href="/assets/field-tools-jobs.css">
+<script src="/assets/field-tools-jobs.js" defer></script>
 </head>
 <body class="field-tools-page">
 <header class="site-header">
@@ -100,6 +102,7 @@ gtag('config', 'G-RQNLJW3FHK');
     </details>
     <noscript><p>Enable JavaScript to set up offline tools.</p></noscript>
   </aside>
+  <div class="field-tools-install"><a class="field-tools-jobs-link" href="#my-jobs">My Jobs</a></div>
   <div class="tools-grid tool-list">
   <article class="tools-card">
     <h2><a href="/hot-tap-cutter-travel-calculator">Hot Tap Cutter Travel Calculator</a></h2>
@@ -122,6 +125,37 @@ gtag('config', 'G-RQNLJW3FHK');
     <p>Look up PVC, HDPE, and ductile iron by standard, OD series, nominal size, and class.</p>
   </article>
 </div>
+  <section class="jobs-hub" id="my-jobs" data-jobs-hub aria-labelledby="my-jobs-heading">
+    <h2 id="my-jobs-heading">My Jobs</h2>
+    <p>Save jobs and calculations on this device. Export a backup before changing phones or clearing site data.</p>
+    <div class="jobs-actions">
+      <button type="button" data-jobs-new>New job</button>
+      <button type="button" data-jobs-nearby aria-pressed="false">Jobs near me</button>
+    </div>
+    <label for="field-jobs-search">Search jobs</label>
+    <input id="field-jobs-search" type="search" data-jobs-search placeholder="Town, street, job number, or keyword">
+    <p data-jobs-status role="status"></p>
+    <form data-jobs-editor hidden>
+      <label>Job name <input name="name" maxlength="120" required></label>
+      <label>Town <input name="town" maxlength="100"></label>
+      <label>Street <input name="street" maxlength="160"></label>
+      <label>Job number <input name="number" maxlength="80"></label>
+      <label>Work type <input name="type" maxlength="80" placeholder="Hot tap, line stop, valve insert"></label>
+      <label>Status <select name="status"><option>Planned</option><option>In Progress</option><option>Complete</option></select></label>
+      <label>Job notes <textarea name="notes" rows="3" maxlength="2000"></textarea></label>
+      <div class="jobs-actions">
+        <button type="submit">Save job</button>
+        <button type="button" data-jobs-cancel>Cancel</button>
+      </div>
+    </form>
+    <div data-jobs-list></div>
+    <details>
+      <summary>Back up or restore jobs</summary>
+      <p>A backup includes your job notes, calculations, and GPS pins. Keep it somewhere safe.</p>
+      <button type="button" data-jobs-export>Export backup</button>
+      <label class="jobs-file">Restore from a backup <input type="file" data-jobs-import accept=".json,application/json"></label>
+    </details>
+  </section>
 </main>
 </body>
 </html>

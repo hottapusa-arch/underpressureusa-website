@@ -1,7 +1,7 @@
 'use strict';
 
 const CACHE_PREFIX = 'upusa-field-tools-';
-const CACHE_NAME = CACHE_PREFIX + 'v3';
+const CACHE_NAME = CACHE_PREFIX + 'v4';
 const pages = new Set([
   '/field-tools',
   '/hot-tap-cutter-travel-calculator',
@@ -16,6 +16,8 @@ const assets = new Set([
   '/assets/field-tool-share.css',
   '/assets/field-tool-share.js',
   '/assets/field-tools-app.js',
+  '/assets/field-tools-jobs.js',
+  '/assets/field-tools-jobs.css',
   '/assets/calculator-result-share.css',
   '/assets/calculator-result-share.js?v=20261206-analytics',
   '/assets/hot-tap-cutter-travel.js?v=20261206-analytics',

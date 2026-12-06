@@ -20,3 +20,8 @@
 [data-jobs-save] fieldset{margin:.75rem 0;padding:.65rem;border:1px solid #425b74;border-radius:.4rem}
 [data-jobs-save] fieldset[hidden]{display:none!important}
 .cutter-panel [data-jobs-save] button[type=submit]{color:#fff;background:#075e9e}
+
+.jobs-result-actions{display:flex;flex-wrap:wrap;gap:.6rem;align-items:flex-start;margin-top:1.25rem}
+.jobs-result-actions > details.result-share{width:auto;margin:0;max-width:100%}
+.jobs-result-actions > details[open]{flex:1 1 100%;min-width:0}
+.jobs-result-actions .jobs-save-panel > summary{background:#075e9e;color:#fff}

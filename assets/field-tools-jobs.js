@@ -182,7 +182,7 @@
     }
 
     function recordText(entry) {
-      return stamp(entry.at) + '\nInput source: ' + entry.source
+      return stamp(entry.at) + (entry.source ? '\nInput source: ' + entry.source : '')
         + (entry.detail ? '\nSource detail: ' + entry.detail : '') + '\n\n' + entry.result;
     }
 
@@ -274,6 +274,8 @@
 
   const calculator = document.querySelector('[data-jobs-save]');
   if (calculator) {
+    const savePanel = calculator.closest('[data-jobs-panel]');
+    const sourceId = savePanel.dataset.jobsSource;
     const picker = calculator.elements.job;
     const newJob = calculator.querySelector('[data-jobs-quick]');
     const name = calculator.elements.newJobName;
@@ -284,6 +286,8 @@
     let calculatedAt = result.hidden ? null : now();
     new MutationObserver(() => {
       calculatedAt = result.hidden ? null : now();
+      savePanel.hidden = result.hidden;
+      if (result.hidden) savePanel.open = false;
       status.textContent = '';
     }).observe(result.parentElement, {
       attributes: true, attributeFilter: ['hidden'], childList: true, characterData: true, subtree: true,
@@ -300,7 +304,11 @@
       const jobs = read().sort((a, b) => b.updated.localeCompare(a.updated));
       picker.replaceChildren(new Option('Select a job', ''), new Option('Create a new job', 'new'),
         ...jobs.map(job => new Option([job.name, job.town, job.street].filter(Boolean).join(' · '), job.id)));
-      picker.value = selection === 'new' || jobs.some(job => job.id === selection) ? selection : jobs.length ? '' : 'new';
+      if (selection === 'new' || jobs.some(job => job.id === selection)) {
+        picker.value = selection;
+      } else {
+        picker.value = jobs.length === 1 ? jobs[0].id : jobs.length ? '' : 'new';
+      }
       syncNewJobFields();
     }
     function refreshJobs() {
@@ -339,8 +347,11 @@
           refreshJobs();
           return;
         }
+        const lookup = sourceId ? document.getElementById(sourceId) : null;
+        const applied = lookup && !lookup.hidden ? lookup.textContent.trim() : '';
+        const detail = applied.startsWith('Pipe dimensions edited.') ? '' : applied.slice(0, 300);
         job.calculations.push({ id: id(), at: calculatedAt,
-          source: calculator.elements.source.value, detail: calculator.elements.detail.value.trim(),
+          source: detail ? 'Pipe dimensions loaded from Pipe Spec Finder' : '', detail,
           result: preview.value });
         job.updated = now();
         if (creating) jobs.push(job);
@@ -355,5 +366,6 @@
       } catch { status.textContent = 'Could not save this calculation. Check available device storage and try again.'; }
     };
     calculator.hidden = false;
+    savePanel.hidden = result.hidden;
   }
 })();

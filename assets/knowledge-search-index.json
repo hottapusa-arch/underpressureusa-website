@@ -2622,5 +2622,22 @@
       "pipe volume at GPM",
       "time to move a pipe volume"
     ]
+  },
+  {
+    "url": "/elevation-to-water-pressure-calculator",
+    "title": "Elevation to Water Pressure Calculator",
+    "description": "Estimate the change in static water pressure between two elevations and the pressure at a second point from a known reading.",
+    "headings": "Enter two elevations At Point B When this estimate applies See the calculation",
+    "body": "Knowledge Center / Field Operations Elevation to Water Pressure Calculator Estimate the change in static water pressure between two elevations and the pressure at a second point from a known reading. ← All Field Tools Enter two elevations Use the same elevation reference for both points. If A is a gauge, enter the elevation of the gauge. If A is an open tank, use the elevation of the water surface and enter 0 psi. Point A elevation (ft) Point B elevation (ft) Static pressure at A (psi) (optional) Leave blank for pressure change only. Calculate pressure Load example Clear Enable JavaScript to use the calculator. At Point B Enter both elevations, then select Calculate pressure. Elevation relative to A Static pressure change from A Estimated static pressure at B When this estimate applies Use two points in the same hydraulically connected freshwater system at rest. Across a pump, pressure-reducing valve, or closed isolation valve, verify the pressures on each side. Under flowing conditions, friction and equipment affect the actual readings. Elevation and Water Pressure · Water Pressure Basics See the calculation Pressure change from A to B ≈ (elevation A − elevation B) × 0.433 psi per foot. Add that signed change to the known static pressure at A to estimate pressure at B. Use the vertical difference in elevation. The distance you walked or the length of pipe between the two points isn’t part of this static calculation. UF/IFAS reference on water head and pressure .",
+    "aliases": [
+      "elevation to water pressure",
+      "static water pressure calculator",
+      "feet of head to psi",
+      "water pressure from tank elevation",
+      "pressure change per foot",
+      "elevation pressure difference",
+      "water column pressure",
+      "hydrostatic pressure calculator"
+    ]
   }
 ]

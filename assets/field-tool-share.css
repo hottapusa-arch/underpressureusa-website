@@ -1,0 +1,12 @@
+.upusa-share{margin-top:1rem;width:fit-content;max-width:100%;font:inherit;color:#f1f5fa;text-shadow:none}
+.upusa-share summary{display:inline-flex;align-items:center;gap:.6em;min-height:44px;padding:.35rem .8rem;border:1px solid #536b80;border-radius:.4rem;background:#152535;color:#f1f5fa;font-weight:700;cursor:pointer;list-style:none}
+.upusa-share summary::-webkit-details-marker{display:none}
+.upusa-share summary::after{content:"+";color:#91ceff}
+.upusa-share[open] summary::after{content:"−"}
+.upusa-share-panel{margin-top:.45rem;padding:.55rem;background:#101a25;border:1px solid #536b80;border-radius:.4rem}
+.upusa-share-actions{display:flex;flex-wrap:wrap;align-items:center;gap:.35rem}
+.upusa-share .upusa-share-actions a,.upusa-share .upusa-share-actions button{display:inline-flex;align-items:center;min-height:44px;padding:.3rem .6rem;background:#172c40;border:1px solid #638099;border-radius:.3rem;color:#eef7ff;font:inherit;font-weight:600;text-decoration:none;cursor:pointer}
+.upusa-share [hidden]{display:none!important}
+.upusa-share :focus-visible{outline:3px solid #91ceff;outline-offset:3px}
+.upusa-share .upusa-share-status{margin:.25rem 0 0;font-size:.88rem;color:#c7d5e3}
+.upusa-share .upusa-share-url{display:block;width:100%;max-width:26rem;margin-top:.35rem;background:#09111b;color:#f1f5fa;border:1px solid #637488;border-radius:.35rem;padding:.4rem;font:inherit}

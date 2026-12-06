@@ -56,6 +56,11 @@ function calculateVelocity(event) {
       direction.value.trim() || 'Unrecorded';
     prompt.hidden = true;
     results.hidden = false;
+    if (typeof gtag === 'function') {
+      gtag('event', event ? 'calculator_calculated' : 'calculator_example_loaded', {
+        calculator_id: 'line-stop-flow-velocity',
+      });
+    }
   } catch (problem) {
     error.textContent = problem.message;
   }

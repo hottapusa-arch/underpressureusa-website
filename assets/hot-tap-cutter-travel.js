@@ -66,6 +66,11 @@ function calculate(event) {
       result.pilotTravel === null ? 'Enter pilot protrusion' : format(result.pilotTravel);
     prompt.hidden = true;
     values.hidden = false;
+    if (typeof gtag === 'function') {
+      gtag('event', event ? 'calculator_calculated' : 'calculator_example_loaded', {
+        calculator_id: 'hot-tap-cutter-travel',
+      });
+    }
   } catch (problem) {
     error.textContent = problem.message;
   }

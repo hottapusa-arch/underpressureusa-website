@@ -61,6 +61,11 @@ function calculateVolume(event) {
       result.minutes === null ? '' : formatVolume(result.minutes, 2) + ' min';
     volumePrompt.hidden = true;
     volumeResults.hidden = false;
+    if (typeof gtag === 'function') {
+      gtag('event', event ? 'calculator_calculated' : 'calculator_example_loaded', {
+        calculator_id: 'water-in-a-pipe',
+      });
+    }
   } catch (problem) {
     volumeError.textContent = problem.message;
   }

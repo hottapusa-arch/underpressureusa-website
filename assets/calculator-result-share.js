@@ -82,6 +82,7 @@ for (const panel of document.querySelectorAll('[data-result-share]')) {
   const results = byId(panel.dataset.resultId);
   const title = panel.dataset.title;
   const url = panel.dataset.url;
+  const calculatorId = new URL(url).pathname.slice(1).replace(/-calculator$/, '');
   const note = byId('calculator-job-note');
   const form = byId(panel.dataset.formId);
   const preview = panel.querySelector('[data-result-preview]');
@@ -96,21 +97,37 @@ for (const panel of document.querySelectorAll('[data-result-share]')) {
     status.textContent = '';
     if (results.hidden) {
       preview.value = '';
-      textLink.removeAttribute('href');
-      emailLink.removeAttribute('href');
       return;
     }
     preview.value = resultMessage(config, title, url, note.value.trim());
-    textLink.href = 'sms:?body=' + encodeMessage(preview.value);
-    emailLink.href = 'mailto:?subject=' + encodeMessage(title + ' — Calculation')
-      + '&body=' + encodeMessage(preview.value.replace(/\r?\n/g, '\r\n'));
   }
 
+  function trackShare(method) {
+    if (typeof gtag === 'function') {
+      gtag('event', 'calculator_share_action', {
+        calculator_id: calculatorId,
+        share_method: method,
+      });
+    }
+  }
+
+  textLink.addEventListener('click', () => {
+    if (results.hidden) return;
+    trackShare('text');
+    window.location.assign('sms:?body=' + encodeMessage(preview.value));
+  });
+  emailLink.addEventListener('click', () => {
+    if (results.hidden) return;
+    trackShare('email');
+    window.location.assign('mailto:?subject=' + encodeMessage(title + ' — Calculation')
+      + '&body=' + encodeMessage(preview.value.replace(/\r?\n/g, '\r\n')));
+  });
   nativeShare.hidden = typeof navigator.share !== 'function';
   nativeShare.addEventListener('click', async () => {
     if (results.hidden) return;
     try {
       await navigator.share({ title, text: preview.value });
+      trackShare('native');
     } catch (error) {
       if (error.name !== 'AbortError') {
         status.textContent = 'Device sharing is unavailable. Use Text results, Email results, or Copy results.';
@@ -121,6 +138,7 @@ for (const panel of document.querySelectorAll('[data-result-share]')) {
     if (results.hidden) return;
     try {
       await navigator.clipboard.writeText(preview.value);
+      trackShare('copy');
       status.textContent = 'Results copied.';
     } catch {
       preview.focus();

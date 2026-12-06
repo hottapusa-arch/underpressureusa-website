@@ -71,6 +71,11 @@ function calculateElevation(event) {
     }
     prompt.hidden = true;
     results.hidden = false;
+    if (typeof gtag === 'function') {
+      gtag('event', event ? 'calculator_calculated' : 'calculator_example_loaded', {
+        calculator_id: 'elevation-to-water-pressure',
+      });
+    }
   } catch (problem) {
     error.textContent = problem.message;
   }

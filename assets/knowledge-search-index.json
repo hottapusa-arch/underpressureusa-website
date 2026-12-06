@@ -2397,5 +2397,55 @@
       "utility job intake",
       "contractor scheduling software"
     ]
+  },
+  {
+    "url": "/pressure-loggers-for-water-utilities",
+    "title": "Pressure Loggers for Water Utilities",
+    "description": "How a temporary logger helps explain a pressure complaint that a gauge reading can miss.",
+    "headings": "Start with the question you need to answer The complaint that shows up before the crew does Read the chart against the job log",
+    "body": "The operator shows up at ten in the morning, puts a gauge on the approved test point, and gets a normal reading. The customer said the pressure falls off just after six. Both can be right. If the problem comes and goes on a schedule, a pressure logger gives you a way to see what happened when nobody was standing there. A logger records readings with timestamps. When the event is over, you have a trace you can put next to complaint times, pump activity, tank levels, or other operating notes. Start with what you’re trying to catch. A slow morning dip and a very brief pressure transient can call for different instruments and sampling setups. A logger configured to save a reading every few minutes can miss an event that happens between readings. Check the instrument’s range, the sampling or recording mode, and how long you need to leave it in service. Set up the job through the utility’s approved procedures. The purpose of the chart is to answer a field question, so keep enough of the setup information to know what the device could actually see. Picture two customers at the end of a street calling about low pressure around the same time every morning. Set up the investigation so the utility can compare the complaint area with a meaningful reference point in the system. A higher or lower elevation, a different pressure zone, or a location across a control valve can change what that second trace tells you. Write down where each instrument was connected and align the clocks before comparing the readings. Say both locations show a dip at about the same time. That gives the operator a reason to compare operating records beyond the one address. If only one site shows it, the next question may be what’s happening between the two locations. The traces help narrow the search. They don’t tell you, by themselves, why the pressure changed. Keep notes on hydrant use, pump changes, planned work, and any other events you can verify. Check the logger setup and timestamps before calling a sudden jump a system event. If the date or time is off, the trace can line up with the wrong work order. If you have a gap in the data, say so. When you hand the chart to somebody else, give them the location, dates, sampling setup, and the question you were trying to answer. It’s a lot easier to use a trace when you know what it represents.",
+    "aliases": [
+      "pressure logger",
+      "water pressure data logger",
+      "hydrant pressure logger",
+      "water distribution pressure logging",
+      "low water pressure",
+      "pressure transient logger",
+      "pressure monitoring"
+    ]
+  },
+  {
+    "url": "/acoustic-leak-loggers-for-water-mains",
+    "title": "Acoustic Leak Loggers for Water Mains",
+    "description": "What a repeating noise can tell a leak crew and what still has to be verified before digging.",
+    "headings": "What the logger is listening for Three points on the same block Compare the record after the repair",
+    "body": "You can drive the whole street and never see water. Meanwhile, the utility keeps seeing flow it can’t account for after most customers have gone quiet. A noise logger can listen at selected points over time and flag where it keeps hearing something. That gives the leak crew a place to start asking better questions. Acoustic equipment can pick up noise or vibration carried through the pipe and surrounding system. A logger may be placed at a suitable access point, such as an approved valve or hydrant location, depending on the instrument and the utility’s procedure. Some setups listen during selected periods when other noise is lower. A repeatable sound is a clue worth investigating. Pumps, pressure-control equipment, customer use, and nearby activity can also make noise. Pipe material, diameter, distance, and the quality of contact affect what the device can pick up. The same spacing that works on one street may give a different result on the next. A quiet reading is one piece of evidence, especially when the crew knows what the equipment could reasonably hear at that location. Picture a utility working a block with a long history of repairs. Two loggers report a persistent sound near one end. A third, a little farther down, stays quiet. Before anyone paints a dig box, check how those points sit in the network. Are they on the same main? Does the line change material? Is there equipment close by that routinely runs at the same hour? The leak crew can bring in follow-up listening or correlation as appropriate. A correlator compares the timing of a common sound at two sensors and uses information about the pipe between them to help estimate a location. The logger’s alert and the follow-up test have different jobs. A useful handoff includes where each device was set, what was heard, and what the crew still needs to verify. If the utility finds and repairs a leak, keep the field location and note whether the earlier sound stopped or whether another signal remains. That gives the crew a real result to put next to the alert. Save the pipe material and where the leak was actually found. Over time, those details can make the next survey easier to interpret. A logger is handy because it can listen when the crew is somewhere else. The judgment still comes from knowing what’s connected to that point and checking the evidence before asking somebody to open the road.",
+    "aliases": [
+      "acoustic leak logger",
+      "water leak noise logger",
+      "water main leak detection",
+      "acoustic logger",
+      "leak correlator",
+      "overnight leak logging",
+      "hydrant listening",
+      "leak survey"
+    ]
+  },
+  {
+    "url": "/turning-sewer-camera-footage-into-a-work-order",
+    "title": "Turning Sewer Camera Footage Into a Work Order",
+    "description": "What the next crew needs from a CCTV run before it can plan cleaning, repair, or another inspection.",
+    "headings": "Give the video a starting point The run that stops before the second manhole Give the next crew an action",
+    "body": "Somebody tells you there’s a bad spot in the sewer and the video is on the drive. You open it and see roots. Now tell me where they are, which direction the camera was traveling, and what section of pipe you’re looking at. If you can’t answer those three questions, the picture helps, but it’s going to take more work before anyone can act on it. Use the utility’s inspection procedure and record the segment IDs, the access point used to start, and the direction of travel. Know what the distance counter is referencing. If the operator stops and restarts, or inspects from the other end, make that obvious in the record. A defect marked sixty feet in is only meaningful when people know sixty feet from where. Record the observation using the utility’s accepted coding or reporting method. Link the video timestamp and distance to the observation so the reviewer can see the same thing. Note the reason for the inspection, too. A repeat blockage callout and a routine survey can lead to different follow-up decisions even when a picture looks similar. Picture a crew looking at a sewer with repeat backups. The camera gets partway through and reaches a section where the view is blocked. The operator sees a deposit, but can’t see beyond it. The useful record says how far the run got, what was visible, why it stopped, and what part of the segment remains uninspected. If the utility asks for cleaning and a second run, the next operator knows where to start looking. The camera also can’t establish the condition of a surface it couldn’t see. Flow, deposits, poor visibility, and access restrictions all change what the report can support. Call out those limits. A short clip of a defect doesn’t explain whether the rest of the reach was checked. A report can suggest a follow-up such as cleaning, another inspection, or condition review by the appropriate utility staff. Tie that action to the segment and location. Leave repair selection to the people responsible for evaluating the evidence and site conditions. If there’s a similar run from last year, use the same reference point when comparing where the observation shows up. The test is whether someone who wasn’t in the truck can find the right clip, tell where it was recorded, and see what needs to happen next. That’s how the camera run turns into something the utility can use.",
+    "aliases": [
+      "sewer camera footage",
+      "cctv sewer report",
+      "sewer inspection work order",
+      "sewer camera coding",
+      "sewer defect location",
+      "manhole to manhole",
+      "cctv sewer inspection report",
+      "pipe camera inspection limits"
+    ]
   }
 ]

@@ -2509,5 +2509,26 @@
       "district metered area",
       "water loss control"
     ]
+  },
+  {
+    "url": "/how-a-sewer-combo-truck-works",
+    "title": "How a Sewer Combo Truck Works",
+    "description": "The jet hose cleans inside the sewer main. The vacuum tube picks up debris at the manhole. See how the two work together.",
+    "headings": "What the jet hose does Where the vacuum tube goes Picture the third call on the same block What to leave in the work order Related reading References",
+    "body": "You pull the lid and the upstream manhole is standing high. The crew clears the restriction and the level drops. That tells you the sewer is passing flow again. Before you call the job done, ask two more questions. What came out of the line, and what was still in there when the truck left? Look at the two hoses on a sewer combo truck. The small, high-pressure jet hose goes into the sewer main. The big vacuum tube is lowered into the manhole where the crew is collecting debris. The jet gets the material moving. The vacuum picks it up and sends it to the truck’s debris tank. What the jet hose does The truck pumps water through a hose and out through a nozzle. Rear-facing jets help move the nozzle through the pipe. In a typical setup the crew works from the downstream manhole, and the jet brings loosened material back toward that manhole as the hose is retrieved. Different nozzles do different work. A nozzle that’s good at moving loose grit along the bottom has a different job from one that’s used to work on deposits stuck to the wall. Operators match the equipment and cleaning approach to the pipe material, condition, size, and what they suspect is in it. Think about what happens when you open a channel through a grease buildup. Water starts getting by, but there may still be material around the pipe. If the line keeps needing the same callout, write down where the restriction was and what the crew recovered. That gives the next operator something more to go on than “ran the jet.” Where the vacuum tube goes On a typical mainline cleaning job, the vacuum tube works down in the manhole. Put it where the jet brings the material back and it can pick up grit, grease chunks, and other solids before they settle again or wash into the next reach. The vacuum draws the material into the truck’s debris tank. From there it goes to an approved receiving point under the utility’s disposal procedures. A combo truck has a water tank and pump for the jet hose and a separate vacuum system and debris tank for pickup. If you’re looking at the truck from the street, the reel tells you where the jet hose feeds out. The big tube hanging from the boom is what the crew positions over the manhole to pick up what comes back. Picture the third call on the same block The first call got flow back. The second crew logged grease. On the third call, the crew recovers grease and grit again, and the restriction seems to be at about the same distance from the same manhole. That’s a reason to compare the work orders and bring in the camera crew once conditions allow a useful view. Use the same manhole IDs every time. Record which one the footage is measured from, the camera direction, and the distance to what you can see. Roots showing at one joint, material sitting in a low section, and a visibly displaced joint lead to different next steps. If water or debris hides the bottom of the pipe, note how much of the pipe you could actually see. Let the footage and repeat history drive the decision on whether this needs a shorter cleaning interval, further inspection, or a repair review. What to leave in the work order Where: Street, manhole IDs, the segment worked, and the reference point for any distance. What came out: Grease, grit, roots, wipes, or whatever you actually recovered, with an approximate quantity if you can estimate it. How it changed: What the crew saw before and after, whether normal flow returned, and any portion the crew couldn’t reach or assess. What happens next: Link the footage and record who needs to look at it, especially if this matches a previous call. Open manholes, traffic, sewage exposure, vacuum equipment, and high-pressure water all have their own hazards. Use trained operators and your utility’s work procedures. If the job requires entry, follow the applicable confined-space procedures for that work. Related reading Sewer Blockages and Overflows Sewer Inspection and CCTV Turning Sewer Camera Footage Into a Work Order Vac Trucks and Hydro Excavation References EPA overview of sewer cleaning techniques Oro Loma Sanitary District example of combination sewer cleaning OSHA guidance on sewer system entry",
+    "aliases": [
+      "sewer jetting",
+      "sewer vacuum cleaning",
+      "sewer cleaning truck",
+      "combo sewer truck",
+      "combination sewer cleaner",
+      "jet vac truck",
+      "jet/vac",
+      "sanitary sewer cleaning",
+      "sewer hydro jetting",
+      "recurring sewer blockage",
+      "sewer debris removal",
+      "sewer line cleaning"
+    ]
   }
 ]

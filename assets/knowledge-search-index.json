@@ -2344,5 +2344,58 @@
       "suspended valve",
       "utility rigging"
     ]
+  },
+  {
+    "url": "/gis-in-the-field-for-utility-crews",
+    "title": "GIS in the Field for Utility Crews",
+    "description": "What to do when the valve on the map and the valve in the street are in two different places.",
+    "headings": "The dot is only part of the record What to send back from the driveway Make sure the correction made it through",
+    "body": "The map shows the valve on the near side of the curb. The crew walks the curb twice, then finds a valve box on the other side of the driveway. Now you’ve got two questions. Is this the valve you came to find? If it is, how do you get the correction into the map the next crew will use? A GIS map gives you a location and a way to attach information to what’s there. A valve can have an asset ID, operating notes, an inspection history, and photographs. That’s useful if those records describe the actual valve. Standing over a box and dropping a pin tells you where you were standing. It doesn’t confirm what’s below it or which main it controls. Look for what was actually verified. Is the point from an old drawing, a field observation, or a survey? What did someone measure, and how? A phone position can help a crew get back to the area. A utility may require a higher-accuracy receiver or survey process for an official location. Follow the utility’s requirements before treating an approximate point as an exact location. Picture a crew exercising valves on a route where driveways have been rebuilt since the map was drawn. One box looks like the right one until someone finds a second lid under grass. The crew compares asset records, nearby features, and the utility’s verification notes. Then they submit a correction with the existing asset ID, the observed location, a photo wide enough to show the driveway, and a note about what was confirmed. If there’s still a question about which box belongs to the record, send that as a discrepancy. Don’t silently move or delete a point based on the first lid you find. Somebody may be planning a shutdown with that same map open. Mobile mapping is helpful in areas with weak service when the workflow supports offline work. But a note saved to a device still has to sync and get reviewed. Know which edits the crew can publish and which go to the GIS team for approval. If you’re the one reviewing it, send back the specific detail you need before the crew moves on to another job. The payoff comes months later. A different crew pulls up the same valve and sees where it is, how the location was verified, and what to expect when they take the lid off. That’s when the field note has done its job.",
+    "aliases": [
+      "utility gis",
+      "gis field maps",
+      "mobile utility mapping",
+      "water valve gis",
+      "gis corrections",
+      "asset mapping",
+      "field gps",
+      "gnss",
+      "water utility mapping"
+    ]
+  },
+  {
+    "url": "/digital-work-orders-and-utility-job-closeout",
+    "title": "Digital Work Orders and Utility Job Closeout",
+    "description": "What to capture before the trench is covered and how to make sure the information reaches the next crew.",
+    "headings": "Capture the things the fill will hide The coupling you can’t see in the after photo Make the closeout easy to finish",
+    "body": "The water’s back on, the truck is getting loaded, and somebody wants the trench filled so the road can open. That’s usually when the office needs a couple of details from the hole. If the only place those details live is in the foreman’s camera roll, you’re about to make the next person work for them. One wide photo shows where the repair sits in relation to the street, a curb, or another reference. A tighter photo can show the part, label, joint, or condition the crew needs to record. Attach both to the correct work order and say what each one shows. A hundred photos from the whole day are hard to use when nobody knows which trench or fitting they came from. Record the material or dimensions the crew actually verified, where the measurement was taken, and any change from the original plan. If the utility requires a separate as-built or GIS correction, route the field information there. Closing the ticket and updating the asset record can be two different steps. Picture a repair where the crew planned to change a short section but found an old transition just outside the dig. The final location shifts. A wide photo after paving shows a nice patch, but it gives the next crew very little about the coupling now under it. The useful record is the note and photo from before cover, tied to the reference points and asset or job number. If testing or return-to-service records are required, attach or link the records where the utility expects them. If they’re still pending, say what’s open and who has it. The word “complete” needs to mean the same thing to dispatch, the crew, and the person reviewing the job. Keep the form short enough that somebody can complete it at the end of a long shift. Separate fields the crew can verify from details the office already has. Give people a way to mark an item as unknown or pending. Check whether offline notes and photos synced before relying on the ticket as the final record. Try this after the next repair. Hand the work order to somebody who wasn’t there. Can they tell what changed, where it happened, and what is still open? If they need the foreman to explain three photos and a text message, those are the details worth capturing differently next time.",
+    "aliases": [
+      "digital work orders",
+      "utility work order",
+      "utility job closeout",
+      "field documentation",
+      "as-built photos",
+      "water main repair records",
+      "maintenance software",
+      "digital as builts",
+      "asset record"
+    ]
+  },
+  {
+    "url": "/estimating-and-scheduling-software-for-utility-contractors",
+    "title": "Estimating and Scheduling Software for Utility Contractors",
+    "description": "Follow one job from the quote request to the crew schedule, and see where the handoff can fall apart.",
+    "headings": "Give the request one place to live The job that was sold before it was ready What to judge the software on",
+    "body": "A customer calls for a tap and says they need it next week. The estimator starts a quote, the office starts looking at the schedule, and somebody asks whether the job is ready. Ready to quote and ready to send a crew are two different things. The software earns its keep when everybody can see which one they’re talking about. Start with the customer, location, requested work, due date, and who owns the next action. Keep the drawings, emails, and field photos tied to that request. If a measurement or site detail is still needed, give it an owner and an expected response. “Waiting on info” only helps if the next person can see exactly what is missing. For specialty utility work, the nominal size may get the request in the door. The quote may still depend on actual pipe OD, confirmed material, access, the fitting, and what the customer expects your crew to supply. Mark what is confirmed and what was used as an assumption. Keep that distinction visible when the quote moves to scheduling. Picture a branch connection quoted from photos while the excavation is still being arranged. The customer accepts. A date gets put on the calendar, but the field measurement hasn’t come back and the fitting is still to be confirmed. The schedule looks full and the customer thinks someone is coming. The foreman sees an address and a day, with no way to tell what could keep the job from going. Use the handoff to spell out the last few things that matter. Is the fitting in hand? Who is responsible for the excavation and access? Has the required information come back? If the date is tentative, make that clear in the schedule and with the customer. Give the crew a version of the scope they can use at the job, including who to call if the exposed conditions differ. Walk one real quote through whatever you use now. See how long it takes to find the latest revision, the person waiting on an answer, and the work the crew is expected to do. A shared tracker can cover a simple workflow. As the volume grows, a quoting or scheduling system can help keep contacts, revisions, equipment, and dates tied to one record. The screen matters less than whether people can trust what it says. After the job, record any change that affected price, time, or equipment. That’s the information that helps the next estimate get closer to how the work actually goes.",
+    "aliases": [
+      "utility estimating software",
+      "utility scheduling software",
+      "construction estimating workflow",
+      "utility quote tracker",
+      "quote handoff",
+      "field scheduling",
+      "utility job intake",
+      "contractor scheduling software"
+    ]
   }
 ]

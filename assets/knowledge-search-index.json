@@ -2639,5 +2639,22 @@
       "water column pressure",
       "hydrostatic pressure calculator"
     ]
+  },
+  {
+    "url": "/line-stop-flow-velocity-calculator",
+    "title": "Line Stop Flow Velocity Calculator",
+    "description": "Calculate average flow velocity in feet per second at a proposed line stop from GPM and the actual pipe inside diameter.",
+    "headings": "Enter flow and pipe ID Average flow velocity Use the flow at the stop See the calculation",
+    "body": "Knowledge Center / Field Operations Line Stop Flow Velocity Calculator Calculate average flow velocity in feet per second at a proposed line stop from GPM and the actual pipe inside diameter. ← All Field Tools Enter flow and pipe ID Look up pipe inside diameter (optional) Choose the markings on the pipe to load a reference ID. Verify the actual bore at the stop. Pipe type and OD series Choose pipe type Nominal size Choose size DR, SDR, or class Choose marking Loading pipe references… Use this inside diameter Open the Pipe Spec Finder for source tables Flow through the main (GPM) Use the expected flow at the stop during the work. Pipe inside diameter (in.) Use the actual bore, including lining or deposits where relevant. Flow direction (optional job note) Calculate velocity Load example Clear Enable JavaScript to use the calculator. Average flow velocity Enter GPM and the inside diameter, then select Calculate velocity. Average speed in the full pipe Flow direction entered Use the flow at the stop Confirm the flow rate and direction at the proposed location with the utility. Check the conditions expected during head insertion and removal, including changes when pumps cycle or a bypass opens. If the flow rate varies, calculate the expected cases with their corresponding flow rates and directions. Check the result against the documented limits for the actual line-stop head and setup. The result is the average velocity in the full, round pipe at the entered flow. The direction note records what you enter. Confirm direction separately, especially in looped mains or where operating changes can reverse flow. Line Stopping Water Mains · One Line Stop, Two Line Stops, or a Temporary Bypass? See the calculation Average velocity = volumetric flow rate ÷ cross-sectional area of the bore. With flow in US gallons per minute and ID in inches, average velocity in feet per second ≈ 0.4085 × GPM ÷ ID². UF/IFAS reference on flow and velocity .",
+    "aliases": [
+      "line stop velocity",
+      "line stop flow calculator",
+      "GPM to FPS",
+      "feet per second water flow",
+      "pipe velocity calculator",
+      "water main flow velocity",
+      "line stop flow rate",
+      "pipe ID and GPM"
+    ]
   }
 ]

@@ -47,6 +47,14 @@ body.cutter-page{margin:0;background:#0a1016;color:#f1f5fa;font-family:Inter,sys
 .cutter-notes code{overflow-wrap:anywhere}
 @media(max-width:760px){.cutter-panels{grid-template-columns:1fr}}
 @media(max-width:390px){.cutter-inputs{grid-template-columns:1fr}}
+.cutter-picker{margin:0 0 1rem;padding:.75rem .85rem;border:1px solid #415369;border-radius:.4rem;background:#0c1622}
+.cutter-picker summary{cursor:pointer;font-weight:700;color:#8dceff}
+.cutter-picker select{max-width:none}
+.cutter-picker-fields{display:grid;grid-template-columns:1fr 1fr;gap:.7rem;margin:.8rem 0}
+.cutter-picker-fields .pipe-family-select{grid-column:1/-1}
+.cutter-picker button:disabled,.cutter-picker select:disabled{opacity:.62;cursor:default}
+.cutter-picker p{margin:.55rem 0}
+.cutter-page #cutter-applied-pipe{padding:.65rem .75rem;border-inline-start:2px solid #68baff;background:#0c1622}
 </style>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-RQNLJW3FHK"></script>
 <script>
@@ -56,6 +64,7 @@ gtag('js', new Date());
 gtag('config', 'G-RQNLJW3FHK');
 </script>
 <script src="/assets/hot-tap-cutter-travel.js" defer></script>
+<script src="/assets/cutter-travel-pipe-picker.js" defer></script>
 </head>
 <body class="cutter-page">
 <header class="site-header">
@@ -72,6 +81,25 @@ gtag('config', 'G-RQNLJW3FHK');
   <div class="cutter-panels">
     <section class="cutter-panel" aria-labelledby="dimensions">
       <h2 id="dimensions">Enter your dimensions</h2>
+      <details id="cutter-pipe-picker" class="cutter-picker">
+        <summary>Look up pipe dimensions <small>(optional)</small></summary>
+        <p class="cutter-muted">Choose the standard and size series shown on the pipe. Catalog values are for planning. Verify the actual dimensions before the tap.</p>
+        <div class="cutter-picker-fields">
+          <label class="pipe-family-select" for="cutter-pipe-family">Pipe type and OD series
+            <select id="cutter-pipe-family" disabled><option value="">Choose pipe type</option></select>
+          </label>
+          <label for="cutter-pipe-size">Nominal size
+            <select id="cutter-pipe-size" disabled><option value="">Choose size</option></select>
+          </label>
+          <label for="cutter-pipe-class"><span id="cutter-pipe-class-label">DR, SDR, or class</span>
+            <select id="cutter-pipe-class" disabled><option value="">Choose marking</option></select>
+          </label>
+        </div>
+        <p id="cutter-picker-status" role="status" class="cutter-muted">Loading pipe references…</p>
+        <button type="button" id="apply-catalog-pipe" disabled>Use these pipe dimensions</button>
+        <p class="cutter-muted"><a href="/pipe-spec-finder">Open the Pipe Spec Finder for source tables</a></p>
+      </details>
+      <p id="cutter-applied-pipe" role="status" class="cutter-muted" hidden></p>
       <form id="cutter-form">
         <label for="units">Units</label>
         <select id="units"><option value="in">Inches</option><option value="mm">Millimeters</option></select>

@@ -2292,5 +2292,57 @@
       "dump truck pre shift inspection",
       "dump body support"
     ]
+  },
+  {
+    "url": "/hand-signals-on-utility-jobs",
+    "title": "Hand Signals on Utility Jobs",
+    "description": "Who gives the signal, what happens when the operator loses it, and why crane signals and truck backing need their own plan.",
+    "headings": "Decide which movement you’re directing The one person the operator can see If contact is lost, stop the move",
+    "body": "It looks simple when everything’s going right. The signal person makes a move with their hand, the operator moves the crane, and the fitting comes down where it belongs. Put the same fitting behind a trench shield where the operator can’t see it, add a truck that needs to back in, and suddenly there’s a lot riding on who’s talking to whom. If you’re signaling a crane, use the required signaling method for the operation. OSHA’s standard crane hand-signal chart shows moves such as hoist, lower, swing, stop, and emergency stop. Use it to get familiar with the terms and illustrations. Being able to recognize a few signals is only one part of qualifying as a crane signal person. The role also requires understanding how the equipment behaves and being evaluated for the work. For truck backing, the driver and spotter should agree on the signals for that move before it starts. A person directing a truck next to the crane is doing a different job from the person communicating with the crane operator. If both operations are happening in the same area, make the roles clear so a motion aimed at one operator doesn’t get picked up by the other. Picture a crew setting a valve into an excavation. The operator can see the signal person, but the fitting drops out of sight behind the shield. Somebody on the other side of the hole sees it coming close to the wall and starts waving. That’s when a little confusion can make the job stop in a hurry. For covered crane operations, one person gives routine signals at a time. Anyone who sees a safety problem can give a stop or emergency stop signal. If the designated signal person needs information from another crew member, work that communication into the lift plan. The operator should know who’s directing the move and what to do when the signal changes or disappears. A truck passes, the signal person steps behind a cabinet, or the radio cuts out right at the point where the crew needs it. During an operation that requires signals, the operator must safely stop if that communication is interrupted and wait until contact is restored and a proper signal is understood. Agree on how you’re going to handle that before the first lift. It’s a much easier conversation with the load still on the ground. Take thirty seconds at the start. Who’s signaling? Where will they stand? What happens if that spot stops working? Those are questions everyone on the crew ought to be able to answer.",
+    "aliases": [
+      "construction hand signals",
+      "crane hand signals",
+      "standard crane hand signals",
+      "signal person",
+      "crane signal chart",
+      "stop signal",
+      "emergency stop signal",
+      "utility crew signals"
+    ]
+  },
+  {
+    "url": "/being-a-spotter-on-utility-jobs",
+    "title": "Being a Spotter on Utility Jobs",
+    "description": "How a truck spotter plans the move, stays visible to the driver, and stops the job when the view changes.",
+    "headings": "Walk the move before the wheels turn The dump truck that blocks its own spotter The alarm is one part of the setup",
+    "body": "“Back him in” sounds like a five-second assignment. Walk the route first and you may find a hose across the pavement, an open service-body door, and a person about to come out of the hole. The driver can see some of that. The spotter is there to help manage the part the driver can’t see. Agree on where the truck is going, what needs to stay clear, where the driver can see you, and what signals you’ll use. Look at the swing of the front end as well as the space behind the truck. Pick a position outside the vehicle’s path and clear of pinch points, with an escape route. If you’d have to squeeze between the truck and fixed equipment to see the corner you care about, stop and solve that before the truck moves. Keep your attention on the move. This is a bad time to be pulling hose, looking at your phone, or telling another crew where to put its tools. The driver needs you in sight, and you need enough of a view to know when the path changes. Picture backing a dump truck toward a road cut. You start where the driver can see you in the mirror. The truck turns a little to line up with the spot, and the bed blocks the view. From your side there’s still plenty of room. From the driver’s seat, you just disappeared. That’s the stop. Reset the spotter’s position and get contact back before moving. If a pedestrian or a crew member enters the area, stop and get the path clear. A signal that was good a second ago can stop being good before the truck has moved another foot. An alarm can warn people that a truck is backing. A camera can show areas that are hard to see in a mirror. Neither tells the crew whether somebody just walked into a blind spot you haven’t checked. Use the applicable site backing plan and vehicle requirements. OSHA’s backing guidance recommends that drivers stop immediately if they lose sight of the spotter. The rule for covered off-highway construction vehicles with obstructed rear views also addresses alarms or safe backing signals from an observer. A spotter does more than wave the truck in. You give the driver a way to stop the move before a person, a piece of equipment, or a tight corner becomes a problem.",
+    "aliases": [
+      "spotter",
+      "truck spotter",
+      "backing spotter",
+      "spotter hand signals",
+      "ground guide",
+      "backup alarm",
+      "preventing backovers",
+      "truck blind spots",
+      "utility truck backing"
+    ]
+  },
+  {
+    "url": "/tag-lines-when-lifting-equipment",
+    "title": "Tag Lines When Lifting Equipment",
+    "description": "What a tag line can help control, why its path matters, and when the crew needs to stop and reset the lift.",
+    "headings": "What the line is there to do The line has a path of its own Talk through the landing",
+    "body": "A valve can look square to the excavation when it comes off the truck. Then it turns a little as it clears the bed, and the flange is facing a different direction when it gets to the hole. That’s one reason crews think about a tag line before they pick it up. The time to figure out how you’ll control a turn is while the load is still on the ground. A tag line gives the crew a way to help guide orientation or control rotation from a planned position. The rigging carries the load. If the load hangs badly or starts moving in a way the crew didn’t plan for, stop and have the setup reviewed. A person on the ground should never have to fight the weight of a moving load to make the lift work. For covered crane operations, OSHA calls for a tag or restraint line when needed to prevent hazardous rotation. That’s a reason to discuss what the load could do, what’s around it, and whether the setup gives the crew a safe position to manage it. Use the applicable lift plan and procedures, including any restrictions for the conditions at that job. Picture a rectangular fitting being set next to a trench shield. The crew plans for the fitting to turn slightly before it lands. The load path looks clear, but the line would have to pass between a truck step and a pile of fittings. Once the crane moves, the line could snag. That’s a problem to see and fix before anything is in the air. Think about where the person handling the line will stand as the load moves and where the loose line can go. Keep clear of the suspended load, pinch points, and loops of rope. Never wrap the line around your hand or body. If it snags or controlling the load pulls you toward a place you can’t safely stand, stop the operation and reset through the crew’s planned communication. Chasing the line under the load makes a small problem worse. A lift can look clean right up until the last foot. Know where the fitting is supposed to land, what will support it, and who will call for a stop if the angle is wrong. Plan for how the line and rigging come away after the load is stable. If the safe position disappears as the fitting comes down, work that out before the lift. The best time to settle where everybody stands is before there’s anything hanging over the hole.",
+    "aliases": [
+      "tag line lifting",
+      "crane tag line",
+      "tagline rigging",
+      "load control line",
+      "tag line safety",
+      "load rotation",
+      "suspended valve",
+      "utility rigging"
+    ]
   }
 ]

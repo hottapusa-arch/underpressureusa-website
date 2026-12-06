@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Water in a Pipe Calculator | Under Pressure USA</title>
+<meta name="description" content="Calculate gallons per foot, total pipe volume, and time to move one pipe volume at a steady flow rate.">
+<link rel="canonical" href="https://underpressureusa.us/water-in-a-pipe-calculator">
+<link rel="stylesheet" href="/style.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Inter:wght@400;600;700;800&amp;display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+body.cutter-page{margin:0;background:#0a1016;color:#f1f5fa;font-family:Inter,system-ui,sans-serif;line-height:1.6}
+.cutter-page .site-header{position:relative;inset:auto;display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:1rem max(1.25rem,calc((100% - 1160px)/2));background:#090e14;backdrop-filter:none}
+.cutter-page .brand img{display:block;width:4.25rem;height:auto}
+.cutter-page .site-header nav{display:flex;flex-wrap:wrap;gap:1rem}
+.cutter-page a{color:#68baff;text-underline-offset:.2em}
+.cutter-page main{width:min(1100px,calc(100% - 2.5rem));margin:0 auto;padding:clamp(2rem,6vw,4.4rem) 0 4rem}
+.cutter-intro{max-width:760px;margin-bottom:2rem}
+.cutter-intro .eyebrow{color:#68baff}
+.cutter-page h1{font:400 clamp(2.65rem,7.5vw,6.2rem)/.98 Anton,Impact,sans-serif;text-transform:uppercase;letter-spacing:.01em;margin:.65rem 0 1.05rem;color:#f4f7fb}
+.cutter-page h2{font-size:clamp(1.3rem,2vw,1.65rem);line-height:1.25;margin:0 0 .85rem}
+.cutter-page p{margin:.55rem 0 1rem}
+.cutter-panels{display:grid;grid-template-columns:1.1fr 1fr;gap:1rem;align-items:start}
+.cutter-panel{padding:clamp(1rem,3vw,1.75rem);background:#111a24;border:1px solid #304052;border-radius:.75rem;min-width:0}
+.cutter-inputs{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin:1rem 0 1.25rem}
+.cutter-page label{display:block;color:#f1f5fa;font-size:.93rem;font-weight:700}
+.cutter-page input,.cutter-page select{width:100%;margin-top:.3rem;min-height:2.8rem;background:#09111b;color:#f1f5fa;border:1px solid #637488;border-radius:.35rem;padding:.5rem .65rem;font:inherit}
+.cutter-page select{max-width:12rem}
+.cutter-page small,.cutter-muted{color:#bccad8;font-size:.89rem}
+.cutter-actions{display:flex;flex-wrap:wrap;gap:.55rem}
+.cutter-page button{padding:.6rem .9rem;min-height:2.8rem;border:1px solid #637488;border-radius:.35rem;background:#152535;color:#f1f5fa;font:inherit;font-weight:700;cursor:pointer}
+.cutter-page button[type=submit]{background:#1388e6;border-color:#70bdff;color:#071624}
+.cutter-page :focus-visible{outline:3px solid #91ceff;outline-offset:3px}
+.cutter-error{color:#ffb3ab;font-weight:700;min-height:1.65rem}
+.cutter-results{margin:0}
+.cutter-results div{padding:.75rem 0;border-bottom:1px solid #304052}
+.cutter-results div:last-child{border:0}
+.cutter-results dt{font-weight:700}
+.cutter-results dd{margin:0;font-size:clamp(1.55rem,4vw,2.3rem);line-height:1.2;color:#8dceff;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+.cutter-notes{max-width:790px;margin:2rem 0 0}
+.cutter-notes summary{cursor:pointer;font-weight:700}
+.cutter-notes details{border-block-start:1px solid #304052;padding-top:.8rem;margin-top:1rem}
+.cutter-notes ul{padding-left:1.35rem}
+.cutter-notes code{overflow-wrap:anywhere}
+@media(max-width:760px){.cutter-panels{grid-template-columns:1fr}}
+@media(max-width:390px){.cutter-inputs{grid-template-columns:1fr}}
+.volume-picker{margin:0 0 1rem;padding:.75rem .85rem;border:1px solid #415369;border-radius:.4rem;background:#0c1622}
+.volume-picker summary{cursor:pointer;color:#8dceff;font-weight:700}
+.volume-picker select{max-width:none}
+.volume-picker .volume-family{grid-column:1/-1}
+.volume-picker button:disabled,.volume-picker select:disabled{opacity:.62}
+#volume-applied{padding:.65rem .75rem;border-inline-start:2px solid #68baff;background:#0c1622}
+.cutter-results [hidden]{display:none}
+</style>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-RQNLJW3FHK"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-RQNLJW3FHK');
+</script>
+<script src="/assets/water-in-a-pipe.js" defer></script>
+</head>
+<body class="cutter-page">
+<header class="site-header">
+  <a class="brand" href="/" aria-label="Under Pressure USA home"><img src="/assets/images/logo.png" alt="Under Pressure USA"></a>
+  <nav aria-label="Main navigation"><a href="/learn">Learn</a><a href="/shop">Shop</a></nav>
+</header>
+<main>
+  <header class="cutter-intro">
+    <p class="eyebrow">Knowledge Center / Field Operations</p>
+    <h1>Water in a Pipe Calculator</h1>
+    <p>Calculate gallons per foot, total pipe volume, and time to move one pipe volume at a steady flow rate.</p>
+    <p><a href="/field-tools">← All Field Tools</a></p>
+  </header>
+  <div class="cutter-panels">
+    <section class="cutter-panel" aria-labelledby="volume-dimensions">
+      <h2 id="volume-dimensions">Enter your dimensions</h2>
+      <details id="volume-pipe-picker" class="volume-picker">
+        <summary>Look up pipe inside diameter <small>(optional)</small></summary>
+        <p class="cutter-muted">Use the pipe marking to choose a catalog reference. Use a verified inside diameter for the actual run when available.</p>
+        <div class="cutter-inputs">
+          <div class="volume-family"><label for="volume-family">Pipe type and OD series</label><select id="volume-family" disabled><option value="">Choose pipe type</option></select></div>
+          <div><label for="volume-size">Nominal size</label><select id="volume-size" disabled><option value="">Choose size</option></select></div>
+          <div><label id="volume-class-label" for="volume-class">DR, SDR, or class</label><select id="volume-class" disabled><option value="">Choose marking</option></select></div>
+        </div>
+        <p id="volume-lookup-status" class="cutter-muted" role="status">Loading pipe references…</p>
+        <button type="button" id="apply-volume-id" disabled>Use this inside diameter</button>
+        <p><a href="/pipe-spec-finder">Open the Pipe Spec Finder for source tables</a></p>
+      </details>
+      <p id="volume-applied" class="cutter-muted" role="status" hidden></p>
+      <form id="volume-form">
+        <div class="cutter-inputs">
+          <div><label for="volume-id">Inside diameter (in.)</label><input type="number" id="volume-id" inputmode="decimal" step="any" min="0" required aria-describedby="volume-id-note"><small id="volume-id-note">Enter the bore in inches.</small></div>
+          <div><label for="volume-length">Length of pipe (ft)</label><input type="number" id="volume-length" inputmode="decimal" step="any" min="0" required></div>
+          <div><label for="volume-flow">Steady flow (gpm) <small>(optional)</small></label><input type="number" id="volume-flow" inputmode="decimal" step="any" min="0" aria-describedby="volume-flow-note"><small id="volume-flow-note">Use the flow rate for this run.</small></div>
+        </div>
+        <div class="cutter-actions">
+          <button type="submit">Calculate gallons</button>
+          <button type="button" id="volume-example">Load example</button>
+          <button type="reset">Clear</button>
+        </div>
+        <p id="volume-error" class="cutter-error" role="alert"></p>
+      </form>
+      <noscript><p>Enable JavaScript to use the calculator.</p></noscript>
+    </section>
+    <section class="cutter-panel" aria-labelledby="volume-estimate">
+      <h2 id="volume-estimate">Estimated water volume</h2>
+      <div aria-live="polite" aria-atomic="true">
+        <p id="volume-prompt" class="cutter-muted">Enter the inside diameter and length, then select Calculate gallons.</p>
+        <dl id="volume-results" class="cutter-results" hidden>
+          <div><dt>Water per foot</dt><dd id="volume-per-foot"></dd></div>
+          <div><dt>Total water in the run</dt><dd id="volume-total"></dd></div>
+          <div id="volume-time-row" hidden><dt>Time to move one pipe volume</dt><dd id="volume-time"></dd></div>
+        </dl>
+      </div>
+    </section>
+  </div>
+  <section class="cutter-notes" aria-labelledby="volume-model">
+    <h2 id="volume-model">What the estimate covers</h2>
+    <p>The calculator assumes the pipe is full, round, and the same inside diameter for the entire length. For a run that changes size, calculate each section and add the gallons. Account separately for branches and other volumes in the system.</p>
+    <p>One pipe volume is a quantity estimate. Mixing, branches, and changing flow can affect how water actually moves through a main. Use the utility’s flushing or disinfection procedure to establish the job’s acceptance requirements.</p>
+    <p><a href="/water-main-flushing">Water Main Flushing</a> · <a href="/measure-pipe-outside-diameter">How to Measure Pipe OD in the Field</a></p>
+    <details>
+      <summary>See the calculation</summary>
+      <p>Gallons per foot = π × (inside diameter in inches ÷ 2)² × 12 ÷ 231. Total gallons = gallons per foot × length in feet. Minutes per pipe volume = total gallons ÷ steady flow in gallons per minute.</p>
+      <p>One US liquid gallon is exactly 231 cubic inches. <a href="https://nvlpubs.nist.gov/nistpubs/hb/2026/NIST.HB.44-2026.pdf#page=547">NIST unit conversion table</a>.</p>
+    </details>
+  </section>
+</main>
+</body>
+</html>

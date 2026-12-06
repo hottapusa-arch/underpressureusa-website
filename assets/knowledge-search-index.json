@@ -2604,5 +2604,23 @@
       "C151 ductile iron pressure classes",
       "ductile iron thickness class 50 51 52 53 54 55 56"
     ]
+  },
+  {
+    "url": "/water-in-a-pipe-calculator",
+    "title": "Water in a Pipe Calculator",
+    "description": "Calculate gallons per foot, total pipe volume, and time to move one pipe volume at a steady flow rate.",
+    "headings": "Enter your dimensions Estimated water volume What the estimate covers",
+    "body": "Knowledge Center / Field Operations Water in a Pipe Calculator Calculate gallons per foot, total pipe volume, and time to move one pipe volume at a steady flow rate. ← All Field Tools Enter your dimensions Look up pipe inside diameter (optional) Use the pipe marking to choose a catalog reference. Use a verified inside diameter for the actual run when available. Pipe type and OD series Choose pipe type Nominal size Choose size DR, SDR, or class Choose marking Loading pipe references… Use this inside diameter Open the Pipe Spec Finder for source tables Inside diameter (in.) Enter the bore in inches. Length of pipe (ft) Steady flow (gpm) (optional) Use the flow rate for this run. Calculate gallons Load example Clear Enable JavaScript to use the calculator. Estimated water volume Enter the inside diameter and length, then select Calculate gallons. Water per foot Total water in the run Time to move one pipe volume What the estimate covers The calculator assumes the pipe is full, round, and the same inside diameter for the entire length. For a run that changes size, calculate each section and add the gallons. Account separately for branches and other volumes in the system. One pipe volume is a quantity estimate. Mixing, branches, and changing flow can affect how water actually moves through a main. Use the utility’s flushing or disinfection procedure to establish the job’s acceptance requirements. Water Main Flushing · How to Measure Pipe OD in the Field See the calculation Gallons per foot = π × (inside diameter in inches ÷ 2)² × 12 ÷ 231. Total gallons = gallons per foot × length in feet. Minutes per pipe volume = total gallons ÷ steady flow in gallons per minute. One US liquid gallon is exactly 231 cubic inches. NIST unit conversion table .",
+    "aliases": [
+      "water in a pipe",
+      "pipe volume calculator",
+      "gallons in a pipe",
+      "gallons per foot",
+      "water main volume",
+      "water pipe capacity",
+      "pipe fill time",
+      "pipe volume at GPM",
+      "time to move a pipe volume"
+    ]
   }
 ]

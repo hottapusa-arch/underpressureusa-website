@@ -2568,5 +2568,41 @@
       "hot tap cutter travel",
       "cutter stroke estimate"
     ]
+  },
+  {
+    "url": "/field-tools",
+    "title": "Field Tools",
+    "description": "Calculators and manufacturer-backed pipe specs for water and sewer utility work.",
+    "headings": "Hot Tap Cutter Travel Calculator Pipe Spec Finder",
+    "body": "Knowledge Center / Field Operations Field Tools Calculators and manufacturer-backed pipe specs for water and sewer utility work. ← Back to Knowledge Center Hot Tap Cutter Travel Calculator Estimate travel from first cutter-tooth contact or first pilot contact on round pipe. Pipe Spec Finder Look up PVC, HDPE, and ductile iron by standard, OD series, nominal size, and class.",
+    "aliases": [
+      "utility calculators",
+      "waterworks tools",
+      "utility field tools",
+      "pipe lookup"
+    ]
+  },
+  {
+    "url": "/pipe-spec-finder",
+    "title": "Pipe Spec Finder",
+    "description": "Look up water pipe dimensions and pressure ratings by standard, OD series, nominal size, and DR, SDR, pressure class, or thickness class.",
+    "headings": "What to verify at the job",
+    "body": "Knowledge Center / Field Operations Pipe Spec Finder Look up water pipe dimensions and pressure ratings by standard, OD series, nominal size, and DR, SDR, pressure class, or thickness class. ← Back to Field Tools Pipe standard and OD series Compare standards and series Nominal size Choose size DR, SDR, or class Choose marking Compare 14 in. DR 21 Enable JavaScript to look up pipe specs. Loading pipe dimensions and class tables… What to verify at the job Start with the printline. C900, D2241, and C906 can use different OD series. A nominal size or DR by itself can match several pipes. Ductile iron markings such as PC 350 and thickness class 52 identify different things. These are reference dimensions and ratings from the linked tables. Confirm the actual marking, dimensions, standard edition, manufacturer documentation, and approved project requirements before selecting a fitting or evaluating working pressure. Follow the approved trench detail for the actual bedding, haunching, and backfill. See Pipe Bedding, Haunching, and Backfill . Catalog coverage C900 PVC CIOD, including separate historical C900 class references for older markings. ASTM D2241 PVC IPS and PIP, including selected SDR 64 and SDR 81 entries. PE4710 HDPE IPS and DIPS as documented in the listed charts. AWWA C150 / C151 ductile iron Classes 150, 200, 250, 300 and 350, and special thickness Classes 50–56, where documented for the size. The catalog is limited to source-backed rows. C900 IPS, ASTM D2241 annex options such as SDR 11 and SDR 35, and HDPE CTS, SIDR, legacy resins, and unlisted DRs need their own tables. Check the manufacturer and applicable standard for those markings.",
+    "aliases": [
+      "SDR 21",
+      "DR 21",
+      "pipe specifications",
+      "pipe dimensions",
+      "pipe rating lookup",
+      "C900 PVC pressure class",
+      "HDPE pipe lookup",
+      "PE4710",
+      "C900 pipe dimensions",
+      "ASTM D2241 SDR classes",
+      "HDPE IPS DIPS dimensions",
+      "C906 PE4710 pressure class",
+      "C151 ductile iron pressure classes",
+      "ductile iron thickness class 50 51 52 53 54 55 56"
+    ]
   }
 ]

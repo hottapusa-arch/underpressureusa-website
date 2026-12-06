@@ -1,0 +1,32 @@
+*{box-sizing:border-box}
+body.field-tools-page{margin:0;background:#0a1016;color:#f1f5fa;font-family:Inter,system-ui,sans-serif;line-height:1.6}
+.field-tools-page .site-header{position:relative;inset:auto;display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:1rem max(1.25rem,calc((100% - 1160px)/2));background:#090e14;backdrop-filter:none}
+.field-tools-page .brand img{display:block;width:4.25rem;height:auto}
+.field-tools-page nav{display:flex;flex-wrap:wrap;gap:1rem}
+.field-tools-page a{color:#78c4ff;text-underline-offset:.2em}
+.field-tools-page main{width:min(1100px,calc(100% - 2.5rem));margin:auto;padding:clamp(2rem,6vw,4.4rem) 0 4rem}
+.field-tools-page h1{font:400 clamp(2.75rem,8vw,6rem)/.98 Anton,Impact,sans-serif;text-transform:uppercase;margin:.6rem 0 1rem}
+.field-tools-page h2{font-size:1.45rem;line-height:1.2;margin:0 0 .7rem}
+.field-tools-page h3{font-size:1.09rem;margin:1.25rem 0 .3rem}
+.field-tools-page p{margin:.4rem 0 .8rem}
+.tools-intro{max-width:730px;margin-bottom:1.75rem}
+.tools-intro .eyebrow{color:#78c4ff}
+.tools-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}
+.tools-card,.pipe-filters{background:#111a24;border:1px solid #344557;border-radius:.7rem;padding:clamp(1rem,3vw,1.55rem);min-width:0}
+.tools-card p,.tool-note,.pipe-status{color:#c6d3df}
+.pipe-filters{margin-bottom:1.25rem}
+.pipe-fields{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;margin:0 0 1rem}
+.field-tools-page label{display:block;font-weight:700}
+.field-tools-page select{display:block;width:100%;margin-top:.25rem;min-height:2.8rem;border:1px solid #637488;border-radius:.35rem;background:#09111b;color:#f1f5fa;padding:.45rem;font:inherit}
+.field-tools-page button{padding:.55rem .85rem;min-height:2.8rem;background:#17324a;color:#f1f5fa;border:1px solid #6f9fc4;border-radius:.35rem;font:inherit;cursor:pointer}
+.field-tools-page :focus-visible{outline:3px solid #91ceff;outline-offset:3px}
+.pipe-rating{color:#a0d4ff;font-size:1.75rem;font-weight:800;line-height:1.15}
+.pipe-card dl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.75rem;margin:1.15rem 0}
+.pipe-card dl div{border-top:1px solid #344557;padding-top:.4rem}
+.pipe-card dt{font-size:.85rem;color:#c6d3df}
+.pipe-card dd{margin:0;font-weight:700;overflow-wrap:anywhere}
+.pipe-card ul{padding-left:1.15rem;margin:.25rem 0 0}
+.pipe-card a{overflow-wrap:anywhere}
+.tool-note{max-width:760px;margin-top:1.5rem}
+@media(max-width:700px){.tools-grid,.pipe-fields{grid-template-columns:1fr}}
+.field-tools-page fieldset{padding:0;margin:0;border:0;min-width:0}

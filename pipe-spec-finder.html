@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pipe Spec Finder | Under Pressure USA</title>
+<meta name="description" content="Look up water pipe dimensions and pressure ratings by standard, OD series, nominal size, and DR, SDR, pressure class, or thickness class.">
+<link rel="canonical" href="https://underpressureusa.us/pipe-spec-finder">
+<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/assets/field-tools.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Inter:wght@400;600;700;800&amp;display=swap" rel="stylesheet">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-RQNLJW3FHK"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-RQNLJW3FHK');
+</script>
+<script src="/assets/pipe-spec-finder-standards.js" defer></script>
+</head>
+<body class="field-tools-page">
+<header class="site-header">
+  <a class="brand" href="/" aria-label="Under Pressure USA home"><img src="/assets/images/logo.png" alt="Under Pressure USA"></a>
+  <nav aria-label="Main navigation"><a href="/learn">Learn</a><a href="/shop">Shop</a></nav>
+</header>
+<main>
+  <header class="tools-intro">
+    <p class="eyebrow">Knowledge Center / Field Operations</p>
+    <h1>Pipe Spec Finder</h1>
+    <p>Look up water pipe dimensions and pressure ratings by standard, OD series, nominal size, and DR, SDR, pressure class, or thickness class.</p>
+    <p><a href="/field-tools">← Back to Field Tools</a></p>
+  </header>
+  <form id="pipe-form" class="pipe-filters">
+  <fieldset id="pipe-selectors" disabled>
+    <div class="pipe-fields">
+      <label for="pipe-family">Pipe standard and OD series<select id="pipe-family"><option value="">Compare standards and series</option></select></label>
+      <label for="pipe-size">Nominal size<select id="pipe-size"><option value="">Choose size</option></select></label>
+      <label for="pipe-ratio"><span id="pipe-class-label">DR, SDR, or class</span><select id="pipe-ratio"><option value="">Choose marking</option></select></label>
+    </div>
+    <button id="pipe-example" type="button">Compare 14 in. DR 21</button>
+  </fieldset>
+</form>
+<noscript><p>Enable JavaScript to look up pipe specs.</p></noscript>
+<p class="pipe-status" id="pipe-status" role="status">Loading pipe dimensions and class tables…</p>
+<div id="pipe-results" class="tools-grid" aria-label="Pipe specification results"></div>
+<section class="tool-note" aria-labelledby="pipe-notes">
+  <h2 id="pipe-notes">What to verify at the job</h2>
+  <p>Start with the printline. C900, D2241, and C906 can use different OD series. A nominal size or DR by itself can match several pipes. Ductile iron markings such as <strong>PC 350</strong> and <strong>thickness class 52</strong> identify different things.</p>
+  <p>These are reference dimensions and ratings from the linked tables. Confirm the actual marking, dimensions, standard edition, manufacturer documentation, and approved project requirements before selecting a fitting or evaluating working pressure.</p>
+  <p>Follow the approved trench detail for the actual bedding, haunching, and backfill. See <a href="/pipe-bedding-haunching-and-backfill">Pipe Bedding, Haunching, and Backfill</a>.</p>
+  <details>
+    <summary>Catalog coverage</summary>
+    <ul>
+      <li>C900 PVC CIOD, including separate historical C900 class references for older markings.</li>
+      <li>ASTM D2241 PVC IPS and PIP, including selected SDR 64 and SDR 81 entries.</li>
+      <li>PE4710 HDPE IPS and DIPS as documented in the listed charts.</li>
+      <li>AWWA C150 / C151 ductile iron Classes 150, 200, 250, 300 and 350, and special thickness Classes 50–56, where documented for the size.</li>
+    </ul>
+    <p>The catalog is limited to source-backed rows. C900 IPS, ASTM D2241 annex options such as SDR 11 and SDR 35, and HDPE CTS, SIDR, legacy resins, and unlisted DRs need their own tables. Check the manufacturer and applicable standard for those markings.</p>
+  </details>
+</section>
+</main>
+</body>
+</html>

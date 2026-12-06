@@ -1,0 +1,6278 @@
+[
+  {
+    "id": "c900",
+    "label": "C900 PVC · CIOD",
+    "standard": "AWWA C900",
+    "series": "CIOD",
+    "kind": "DR",
+    "ratingLabel": "Reference pressure class at 73 °F",
+    "wallLabel": "Reference minimum wall",
+    "idLabel": "Estimated bore at stated wall",
+    "joint": "Gasketed bell-and-spigot is common. Verify joint style, gasket, restraint, and certification on the actual product.",
+    "installation": "Use the approved trench section for bedding, haunch support, embedment and compaction. See the manufacturer installation guide and AWWA C605.",
+    "sources": [
+      [
+        "Hydraulic Institute PVC pipe dimension tables",
+        "https://datatool.pumps.org/piping-materials-iv/plastic-pvc-pipe"
+      ],
+      [
+        "Westlake C900-22 published dimensions and ratings",
+        "https://www.westlakepipe.com/sites/default/files/2024-10/mu-ps-001-us-en-0924.1_c900-ib-pvc-pressure-pipe.pdf"
+      ],
+      [
+        "Westlake C900 installation guide",
+        "https://www.westlakepipe.com/sites/default/files/2025-10/mu-ig-013-us-en-1025.1_c900-pvc-c909-pvco.pdf"
+      ],
+      [
+        "Westlake historical pressure-class bulletin",
+        "https://www.westlakepipe.com/sites/default/files/PI-TB-001-US-EN-0522.1_AWWA-C900-Pressure-Class-Explanation.pdf"
+      ]
+    ],
+    "note": "These are CIOD reference entries. C900 IPS, vintage markings, and FM listings require their own product or rating verification. Older C900 may show lower class numbers for the same DR.",
+    "sizes": [
+      {
+        "size": 4.0,
+        "class": 14.0,
+        "psi": 305,
+        "od": 4.8,
+        "wall": 0.343,
+        "id": 4.114
+      },
+      {
+        "size": 4.0,
+        "class": 18.0,
+        "psi": 235,
+        "od": 4.8,
+        "wall": 0.267,
+        "id": 4.266
+      },
+      {
+        "size": 4.0,
+        "class": 21.0,
+        "psi": 200,
+        "od": 4.8,
+        "wall": 0.229,
+        "id": 4.342
+      },
+      {
+        "size": 4.0,
+        "class": 25.0,
+        "psi": 165,
+        "od": 4.8,
+        "wall": 0.192,
+        "id": 4.416
+      },
+      {
+        "size": 4.0,
+        "class": 27.5,
+        "psi": 150,
+        "od": 4.8,
+        "wall": 0.175,
+        "id": 4.45
+      },
+      {
+        "size": 6.0,
+        "class": 14.0,
+        "psi": 305,
+        "od": 6.9,
+        "wall": 0.493,
+        "id": 5.914
+      },
+      {
+        "size": 6.0,
+        "class": 18.0,
+        "psi": 235,
+        "od": 6.9,
+        "wall": 0.383,
+        "id": 6.134
+      },
+      {
+        "size": 6.0,
+        "class": 21.0,
+        "psi": 200,
+        "od": 6.9,
+        "wall": 0.329,
+        "id": 6.242
+      },
+      {
+        "size": 6.0,
+        "class": 25.0,
+        "psi": 165,
+        "od": 6.9,
+        "wall": 0.276,
+        "id": 6.348
+      },
+      {
+        "size": 6.0,
+        "class": 27.5,
+        "psi": 150,
+        "od": 6.9,
+        "wall": 0.251,
+        "id": 6.398
+      },
+      {
+        "size": 8.0,
+        "class": 14.0,
+        "psi": 305,
+        "od": 9.05,
+        "wall": 0.646,
+        "id": 7.758
+      },
+      {
+        "size": 8.0,
+        "class": 18.0,
+        "psi": 235,
+        "od": 9.05,
+        "wall": 0.503,
+        "id": 8.044
+      },
+      {
+        "size": 8.0,
+        "class": 21.0,
+        "psi": 200,
+        "od": 9.05,
+        "wall": 0.431,
+        "id": 8.188
+      },
+      {
+        "size": 8.0,
+        "class": 25.0,
+        "psi": 165,
+        "od": 9.05,
+        "wall": 0.362,
+        "id": 8.326
+      },
+      {
+        "size": 8.0,
+        "class": 27.5,
+        "psi": 150,
+        "od": 9.05,
+        "wall": 0.329,
+        "id": 8.392
+      },
+      {
+        "size": 10.0,
+        "class": 14.0,
+        "psi": 305,
+        "od": 11.1,
+        "wall": 0.793,
+        "id": 9.514
+      },
+      {
+        "size": 10.0,
+        "class": 18.0,
+        "psi": 235,
+        "od": 11.1,
+        "wall": 0.617,
+        "id": 9.866
+      },
+      {
+        "size": 10.0,
+        "class": 21.0,
+        "psi": 200,
+        "od": 11.1,
+        "wall": 0.529,
+        "id": 10.042
+      },
+      {
+        "size": 10.0,
+        "class": 25.0,
+        "psi": 165,
+        "od": 11.1,
+        "wall": 0.444,
+        "id": 10.212
+      },
+      {
+        "size": 10.0,
+        "class": 27.5,
+        "psi": 150,
+        "od": 11.1,
+        "wall": 0.404,
+        "id": 10.292
+      },
+      {
+        "size": 12.0,
+        "class": 14.0,
+        "psi": 305,
+        "od": 13.2,
+        "wall": 0.943,
+        "id": 11.314
+      },
+      {
+        "size": 12.0,
+        "class": 18.0,
+        "psi": 235,
+        "od": 13.2,
+        "wall": 0.733,
+        "id": 11.734
+      },
+      {
+        "size": 12.0,
+        "class": 21.0,
+        "psi": 200,
+        "od": 13.2,
+        "wall": 0.629,
+        "id": 11.942
+      },
+      {
+        "size": 12.0,
+        "class": 25.0,
+        "psi": 165,
+        "od": 13.2,
+        "wall": 0.528,
+        "id": 12.144
+      },
+      {
+        "size": 12.0,
+        "class": 27.5,
+        "psi": 150,
+        "od": 13.2,
+        "wall": 0.48,
+        "id": 12.24
+      },
+      {
+        "size": 14.0,
+        "class": 14.0,
+        "psi": 305,
+        "od": 15.3,
+        "wall": 1.093,
+        "id": 13.114
+      },
+      {
+        "size": 14.0,
+        "class": 18.0,
+        "psi": 235,
+        "od": 15.3,
+        "wall": 0.85,
+        "id": 13.6
+      },
+      {
+        "size": 14.0,
+        "class": 21.0,
+        "psi": 200,
+        "od": 15.3,
+        "wall": 0.729,
+        "id": 13.842
+      },
+      {
+        "size": 14.0,
+        "class": 25.0,
+        "psi": 165,
+        "od": 15.3,
+        "wall": 0.612,
+        "id": 14.076
+      },
+      {
+        "size": 14.0,
+        "class": 27.5,
+        "psi": 150,
+        "od": 15.3,
+        "wall": 0.556,
+        "id": 14.188
+      },
+      {
+        "size": 14.0,
+        "class": 32.5,
+        "psi": 125,
+        "od": 15.3,
+        "wall": 0.471,
+        "id": 14.358
+      },
+      {
+        "size": 14.0,
+        "class": 41.0,
+        "psi": 100,
+        "od": 15.3,
+        "wall": 0.373,
+        "id": 14.554
+      },
+      {
+        "size": 16.0,
+        "class": 14.0,
+        "psi": 305,
+        "od": 17.4,
+        "wall": 1.243,
+        "id": 14.914
+      },
+      {
+        "size": 16.0,
+        "class": 18.0,
+        "psi": 235,
+        "od": 17.4,
+        "wall": 0.967,
+        "id": 15.466
+      },
+      {
+        "size": 16.0,
+        "class": 21.0,
+        "psi": 200,
+        "od": 17.4,
+        "wall": 0.829,
+        "id": 15.742
+      },
+      {
+        "size": 16.0,
+        "class": 25.0,
+        "psi": 165,
+        "od": 17.4,
+        "wall": 0.696,
+        "id": 16.008
+      },
+      {
+        "size": 16.0,
+        "class": 27.5,
+        "psi": 150,
+        "od": 17.4,
+        "wall": 0.633,
+        "id": 16.134
+      },
+      {
+        "size": 16.0,
+        "class": 32.5,
+        "psi": 125,
+        "od": 17.4,
+        "wall": 0.535,
+        "id": 16.33
+      },
+      {
+        "size": 16.0,
+        "class": 41.0,
+        "psi": 100,
+        "od": 17.4,
+        "wall": 0.424,
+        "id": 16.552
+      },
+      {
+        "size": 18.0,
+        "class": 14.0,
+        "psi": 305,
+        "od": 19.5,
+        "wall": 1.393,
+        "id": 16.714
+      },
+      {
+        "size": 18.0,
+        "class": 18.0,
+        "psi": 235,
+        "od": 19.5,
+        "wall": 1.083,
+        "id": 17.334
+      },
+      {
+        "size": 18.0,
+        "class": 21.0,
+        "psi": 200,
+        "od": 19.5,
+        "wall": 0.929,
+        "id": 17.642
+      },
+      {
+        "size": 18.0,
+        "class": 25.0,
+        "psi": 165,
+        "od": 19.5,
+        "wall": 0.78,
+        "id": 17.94
+      },
+      {
+        "size": 18.0,
+        "class": 27.5,
+        "psi": 150,
+        "od": 19.5,
+        "wall": 0.709,
+        "id": 18.082
+      },
+      {
+        "size": 18.0,
+        "class": 32.5,
+        "psi": 125,
+        "od": 19.5,
+        "wall": 0.6,
+        "id": 18.3
+      },
+      {
+        "size": 18.0,
+        "class": 41.0,
+        "psi": 100,
+        "od": 19.5,
+        "wall": 0.476,
+        "id": 18.548
+      },
+      {
+        "size": 18.0,
+        "class": 51.0,
+        "psi": 80,
+        "od": 19.5,
+        "wall": 0.382,
+        "id": 18.736
+      },
+      {
+        "size": 20.0,
+        "class": 14.0,
+        "psi": 305,
+        "od": 21.6,
+        "wall": 1.543,
+        "id": 18.514
+      },
+      {
+        "size": 20.0,
+        "class": 18.0,
+        "psi": 235,
+        "od": 21.6,
+        "wall": 1.2,
+        "id": 19.2
+      },
+      {
+        "size": 20.0,
+        "class": 21.0,
+        "psi": 200,
+        "od": 21.6,
+        "wall": 1.029,
+        "id": 19.542
+      },
+      {
+        "size": 20.0,
+        "class": 25.0,
+        "psi": 165,
+        "od": 21.6,
+        "wall": 0.864,
+        "id": 19.872
+      },
+      {
+        "size": 20.0,
+        "class": 27.5,
+        "psi": 150,
+        "od": 21.6,
+        "wall": 0.785,
+        "id": 20.03
+      },
+      {
+        "size": 20.0,
+        "class": 32.5,
+        "psi": 125,
+        "od": 21.6,
+        "wall": 0.665,
+        "id": 20.27
+      },
+      {
+        "size": 20.0,
+        "class": 41.0,
+        "psi": 100,
+        "od": 21.6,
+        "wall": 0.527,
+        "id": 20.546
+      },
+      {
+        "size": 20.0,
+        "class": 51.0,
+        "psi": 80,
+        "od": 21.6,
+        "wall": 0.424,
+        "id": 20.752
+      },
+      {
+        "size": 24.0,
+        "class": 14.0,
+        "psi": 305,
+        "od": 25.8,
+        "wall": 1.843,
+        "id": 22.114
+      },
+      {
+        "size": 24.0,
+        "class": 18.0,
+        "psi": 235,
+        "od": 25.8,
+        "wall": 1.433,
+        "id": 22.934
+      },
+      {
+        "size": 24.0,
+        "class": 21.0,
+        "psi": 200,
+        "od": 25.8,
+        "wall": 1.229,
+        "id": 23.342
+      },
+      {
+        "size": 24.0,
+        "class": 25.0,
+        "psi": 165,
+        "od": 25.8,
+        "wall": 1.032,
+        "id": 23.736
+      },
+      {
+        "size": 24.0,
+        "class": 27.5,
+        "psi": 150,
+        "od": 25.8,
+        "wall": 0.938,
+        "id": 23.924
+      },
+      {
+        "size": 24.0,
+        "class": 32.5,
+        "psi": 125,
+        "od": 25.8,
+        "wall": 0.794,
+        "id": 24.212
+      },
+      {
+        "size": 24.0,
+        "class": 41.0,
+        "psi": 100,
+        "od": 25.8,
+        "wall": 0.629,
+        "id": 24.542
+      },
+      {
+        "size": 24.0,
+        "class": 51.0,
+        "psi": 80,
+        "od": 25.8,
+        "wall": 0.506,
+        "id": 24.788
+      },
+      {
+        "size": 30.0,
+        "class": 18.0,
+        "psi": 235,
+        "od": 32.0,
+        "wall": 1.778,
+        "id": 28.444
+      },
+      {
+        "size": 30.0,
+        "class": 21.0,
+        "psi": 200,
+        "od": 32.0,
+        "wall": 1.524,
+        "id": 28.952
+      },
+      {
+        "size": 30.0,
+        "class": 25.0,
+        "psi": 165,
+        "od": 32.0,
+        "wall": 1.28,
+        "id": 29.44
+      },
+      {
+        "size": 30.0,
+        "class": 27.5,
+        "psi": 150,
+        "od": 32.0,
+        "wall": 1.164,
+        "id": 29.672
+      },
+      {
+        "size": 30.0,
+        "class": 32.5,
+        "psi": 125,
+        "od": 32.0,
+        "wall": 0.985,
+        "id": 30.03
+      },
+      {
+        "size": 30.0,
+        "class": 41.0,
+        "psi": 100,
+        "od": 32.0,
+        "wall": 0.78,
+        "id": 30.44
+      },
+      {
+        "size": 30.0,
+        "class": 51.0,
+        "psi": 80,
+        "od": 32.0,
+        "wall": 0.627,
+        "id": 30.746
+      },
+      {
+        "size": 36.0,
+        "class": 18.0,
+        "psi": 235,
+        "od": 38.3,
+        "wall": 2.128,
+        "id": 34.044
+      },
+      {
+        "size": 36.0,
+        "class": 21.0,
+        "psi": 200,
+        "od": 38.3,
+        "wall": 1.824,
+        "id": 34.652
+      },
+      {
+        "size": 36.0,
+        "class": 25.0,
+        "psi": 165,
+        "od": 38.3,
+        "wall": 1.532,
+        "id": 35.236
+      },
+      {
+        "size": 36.0,
+        "class": 27.5,
+        "psi": 150,
+        "od": 38.3,
+        "wall": 1.393,
+        "id": 35.514
+      },
+      {
+        "size": 36.0,
+        "class": 32.5,
+        "psi": 125,
+        "od": 38.3,
+        "wall": 1.178,
+        "id": 35.944
+      },
+      {
+        "size": 36.0,
+        "class": 41.0,
+        "psi": 100,
+        "od": 38.3,
+        "wall": 0.934,
+        "id": 36.432
+      },
+      {
+        "size": 36.0,
+        "class": 51.0,
+        "psi": 80,
+        "od": 38.3,
+        "wall": 0.751,
+        "id": 36.798
+      },
+      {
+        "size": 42.0,
+        "class": 21.0,
+        "psi": 200,
+        "od": 44.5,
+        "wall": 2.119,
+        "id": 40.262
+      },
+      {
+        "size": 42.0,
+        "class": 25.0,
+        "psi": 165,
+        "od": 44.5,
+        "wall": 1.78,
+        "id": 40.94
+      },
+      {
+        "size": 42.0,
+        "class": 27.5,
+        "psi": 150,
+        "od": 44.5,
+        "wall": 1.618,
+        "id": 41.264
+      },
+      {
+        "size": 42.0,
+        "class": 32.5,
+        "psi": 125,
+        "od": 44.5,
+        "wall": 1.369,
+        "id": 41.762
+      },
+      {
+        "size": 42.0,
+        "class": 41.0,
+        "psi": 100,
+        "od": 44.5,
+        "wall": 1.085,
+        "id": 42.33
+      },
+      {
+        "size": 42.0,
+        "class": 51.0,
+        "psi": 80,
+        "od": 44.5,
+        "wall": 0.873,
+        "id": 42.754
+      },
+      {
+        "size": 48.0,
+        "class": 25.0,
+        "psi": 165,
+        "od": 50.8,
+        "wall": 2.032,
+        "id": 46.736
+      },
+      {
+        "size": 48.0,
+        "class": 27.5,
+        "psi": 150,
+        "od": 50.8,
+        "wall": 1.847,
+        "id": 47.106
+      },
+      {
+        "size": 48.0,
+        "class": 32.5,
+        "psi": 125,
+        "od": 50.8,
+        "wall": 1.563,
+        "id": 47.674
+      },
+      {
+        "size": 48.0,
+        "class": 41.0,
+        "psi": 100,
+        "od": 50.8,
+        "wall": 1.239,
+        "id": 48.322
+      },
+      {
+        "size": 48.0,
+        "class": 51.0,
+        "psi": 80,
+        "od": 50.8,
+        "wall": 0.996,
+        "id": 48.808
+      },
+      {
+        "size": 54.0,
+        "class": 25.0,
+        "psi": 165,
+        "od": 57.56,
+        "wall": 2.302,
+        "id": 52.956
+      },
+      {
+        "size": 54.0,
+        "class": 27.5,
+        "psi": 150,
+        "od": 57.56,
+        "wall": 2.093,
+        "id": 53.374
+      },
+      {
+        "size": 54.0,
+        "class": 32.5,
+        "psi": 125,
+        "od": 57.56,
+        "wall": 1.771,
+        "id": 54.018
+      },
+      {
+        "size": 54.0,
+        "class": 41.0,
+        "psi": 100,
+        "od": 57.56,
+        "wall": 1.404,
+        "id": 54.752
+      },
+      {
+        "size": 54.0,
+        "class": 51.0,
+        "psi": 80,
+        "od": 57.56,
+        "wall": 1.129,
+        "id": 55.302
+      },
+      {
+        "size": 60.0,
+        "class": 25.0,
+        "psi": 165,
+        "od": 61.61,
+        "wall": 2.464,
+        "id": 56.682
+      },
+      {
+        "size": 60.0,
+        "class": 27.5,
+        "psi": 150,
+        "od": 61.61,
+        "wall": 2.24,
+        "id": 57.13
+      },
+      {
+        "size": 60.0,
+        "class": 32.5,
+        "psi": 125,
+        "od": 61.61,
+        "wall": 1.896,
+        "id": 57.818
+      },
+      {
+        "size": 60.0,
+        "class": 41.0,
+        "psi": 100,
+        "od": 61.61,
+        "wall": 1.503,
+        "id": 58.604
+      },
+      {
+        "size": 60.0,
+        "class": 51.0,
+        "psi": 80,
+        "od": 61.61,
+        "wall": 1.208,
+        "id": 59.194
+      }
+    ]
+  },
+  {
+    "id": "c900-legacy",
+    "label": "Older C900 PVC · CIOD",
+    "standard": "Legacy AWWA C900 reference",
+    "series": "CIOD",
+    "kind": "DR",
+    "ratingLabel": "Historical class for this DR",
+    "wallLabel": "Reference minimum wall",
+    "idLabel": "Estimated bore at stated wall",
+    "joint": "Identify the actual joint and pipe marking.",
+    "installation": "Use the utility’s approved trench detail and the applicable installation instructions.",
+    "sources": [
+      [
+        "Historical changes in C900 pressure-class labeling",
+        "https://www.westlakepipe.com/sites/default/files/PI-TB-001-US-EN-0522.1_AWWA-C900-Pressure-Class-Explanation.pdf"
+      ],
+      [
+        "Hydraulic Institute CIOD dimensions",
+        "https://datatool.pumps.org/piping-materials-iv/plastic-pvc-pipe"
+      ]
+    ],
+    "note": "For identifying older pipe markings. Verify the applicable edition, original marking and pipe condition. The historical class does not establish the condition or permissible operating pressure of existing pipe.",
+    "sizes": [
+      {
+        "size": 4.0,
+        "class": 14.0,
+        "psi": 200,
+        "od": 4.8,
+        "wall": 0.343,
+        "id": 4.114
+      },
+      {
+        "size": 4.0,
+        "class": 18.0,
+        "psi": 150,
+        "od": 4.8,
+        "wall": 0.267,
+        "id": 4.266
+      },
+      {
+        "size": 4.0,
+        "class": 25.0,
+        "psi": 100,
+        "od": 4.8,
+        "wall": 0.192,
+        "id": 4.416
+      },
+      {
+        "size": 6.0,
+        "class": 14.0,
+        "psi": 200,
+        "od": 6.9,
+        "wall": 0.493,
+        "id": 5.914
+      },
+      {
+        "size": 6.0,
+        "class": 18.0,
+        "psi": 150,
+        "od": 6.9,
+        "wall": 0.383,
+        "id": 6.134
+      },
+      {
+        "size": 6.0,
+        "class": 25.0,
+        "psi": 100,
+        "od": 6.9,
+        "wall": 0.276,
+        "id": 6.348
+      },
+      {
+        "size": 8.0,
+        "class": 14.0,
+        "psi": 200,
+        "od": 9.05,
+        "wall": 0.646,
+        "id": 7.758
+      },
+      {
+        "size": 8.0,
+        "class": 18.0,
+        "psi": 150,
+        "od": 9.05,
+        "wall": 0.503,
+        "id": 8.044
+      },
+      {
+        "size": 8.0,
+        "class": 25.0,
+        "psi": 100,
+        "od": 9.05,
+        "wall": 0.362,
+        "id": 8.326
+      },
+      {
+        "size": 10.0,
+        "class": 14.0,
+        "psi": 200,
+        "od": 11.1,
+        "wall": 0.793,
+        "id": 9.514
+      },
+      {
+        "size": 10.0,
+        "class": 18.0,
+        "psi": 150,
+        "od": 11.1,
+        "wall": 0.617,
+        "id": 9.866
+      },
+      {
+        "size": 10.0,
+        "class": 25.0,
+        "psi": 100,
+        "od": 11.1,
+        "wall": 0.444,
+        "id": 10.212
+      },
+      {
+        "size": 12.0,
+        "class": 14.0,
+        "psi": 200,
+        "od": 13.2,
+        "wall": 0.943,
+        "id": 11.314
+      },
+      {
+        "size": 12.0,
+        "class": 18.0,
+        "psi": 150,
+        "od": 13.2,
+        "wall": 0.733,
+        "id": 11.734
+      },
+      {
+        "size": 12.0,
+        "class": 25.0,
+        "psi": 100,
+        "od": 13.2,
+        "wall": 0.528,
+        "id": 12.144
+      }
+    ]
+  },
+  {
+    "id": "sdr-ips",
+    "label": "SDR PVC · IPS",
+    "standard": "ASTM D2241",
+    "series": "IPS",
+    "kind": "SDR",
+    "ratingLabel": "Reference water rating at 73 °F",
+    "wallLabel": "Reference minimum wall",
+    "idLabel": "Estimated bore at stated wall",
+    "joint": "Gasketed and solvent-weld products are both sold. Verify the joint and the pipe’s material or pressure marking.",
+    "installation": "Check the product’s burial and joining instructions and the approved trench detail. Confirm whether the product is approved for the intended utility service.",
+    "sources": [
+      [
+        "Hydraulic Institute ASTM D2241 IPS dimensions",
+        "https://datatool.pumps.org/piping-materials-iv/plastic-pvc-pipe"
+      ],
+      [
+        "Westlake D2241 specification",
+        "https://www.westlakepipe.com/sites/default/files/PL-PS-002-US-EN-0522.1_D2241-PVC-Pressure-Pipe.pdf"
+      ],
+      [
+        "Westlake agricultural IPS product dimensions",
+        "https://www.westlakepipe.com/sites/default/files/AG-PS-003-US-EN-0522.1_D2241-IPS-Solvent-Weld-Pipe.pdf"
+      ],
+      [
+        "JM Eagle IPS product catalog",
+        "https://serv2.jmeagle.com/sites/default/files/IPSPressure_web.pdf"
+      ],
+      [
+        "Western Ag IPS product data",
+        "https://westernagpipe.com/products/"
+      ]
+    ],
+    "note": "Pressure figures are for the referenced material and products. ASTM D2241 covers multiple PVC material designations. Check the marked rating and confirm applicable sizes, particularly for older pipe.",
+    "sizes": [
+      {
+        "size": 0.5,
+        "class": 13.5,
+        "psi": 315,
+        "od": 0.84,
+        "wall": 0.062,
+        "id": 0.716
+      },
+      {
+        "size": 0.75,
+        "class": 21.0,
+        "psi": 200,
+        "od": 1.05,
+        "wall": 0.06,
+        "id": 0.93
+      },
+      {
+        "size": 1.0,
+        "class": 21.0,
+        "psi": 200,
+        "od": 1.315,
+        "wall": 0.063,
+        "id": 1.189
+      },
+      {
+        "size": 1.0,
+        "class": 26.0,
+        "psi": 160,
+        "od": 1.315,
+        "wall": 0.06,
+        "id": 1.195
+      },
+      {
+        "size": 1.5,
+        "class": 13.5,
+        "psi": 315,
+        "od": 1.9,
+        "wall": 0.141,
+        "id": 1.618
+      },
+      {
+        "size": 1.5,
+        "class": 17.0,
+        "psi": 250,
+        "od": 1.9,
+        "wall": 0.112,
+        "id": 1.676
+      },
+      {
+        "size": 1.5,
+        "class": 21.0,
+        "psi": 200,
+        "od": 1.9,
+        "wall": 0.09,
+        "id": 1.72
+      },
+      {
+        "size": 1.5,
+        "class": 26.0,
+        "psi": 160,
+        "od": 1.9,
+        "wall": 0.073,
+        "id": 1.754
+      },
+      {
+        "size": 2.0,
+        "class": 13.5,
+        "psi": 315,
+        "od": 2.375,
+        "wall": 0.176,
+        "id": 2.023
+      },
+      {
+        "size": 2.0,
+        "class": 17.0,
+        "psi": 250,
+        "od": 2.375,
+        "wall": 0.14,
+        "id": 2.095
+      },
+      {
+        "size": 2.0,
+        "class": 21.0,
+        "psi": 200,
+        "od": 2.375,
+        "wall": 0.113,
+        "id": 2.149
+      },
+      {
+        "size": 2.0,
+        "class": 26.0,
+        "psi": 160,
+        "od": 2.375,
+        "wall": 0.091,
+        "id": 2.193
+      },
+      {
+        "size": 2.0,
+        "class": 32.5,
+        "psi": 125,
+        "od": 2.375,
+        "wall": 0.073,
+        "id": 2.229
+      },
+      {
+        "size": 2.5,
+        "class": 17.0,
+        "psi": 250,
+        "od": 2.875,
+        "wall": 0.169,
+        "id": 2.537
+      },
+      {
+        "size": 2.5,
+        "class": 21.0,
+        "psi": 200,
+        "od": 2.875,
+        "wall": 0.137,
+        "id": 2.601
+      },
+      {
+        "size": 2.5,
+        "class": 26.0,
+        "psi": 160,
+        "od": 2.875,
+        "wall": 0.11,
+        "id": 2.655
+      },
+      {
+        "size": 2.5,
+        "class": 32.5,
+        "psi": 125,
+        "od": 2.875,
+        "wall": 0.088,
+        "id": 2.699
+      },
+      {
+        "size": 3.0,
+        "class": 13.5,
+        "psi": 315,
+        "od": 3.5,
+        "wall": 0.259,
+        "id": 2.982
+      },
+      {
+        "size": 3.0,
+        "class": 17.0,
+        "psi": 250,
+        "od": 3.5,
+        "wall": 0.206,
+        "id": 3.088
+      },
+      {
+        "size": 3.0,
+        "class": 21.0,
+        "psi": 200,
+        "od": 3.5,
+        "wall": 0.167,
+        "id": 3.166
+      },
+      {
+        "size": 3.0,
+        "class": 26.0,
+        "psi": 160,
+        "od": 3.5,
+        "wall": 0.135,
+        "id": 3.23
+      },
+      {
+        "size": 3.0,
+        "class": 32.5,
+        "psi": 125,
+        "od": 3.5,
+        "wall": 0.108,
+        "id": 3.284
+      },
+      {
+        "size": 3.0,
+        "class": 41.0,
+        "psi": 100,
+        "od": 3.5,
+        "wall": 0.085,
+        "id": 3.33
+      },
+      {
+        "size": 3,
+        "class": 51,
+        "psi": 80,
+        "od": 3.5,
+        "wall": 0.08,
+        "id": 3.34
+      },
+      {
+        "size": 4.0,
+        "class": 13.5,
+        "psi": 315,
+        "od": 4.5,
+        "wall": 0.333,
+        "id": 3.834
+      },
+      {
+        "size": 4.0,
+        "class": 17.0,
+        "psi": 250,
+        "od": 4.5,
+        "wall": 0.265,
+        "id": 3.97
+      },
+      {
+        "size": 4.0,
+        "class": 21.0,
+        "psi": 200,
+        "od": 4.5,
+        "wall": 0.214,
+        "id": 4.072
+      },
+      {
+        "size": 4.0,
+        "class": 26.0,
+        "psi": 160,
+        "od": 4.5,
+        "wall": 0.173,
+        "id": 4.154
+      },
+      {
+        "size": 4.0,
+        "class": 32.5,
+        "psi": 125,
+        "od": 4.5,
+        "wall": 0.138,
+        "id": 4.224
+      },
+      {
+        "size": 5.0,
+        "class": 13.5,
+        "psi": 315,
+        "od": 5.563,
+        "wall": 0.412,
+        "id": 4.739
+      },
+      {
+        "size": 5.0,
+        "class": 17.0,
+        "psi": 250,
+        "od": 5.563,
+        "wall": 0.327,
+        "id": 4.909
+      },
+      {
+        "size": 5.0,
+        "class": 21.0,
+        "psi": 200,
+        "od": 5.563,
+        "wall": 0.265,
+        "id": 5.033
+      },
+      {
+        "size": 5.0,
+        "class": 26.0,
+        "psi": 160,
+        "od": 5.563,
+        "wall": 0.214,
+        "id": 5.135
+      },
+      {
+        "size": 5.0,
+        "class": 32.5,
+        "psi": 125,
+        "od": 5.563,
+        "wall": 0.171,
+        "id": 5.221
+      },
+      {
+        "size": 5,
+        "class": 51,
+        "psi": 80,
+        "od": 5.563,
+        "wall": 0.109,
+        "id": 5.345
+      },
+      {
+        "size": 6.0,
+        "class": 13.5,
+        "psi": 315,
+        "od": 6.625,
+        "wall": 0.491,
+        "id": 5.643
+      },
+      {
+        "size": 6.0,
+        "class": 17.0,
+        "psi": 250,
+        "od": 6.625,
+        "wall": 0.39,
+        "id": 5.845
+      },
+      {
+        "size": 6.0,
+        "class": 21.0,
+        "psi": 200,
+        "od": 6.625,
+        "wall": 0.315,
+        "id": 5.995
+      },
+      {
+        "size": 6.0,
+        "class": 26.0,
+        "psi": 160,
+        "od": 6.625,
+        "wall": 0.255,
+        "id": 6.115
+      },
+      {
+        "size": 6.0,
+        "class": 32.5,
+        "psi": 125,
+        "od": 6.625,
+        "wall": 0.204,
+        "id": 6.217
+      },
+      {
+        "size": 6,
+        "class": 51,
+        "psi": 80,
+        "od": 6.625,
+        "wall": 0.13,
+        "id": 6.365
+      },
+      {
+        "size": 6,
+        "class": 64,
+        "psi": 63,
+        "od": 6.625,
+        "wall": 0.104,
+        "id": 6.417
+      },
+      {
+        "size": 7,
+        "class": 51,
+        "psi": 80,
+        "od": 7,
+        "wall": 0.137,
+        "id": 6.726
+      },
+      {
+        "size": 8.0,
+        "class": 13.5,
+        "psi": 315,
+        "od": 8.625,
+        "wall": 0.639,
+        "id": 7.347
+      },
+      {
+        "size": 8.0,
+        "class": 17.0,
+        "psi": 250,
+        "od": 8.625,
+        "wall": 0.507,
+        "id": 7.611
+      },
+      {
+        "size": 8.0,
+        "class": 21.0,
+        "psi": 200,
+        "od": 8.625,
+        "wall": 0.411,
+        "id": 7.803
+      },
+      {
+        "size": 8.0,
+        "class": 26.0,
+        "psi": 160,
+        "od": 8.625,
+        "wall": 0.332,
+        "id": 7.961
+      },
+      {
+        "size": 8.0,
+        "class": 32.5,
+        "psi": 125,
+        "od": 8.625,
+        "wall": 0.265,
+        "id": 8.095
+      },
+      {
+        "size": 8,
+        "class": 51,
+        "psi": 80,
+        "od": 8.625,
+        "wall": 0.169,
+        "id": 8.287
+      },
+      {
+        "size": 8,
+        "class": 64,
+        "psi": 63,
+        "od": 8.625,
+        "wall": 0.135,
+        "id": 8.355
+      },
+      {
+        "size": 10.0,
+        "class": 13.5,
+        "psi": 315,
+        "od": 10.75,
+        "wall": 0.796,
+        "id": 9.158
+      },
+      {
+        "size": 10.0,
+        "class": 17.0,
+        "psi": 250,
+        "od": 10.75,
+        "wall": 0.632,
+        "id": 9.486
+      },
+      {
+        "size": 10.0,
+        "class": 21.0,
+        "psi": 200,
+        "od": 10.75,
+        "wall": 0.512,
+        "id": 9.726
+      },
+      {
+        "size": 10.0,
+        "class": 26.0,
+        "psi": 160,
+        "od": 10.75,
+        "wall": 0.413,
+        "id": 9.924
+      },
+      {
+        "size": 10.0,
+        "class": 32.5,
+        "psi": 125,
+        "od": 10.75,
+        "wall": 0.331,
+        "id": 10.088
+      },
+      {
+        "size": 12.0,
+        "class": 13.5,
+        "psi": 315,
+        "od": 12.75,
+        "wall": 0.944,
+        "id": 10.862
+      },
+      {
+        "size": 12.0,
+        "class": 17.0,
+        "psi": 250,
+        "od": 12.75,
+        "wall": 0.75,
+        "id": 11.25
+      },
+      {
+        "size": 12.0,
+        "class": 21.0,
+        "psi": 200,
+        "od": 12.75,
+        "wall": 0.607,
+        "id": 11.536
+      },
+      {
+        "size": 12.0,
+        "class": 26.0,
+        "psi": 160,
+        "od": 12.75,
+        "wall": 0.49,
+        "id": 11.77
+      },
+      {
+        "size": 12.0,
+        "class": 32.5,
+        "psi": 125,
+        "od": 12.75,
+        "wall": 0.392,
+        "id": 11.966
+      },
+      {
+        "size": 14.0,
+        "class": 13.5,
+        "psi": 315,
+        "od": 14.0,
+        "wall": 1.037,
+        "id": 11.926
+      },
+      {
+        "size": 14.0,
+        "class": 17.0,
+        "psi": 250,
+        "od": 14.0,
+        "wall": 0.824,
+        "id": 12.352
+      },
+      {
+        "size": 14.0,
+        "class": 21.0,
+        "psi": 200,
+        "od": 14.0,
+        "wall": 0.667,
+        "id": 12.666
+      },
+      {
+        "size": 14.0,
+        "class": 26.0,
+        "psi": 160,
+        "od": 14.0,
+        "wall": 0.538,
+        "id": 12.924
+      },
+      {
+        "size": 14.0,
+        "class": 32.5,
+        "psi": 125,
+        "od": 14.0,
+        "wall": 0.431,
+        "id": 13.138
+      },
+      {
+        "size": 16.0,
+        "class": 13.5,
+        "psi": 315,
+        "od": 16.0,
+        "wall": 1.185,
+        "id": 13.63
+      },
+      {
+        "size": 16.0,
+        "class": 17.0,
+        "psi": 250,
+        "od": 16.0,
+        "wall": 0.941,
+        "id": 14.118
+      },
+      {
+        "size": 16.0,
+        "class": 21.0,
+        "psi": 200,
+        "od": 16.0,
+        "wall": 0.762,
+        "id": 14.476
+      },
+      {
+        "size": 16.0,
+        "class": 26.0,
+        "psi": 160,
+        "od": 16.0,
+        "wall": 0.615,
+        "id": 14.77
+      },
+      {
+        "size": 16.0,
+        "class": 32.5,
+        "psi": 125,
+        "od": 16.0,
+        "wall": 0.492,
+        "id": 15.016
+      },
+      {
+        "size": 18.0,
+        "class": 13.5,
+        "psi": 315,
+        "od": 18.0,
+        "wall": 1.333,
+        "id": 15.334
+      },
+      {
+        "size": 18.0,
+        "class": 17.0,
+        "psi": 250,
+        "od": 18.0,
+        "wall": 1.059,
+        "id": 15.882
+      },
+      {
+        "size": 18.0,
+        "class": 21.0,
+        "psi": 200,
+        "od": 18.0,
+        "wall": 0.857,
+        "id": 16.286
+      },
+      {
+        "size": 18.0,
+        "class": 26.0,
+        "psi": 160,
+        "od": 18.0,
+        "wall": 0.692,
+        "id": 16.616
+      },
+      {
+        "size": 18.0,
+        "class": 32.5,
+        "psi": 125,
+        "od": 18.0,
+        "wall": 0.554,
+        "id": 16.892
+      },
+      {
+        "size": 20.0,
+        "class": 13.5,
+        "psi": 315,
+        "od": 20.0,
+        "wall": 1.481,
+        "id": 17.038
+      },
+      {
+        "size": 20.0,
+        "class": 17.0,
+        "psi": 250,
+        "od": 20.0,
+        "wall": 1.176,
+        "id": 17.648
+      },
+      {
+        "size": 20.0,
+        "class": 21.0,
+        "psi": 200,
+        "od": 20.0,
+        "wall": 0.952,
+        "id": 18.096
+      },
+      {
+        "size": 20.0,
+        "class": 26.0,
+        "psi": 160,
+        "od": 20.0,
+        "wall": 0.769,
+        "id": 18.462
+      },
+      {
+        "size": 20.0,
+        "class": 32.5,
+        "psi": 125,
+        "od": 20.0,
+        "wall": 0.615,
+        "id": 18.77
+      },
+      {
+        "size": 24.0,
+        "class": 13.5,
+        "psi": 315,
+        "od": 24.0,
+        "wall": 1.778,
+        "id": 20.444
+      },
+      {
+        "size": 24.0,
+        "class": 17.0,
+        "psi": 250,
+        "od": 24.0,
+        "wall": 1.412,
+        "id": 21.176
+      },
+      {
+        "size": 24.0,
+        "class": 21.0,
+        "psi": 200,
+        "od": 24.0,
+        "wall": 1.143,
+        "id": 21.714
+      },
+      {
+        "size": 24.0,
+        "class": 26.0,
+        "psi": 160,
+        "od": 24.0,
+        "wall": 0.923,
+        "id": 22.154
+      },
+      {
+        "size": 24.0,
+        "class": 32.5,
+        "psi": 125,
+        "od": 24.0,
+        "wall": 0.738,
+        "id": 22.524
+      },
+      {
+        "size": 30.0,
+        "class": 13.5,
+        "psi": 315,
+        "od": 30.0,
+        "wall": 2.222,
+        "id": 25.556
+      },
+      {
+        "size": 30.0,
+        "class": 17.0,
+        "psi": 250,
+        "od": 30.0,
+        "wall": 1.765,
+        "id": 26.47
+      },
+      {
+        "size": 30.0,
+        "class": 21.0,
+        "psi": 200,
+        "od": 30.0,
+        "wall": 1.429,
+        "id": 27.142
+      },
+      {
+        "size": 30.0,
+        "class": 26.0,
+        "psi": 160,
+        "od": 30.0,
+        "wall": 1.154,
+        "id": 27.692
+      },
+      {
+        "size": 30.0,
+        "class": 32.5,
+        "psi": 125,
+        "od": 30.0,
+        "wall": 0.923,
+        "id": 28.154
+      },
+      {
+        "size": 36.0,
+        "class": 13.5,
+        "psi": 315,
+        "od": 36.0,
+        "wall": 2.667,
+        "id": 30.666
+      },
+      {
+        "size": 36.0,
+        "class": 17.0,
+        "psi": 250,
+        "od": 36.0,
+        "wall": 2.118,
+        "id": 31.764
+      },
+      {
+        "size": 36.0,
+        "class": 21.0,
+        "psi": 200,
+        "od": 36.0,
+        "wall": 1.714,
+        "id": 32.572
+      },
+      {
+        "size": 36.0,
+        "class": 26.0,
+        "psi": 160,
+        "od": 36.0,
+        "wall": 1.385,
+        "id": 33.23
+      },
+      {
+        "size": 36.0,
+        "class": 32.5,
+        "psi": 125,
+        "od": 36.0,
+        "wall": 1.108,
+        "id": 33.784
+      }
+    ]
+  },
+  {
+    "id": "sdr-pip",
+    "label": "SDR PVC · PIP irrigation",
+    "standard": "ASTM D2241 PIP reference",
+    "series": "PIP",
+    "kind": "SDR",
+    "ratingLabel": "Reference water rating",
+    "wallLabel": "Reference minimum wall",
+    "idLabel": "Estimated bore at stated wall",
+    "joint": "Check the manufacturer’s joint system and the pipe marking.",
+    "installation": "Use the product instructions and approved embedment and backfill detail for the installation.",
+    "sources": [
+      [
+        "Hydraulic Institute PIP dimension tables",
+        "https://datatool.pumps.org/piping-materials-iv/plastic-pvc-pipe"
+      ],
+      [
+        "Western Ag PIP product data",
+        "https://westernagpipe.com/products/"
+      ]
+    ],
+    "note": "PIP is an irrigation sizing series. Match the OD series, pipe marking, and permitted service before choosing a fitting.",
+    "sizes": [
+      {
+        "size": 6.0,
+        "class": 32.5,
+        "psi": 125,
+        "od": 6.14,
+        "wall": 0.189,
+        "id": 5.762
+      },
+      {
+        "size": 6.0,
+        "class": 41,
+        "psi": 100,
+        "od": 6.14,
+        "wall": 0.15,
+        "id": 5.84
+      },
+      {
+        "size": 6.0,
+        "class": 51,
+        "psi": 80,
+        "od": 6.14,
+        "wall": 0.12,
+        "id": 5.9
+      },
+      {
+        "size": 6.0,
+        "class": 64,
+        "psi": 63,
+        "od": 6.14,
+        "wall": 0.096,
+        "id": 5.948
+      },
+      {
+        "size": 6.0,
+        "class": 81,
+        "psi": 50,
+        "od": 6.14,
+        "wall": 0.076,
+        "id": 5.988
+      },
+      {
+        "size": 8.0,
+        "class": 32.5,
+        "psi": 125,
+        "od": 8.16,
+        "wall": 0.251,
+        "id": 7.658
+      },
+      {
+        "size": 8.0,
+        "class": 41,
+        "psi": 100,
+        "od": 8.16,
+        "wall": 0.199,
+        "id": 7.762
+      },
+      {
+        "size": 8.0,
+        "class": 51,
+        "psi": 80,
+        "od": 8.16,
+        "wall": 0.16,
+        "id": 7.84
+      },
+      {
+        "size": 8.0,
+        "class": 64,
+        "psi": 63,
+        "od": 8.16,
+        "wall": 0.128,
+        "id": 7.904
+      },
+      {
+        "size": 8.0,
+        "class": 81,
+        "psi": 50,
+        "od": 8.16,
+        "wall": 0.101,
+        "id": 7.958
+      },
+      {
+        "size": 10.0,
+        "class": 32.5,
+        "psi": 125,
+        "od": 10.2,
+        "wall": 0.314,
+        "id": 9.572
+      },
+      {
+        "size": 10.0,
+        "class": 41,
+        "psi": 100,
+        "od": 10.2,
+        "wall": 0.249,
+        "id": 9.702
+      },
+      {
+        "size": 10.0,
+        "class": 51,
+        "psi": 80,
+        "od": 10.2,
+        "wall": 0.2,
+        "id": 9.8
+      },
+      {
+        "size": 10.0,
+        "class": 64,
+        "psi": 63,
+        "od": 10.2,
+        "wall": 0.159,
+        "id": 9.882
+      },
+      {
+        "size": 10.0,
+        "class": 81,
+        "psi": 50,
+        "od": 10.2,
+        "wall": 0.126,
+        "id": 9.948
+      },
+      {
+        "size": 12.0,
+        "class": 32.5,
+        "psi": 125,
+        "od": 12.24,
+        "wall": 0.377,
+        "id": 11.486
+      },
+      {
+        "size": 12.0,
+        "class": 41,
+        "psi": 100,
+        "od": 12.24,
+        "wall": 0.299,
+        "id": 11.642
+      },
+      {
+        "size": 12.0,
+        "class": 51,
+        "psi": 80,
+        "od": 12.24,
+        "wall": 0.24,
+        "id": 11.76
+      },
+      {
+        "size": 12.0,
+        "class": 64,
+        "psi": 63,
+        "od": 12.24,
+        "wall": 0.191,
+        "id": 11.858
+      },
+      {
+        "size": 12.0,
+        "class": 81,
+        "psi": 50,
+        "od": 12.24,
+        "wall": 0.151,
+        "id": 11.938
+      },
+      {
+        "size": 14.0,
+        "class": 64,
+        "psi": 63,
+        "od": 14.28,
+        "wall": 0.223,
+        "id": 13.834
+      },
+      {
+        "size": 14.0,
+        "class": 81,
+        "psi": 50,
+        "od": 14.28,
+        "wall": 0.176,
+        "id": 13.928
+      },
+      {
+        "size": 15.0,
+        "class": 21.0,
+        "psi": 200,
+        "od": 15.3,
+        "wall": 0.729,
+        "id": 13.842
+      },
+      {
+        "size": 15.0,
+        "class": 26.0,
+        "psi": 160,
+        "od": 15.3,
+        "wall": 0.588,
+        "id": 14.124
+      },
+      {
+        "size": 15.0,
+        "class": 32.5,
+        "psi": 125,
+        "od": 15.3,
+        "wall": 0.471,
+        "id": 14.358
+      },
+      {
+        "size": 15.0,
+        "class": 41,
+        "psi": 100,
+        "od": 15.3,
+        "wall": 0.373,
+        "id": 14.554
+      },
+      {
+        "size": 15.0,
+        "class": 51,
+        "psi": 80,
+        "od": 15.3,
+        "wall": 0.3,
+        "id": 14.7
+      },
+      {
+        "size": 15.0,
+        "class": 64,
+        "psi": 63,
+        "od": 15.3,
+        "wall": 0.239,
+        "id": 14.822
+      },
+      {
+        "size": 15.0,
+        "class": 81,
+        "psi": 50,
+        "od": 15.3,
+        "wall": 0.189,
+        "id": 14.922
+      },
+      {
+        "size": 16.0,
+        "class": 51,
+        "psi": 80,
+        "od": 16.0,
+        "wall": 0.314,
+        "id": 15.372
+      },
+      {
+        "size": 16.0,
+        "class": 64,
+        "psi": 63,
+        "od": 16.0,
+        "wall": 0.25,
+        "id": 15.5
+      },
+      {
+        "size": 16.0,
+        "class": 81,
+        "psi": 50,
+        "od": 16.0,
+        "wall": 0.198,
+        "id": 15.604
+      },
+      {
+        "size": 18.0,
+        "class": 26.0,
+        "psi": 160,
+        "od": 18.701,
+        "wall": 0.719,
+        "id": 17.263
+      },
+      {
+        "size": 18.0,
+        "class": 32.5,
+        "psi": 125,
+        "od": 18.701,
+        "wall": 0.575,
+        "id": 17.551
+      },
+      {
+        "size": 18.0,
+        "class": 41.0,
+        "psi": 100,
+        "od": 18.701,
+        "wall": 0.456,
+        "id": 17.789
+      },
+      {
+        "size": 18.0,
+        "class": 51.0,
+        "psi": 80,
+        "od": 18.701,
+        "wall": 0.367,
+        "id": 17.967
+      },
+      {
+        "size": 21.0,
+        "class": 26.0,
+        "psi": 160,
+        "od": 22.047,
+        "wall": 0.848,
+        "id": 20.351
+      },
+      {
+        "size": 21.0,
+        "class": 32.5,
+        "psi": 125,
+        "od": 22.047,
+        "wall": 0.678,
+        "id": 20.691
+      },
+      {
+        "size": 21.0,
+        "class": 41.0,
+        "psi": 100,
+        "od": 22.047,
+        "wall": 0.538,
+        "id": 20.971
+      },
+      {
+        "size": 21.0,
+        "class": 51.0,
+        "psi": 80,
+        "od": 22.047,
+        "wall": 0.432,
+        "id": 21.183
+      },
+      {
+        "size": 24.0,
+        "class": 26.0,
+        "psi": 160,
+        "od": 24.803,
+        "wall": 0.954,
+        "id": 22.895
+      },
+      {
+        "size": 24.0,
+        "class": 32.5,
+        "psi": 125,
+        "od": 24.803,
+        "wall": 0.763,
+        "id": 23.277
+      },
+      {
+        "size": 24.0,
+        "class": 41.0,
+        "psi": 100,
+        "od": 24.803,
+        "wall": 0.605,
+        "id": 23.593
+      },
+      {
+        "size": 24.0,
+        "class": 51.0,
+        "psi": 80,
+        "od": 24.803,
+        "wall": 0.486,
+        "id": 23.831
+      },
+      {
+        "size": 27.0,
+        "class": 26.0,
+        "psi": 160,
+        "od": 27.953,
+        "wall": 1.075,
+        "id": 25.803
+      },
+      {
+        "size": 27.0,
+        "class": 32.5,
+        "psi": 125,
+        "od": 27.953,
+        "wall": 0.86,
+        "id": 26.233
+      },
+      {
+        "size": 27.0,
+        "class": 41.0,
+        "psi": 100,
+        "od": 27.953,
+        "wall": 0.682,
+        "id": 26.589
+      },
+      {
+        "size": 27.0,
+        "class": 51.0,
+        "psi": 80,
+        "od": 27.953,
+        "wall": 0.548,
+        "id": 26.857
+      }
+    ]
+  },
+  {
+    "id": "hdpe-ips",
+    "label": "PE4710 HDPE · IPS",
+    "standard": "PE4710 · check AWWA C906 / applicable standard on printline",
+    "series": "IPS",
+    "kind": "DR",
+    "ratingLabel": "Reference water pressure class at 73 °F",
+    "wallLabel": "Reference minimum wall",
+    "idLabel": "Catalog average ID",
+    "joint": "Butt fusion and other approved joining systems depend on the pipe and application.",
+    "installation": "For open-cut installation, verify bedding, haunch support, compaction, cover and groundwater against the approved trench detail. See PPI Chapter 7.",
+    "sources": [
+      [
+        "WL Plastics WL 102 PE4710 dimensions and pressure class",
+        "https://assets-us-01.kc-usercontent.com/f7dec664-322b-0073-7390-77fead5d7f4a/4c4bbe88-19dc-45a5-9d9b-949fae4abded/24-08_WLPlastics_WL102_IPS-size-chart-PE4710_FINAL.pdf"
+      ],
+      [
+        "PPI Handbook Chapter 7: Underground Installation of PE Piping",
+        "https://www.plasticpipe.org/common/Uploaded%20files/1-PPI/Manuals-Design%20Guides/Handbook%20of%20PE%20Pipe/SECOND_EDITION_HANDBOOK_OF_PE_PIPE_2008/Chapter_7__-_Underground_Installation_of_PE_Piping/Chapter%207%20-%20Underground%20Installation%20of%20PE%20Piping.pdf"
+      ],
+      [
+        "AWWA standards list",
+        "https://www.awwa.org/standards/standards-list/"
+      ]
+    ],
+    "note": "This is a PE4710 water-pressure reference. Confirm resin, DR, sizing series, temperature and product standard. C906 waterworks coverage starts at 4 in. Normal availability and approvals vary by manufacturer and size.",
+    "sizes": [
+      {
+        "size": 0.75,
+        "class": 7,
+        "psi": 335,
+        "od": 1.05,
+        "wall": 0.15,
+        "id": 0.732
+      },
+      {
+        "size": 0.75,
+        "class": 7.3,
+        "psi": 320,
+        "od": 1.05,
+        "wall": 0.144,
+        "id": 0.745
+      },
+      {
+        "size": 0.75,
+        "class": 9,
+        "psi": 250,
+        "od": 1.05,
+        "wall": 0.117,
+        "id": 0.803
+      },
+      {
+        "size": 0.75,
+        "class": 11,
+        "psi": 200,
+        "od": 1.05,
+        "wall": 0.095,
+        "id": 0.848
+      },
+      {
+        "size": 1.0,
+        "class": 7,
+        "psi": 335,
+        "od": 1.315,
+        "wall": 0.188,
+        "id": 0.917
+      },
+      {
+        "size": 1.0,
+        "class": 7.3,
+        "psi": 320,
+        "od": 1.315,
+        "wall": 0.18,
+        "id": 0.933
+      },
+      {
+        "size": 1.0,
+        "class": 9,
+        "psi": 250,
+        "od": 1.315,
+        "wall": 0.146,
+        "id": 1.005
+      },
+      {
+        "size": 1.0,
+        "class": 11,
+        "psi": 200,
+        "od": 1.315,
+        "wall": 0.12,
+        "id": 1.062
+      },
+      {
+        "size": 1.25,
+        "class": 7,
+        "psi": 335,
+        "od": 1.66,
+        "wall": 0.237,
+        "id": 1.157
+      },
+      {
+        "size": 1.25,
+        "class": 7.3,
+        "psi": 320,
+        "od": 1.66,
+        "wall": 0.227,
+        "id": 1.178
+      },
+      {
+        "size": 1.25,
+        "class": 9,
+        "psi": 250,
+        "od": 1.66,
+        "wall": 0.184,
+        "id": 1.269
+      },
+      {
+        "size": 1.25,
+        "class": 11,
+        "psi": 200,
+        "od": 1.66,
+        "wall": 0.151,
+        "id": 1.34
+      },
+      {
+        "size": 1.25,
+        "class": 13.5,
+        "psi": 160,
+        "od": 1.66,
+        "wall": 0.123,
+        "id": 1.399
+      },
+      {
+        "size": 1.5,
+        "class": 7,
+        "psi": 335,
+        "od": 1.9,
+        "wall": 0.271,
+        "id": 1.325
+      },
+      {
+        "size": 1.5,
+        "class": 7.3,
+        "psi": 320,
+        "od": 1.9,
+        "wall": 0.26,
+        "id": 1.348
+      },
+      {
+        "size": 1.5,
+        "class": 9,
+        "psi": 250,
+        "od": 1.9,
+        "wall": 0.211,
+        "id": 1.452
+      },
+      {
+        "size": 1.5,
+        "class": 11,
+        "psi": 200,
+        "od": 1.9,
+        "wall": 0.173,
+        "id": 1.534
+      },
+      {
+        "size": 1.5,
+        "class": 13.5,
+        "psi": 160,
+        "od": 1.9,
+        "wall": 0.141,
+        "id": 1.602
+      },
+      {
+        "size": 2.0,
+        "class": 7,
+        "psi": 335,
+        "od": 2.375,
+        "wall": 0.339,
+        "id": 1.656
+      },
+      {
+        "size": 2.0,
+        "class": 7.3,
+        "psi": 320,
+        "od": 2.375,
+        "wall": 0.325,
+        "id": 1.685
+      },
+      {
+        "size": 2.0,
+        "class": 9,
+        "psi": 250,
+        "od": 2.375,
+        "wall": 0.264,
+        "id": 1.816
+      },
+      {
+        "size": 2.0,
+        "class": 11,
+        "psi": 200,
+        "od": 2.375,
+        "wall": 0.216,
+        "id": 1.917
+      },
+      {
+        "size": 2.0,
+        "class": 13.5,
+        "psi": 160,
+        "od": 2.375,
+        "wall": 0.176,
+        "id": 2.002
+      },
+      {
+        "size": 2.0,
+        "class": 15.5,
+        "psi": 140,
+        "od": 2.375,
+        "wall": 0.153,
+        "id": 2.05
+      },
+      {
+        "size": 2.0,
+        "class": 17,
+        "psi": 125,
+        "od": 2.375,
+        "wall": 0.14,
+        "id": 2.079
+      },
+      {
+        "size": 3.0,
+        "class": 7,
+        "psi": 335,
+        "od": 3.5,
+        "wall": 0.5,
+        "id": 2.44
+      },
+      {
+        "size": 3.0,
+        "class": 7.3,
+        "psi": 320,
+        "od": 3.5,
+        "wall": 0.479,
+        "id": 2.484
+      },
+      {
+        "size": 3.0,
+        "class": 9,
+        "psi": 250,
+        "od": 3.5,
+        "wall": 0.389,
+        "id": 2.676
+      },
+      {
+        "size": 3.0,
+        "class": 11,
+        "psi": 200,
+        "od": 3.5,
+        "wall": 0.318,
+        "id": 2.825
+      },
+      {
+        "size": 3.0,
+        "class": 13.5,
+        "psi": 160,
+        "od": 3.5,
+        "wall": 0.259,
+        "id": 2.95
+      },
+      {
+        "size": 3.0,
+        "class": 15.5,
+        "psi": 140,
+        "od": 3.5,
+        "wall": 0.226,
+        "id": 3.021
+      },
+      {
+        "size": 3.0,
+        "class": 17,
+        "psi": 125,
+        "od": 3.5,
+        "wall": 0.206,
+        "id": 3.064
+      },
+      {
+        "size": 3.0,
+        "class": 21,
+        "psi": 100,
+        "od": 3.5,
+        "wall": 0.167,
+        "id": 3.147
+      },
+      {
+        "size": 4.0,
+        "class": 7,
+        "psi": 335,
+        "od": 4.5,
+        "wall": 0.643,
+        "id": 3.137
+      },
+      {
+        "size": 4.0,
+        "class": 7.3,
+        "psi": 320,
+        "od": 4.5,
+        "wall": 0.616,
+        "id": 3.193
+      },
+      {
+        "size": 4.0,
+        "class": 9,
+        "psi": 250,
+        "od": 4.5,
+        "wall": 0.5,
+        "id": 3.44
+      },
+      {
+        "size": 4.0,
+        "class": 11,
+        "psi": 200,
+        "od": 4.5,
+        "wall": 0.409,
+        "id": 3.633
+      },
+      {
+        "size": 4.0,
+        "class": 13.5,
+        "psi": 160,
+        "od": 4.5,
+        "wall": 0.333,
+        "id": 3.793
+      },
+      {
+        "size": 4.0,
+        "class": 15.5,
+        "psi": 140,
+        "od": 4.5,
+        "wall": 0.29,
+        "id": 3.885
+      },
+      {
+        "size": 4.0,
+        "class": 17,
+        "psi": 125,
+        "od": 4.5,
+        "wall": 0.265,
+        "id": 3.939
+      },
+      {
+        "size": 4.0,
+        "class": 21,
+        "psi": 100,
+        "od": 4.5,
+        "wall": 0.214,
+        "id": 4.046
+      },
+      {
+        "size": 4.0,
+        "class": 26,
+        "psi": 80,
+        "od": 4.5,
+        "wall": 0.173,
+        "id": 4.133
+      },
+      {
+        "size": 4.0,
+        "class": 32.5,
+        "psi": 65,
+        "od": 4.5,
+        "wall": 0.138,
+        "id": 4.206
+      },
+      {
+        "size": 6.0,
+        "class": 7,
+        "psi": 335,
+        "od": 6.625,
+        "wall": 0.946,
+        "id": 4.619
+      },
+      {
+        "size": 6.0,
+        "class": 7.3,
+        "psi": 320,
+        "od": 6.625,
+        "wall": 0.908,
+        "id": 4.701
+      },
+      {
+        "size": 6.0,
+        "class": 9,
+        "psi": 250,
+        "od": 6.625,
+        "wall": 0.736,
+        "id": 5.064
+      },
+      {
+        "size": 6.0,
+        "class": 11,
+        "psi": 200,
+        "od": 6.625,
+        "wall": 0.602,
+        "id": 5.348
+      },
+      {
+        "size": 6.0,
+        "class": 13.5,
+        "psi": 160,
+        "od": 6.625,
+        "wall": 0.491,
+        "id": 5.585
+      },
+      {
+        "size": 6.0,
+        "class": 15.5,
+        "psi": 140,
+        "od": 6.625,
+        "wall": 0.427,
+        "id": 5.719
+      },
+      {
+        "size": 6.0,
+        "class": 17,
+        "psi": 125,
+        "od": 6.625,
+        "wall": 0.39,
+        "id": 5.799
+      },
+      {
+        "size": 6.0,
+        "class": 21,
+        "psi": 100,
+        "od": 6.625,
+        "wall": 0.315,
+        "id": 5.956
+      },
+      {
+        "size": 6.0,
+        "class": 26,
+        "psi": 80,
+        "od": 6.625,
+        "wall": 0.255,
+        "id": 6.085
+      },
+      {
+        "size": 6.0,
+        "class": 32.5,
+        "psi": 65,
+        "od": 6.625,
+        "wall": 0.204,
+        "id": 6.193
+      },
+      {
+        "size": 8.0,
+        "class": 7,
+        "psi": 335,
+        "od": 8.625,
+        "wall": 1.232,
+        "id": 6.013
+      },
+      {
+        "size": 8.0,
+        "class": 7.3,
+        "psi": 320,
+        "od": 8.625,
+        "wall": 1.182,
+        "id": 6.12
+      },
+      {
+        "size": 8.0,
+        "class": 9,
+        "psi": 250,
+        "od": 8.625,
+        "wall": 0.958,
+        "id": 6.593
+      },
+      {
+        "size": 8.0,
+        "class": 11,
+        "psi": 200,
+        "od": 8.625,
+        "wall": 0.784,
+        "id": 6.963
+      },
+      {
+        "size": 8.0,
+        "class": 13.5,
+        "psi": 160,
+        "od": 8.625,
+        "wall": 0.639,
+        "id": 7.271
+      },
+      {
+        "size": 8.0,
+        "class": 15.5,
+        "psi": 140,
+        "od": 8.625,
+        "wall": 0.556,
+        "id": 7.445
+      },
+      {
+        "size": 8.0,
+        "class": 17,
+        "psi": 125,
+        "od": 8.625,
+        "wall": 0.507,
+        "id": 7.549
+      },
+      {
+        "size": 8.0,
+        "class": 21,
+        "psi": 100,
+        "od": 8.625,
+        "wall": 0.411,
+        "id": 7.754
+      },
+      {
+        "size": 8.0,
+        "class": 26,
+        "psi": 80,
+        "od": 8.625,
+        "wall": 0.332,
+        "id": 7.922
+      },
+      {
+        "size": 8.0,
+        "class": 32.5,
+        "psi": 65,
+        "od": 8.625,
+        "wall": 0.265,
+        "id": 8.062
+      },
+      {
+        "size": 10.0,
+        "class": 7,
+        "psi": 335,
+        "od": 10.75,
+        "wall": 1.536,
+        "id": 7.494
+      },
+      {
+        "size": 10.0,
+        "class": 7.3,
+        "psi": 320,
+        "od": 10.75,
+        "wall": 1.473,
+        "id": 7.628
+      },
+      {
+        "size": 10.0,
+        "class": 9,
+        "psi": 250,
+        "od": 10.75,
+        "wall": 1.194,
+        "id": 8.218
+      },
+      {
+        "size": 10.0,
+        "class": 11,
+        "psi": 200,
+        "od": 10.75,
+        "wall": 0.977,
+        "id": 8.678
+      },
+      {
+        "size": 10.0,
+        "class": 13.5,
+        "psi": 160,
+        "od": 10.75,
+        "wall": 0.796,
+        "id": 9.062
+      },
+      {
+        "size": 10.0,
+        "class": 15.5,
+        "psi": 140,
+        "od": 10.75,
+        "wall": 0.694,
+        "id": 9.28
+      },
+      {
+        "size": 10.0,
+        "class": 17,
+        "psi": 125,
+        "od": 10.75,
+        "wall": 0.632,
+        "id": 9.409
+      },
+      {
+        "size": 10.0,
+        "class": 21,
+        "psi": 100,
+        "od": 10.75,
+        "wall": 0.512,
+        "id": 9.665
+      },
+      {
+        "size": 10.0,
+        "class": 26,
+        "psi": 80,
+        "od": 10.75,
+        "wall": 0.413,
+        "id": 9.873
+      },
+      {
+        "size": 10.0,
+        "class": 32.5,
+        "psi": 65,
+        "od": 10.75,
+        "wall": 0.331,
+        "id": 10.049
+      },
+      {
+        "size": 12.0,
+        "class": 7,
+        "psi": 335,
+        "od": 12.75,
+        "wall": 1.821,
+        "id": 8.889
+      },
+      {
+        "size": 12.0,
+        "class": 7.3,
+        "psi": 320,
+        "od": 12.75,
+        "wall": 1.747,
+        "id": 9.047
+      },
+      {
+        "size": 12.0,
+        "class": 9,
+        "psi": 250,
+        "od": 12.75,
+        "wall": 1.417,
+        "id": 9.747
+      },
+      {
+        "size": 12.0,
+        "class": 11,
+        "psi": 200,
+        "od": 12.75,
+        "wall": 1.159,
+        "id": 10.293
+      },
+      {
+        "size": 12.0,
+        "class": 13.5,
+        "psi": 160,
+        "od": 12.75,
+        "wall": 0.944,
+        "id": 10.748
+      },
+      {
+        "size": 12.0,
+        "class": 15.5,
+        "psi": 140,
+        "od": 12.75,
+        "wall": 0.823,
+        "id": 11.006
+      },
+      {
+        "size": 12.0,
+        "class": 17,
+        "psi": 125,
+        "od": 12.75,
+        "wall": 0.75,
+        "id": 11.16
+      },
+      {
+        "size": 12.0,
+        "class": 21,
+        "psi": 100,
+        "od": 12.75,
+        "wall": 0.607,
+        "id": 11.463
+      },
+      {
+        "size": 12.0,
+        "class": 26,
+        "psi": 80,
+        "od": 12.75,
+        "wall": 0.49,
+        "id": 11.71
+      },
+      {
+        "size": 12.0,
+        "class": 32.5,
+        "psi": 65,
+        "od": 12.75,
+        "wall": 0.392,
+        "id": 11.918
+      },
+      {
+        "size": 14.0,
+        "class": 7,
+        "psi": 335,
+        "od": 14.0,
+        "wall": 2.0,
+        "id": 9.76
+      },
+      {
+        "size": 14.0,
+        "class": 7.3,
+        "psi": 320,
+        "od": 14.0,
+        "wall": 1.918,
+        "id": 9.934
+      },
+      {
+        "size": 14.0,
+        "class": 9,
+        "psi": 250,
+        "od": 14.0,
+        "wall": 1.556,
+        "id": 10.702
+      },
+      {
+        "size": 14.0,
+        "class": 11,
+        "psi": 200,
+        "od": 14.0,
+        "wall": 1.273,
+        "id": 11.302
+      },
+      {
+        "size": 14.0,
+        "class": 13.5,
+        "psi": 160,
+        "od": 14.0,
+        "wall": 1.037,
+        "id": 11.801
+      },
+      {
+        "size": 14.0,
+        "class": 15.5,
+        "psi": 140,
+        "od": 14.0,
+        "wall": 0.903,
+        "id": 12.085
+      },
+      {
+        "size": 14.0,
+        "class": 17,
+        "psi": 125,
+        "od": 14.0,
+        "wall": 0.824,
+        "id": 12.254
+      },
+      {
+        "size": 14.0,
+        "class": 21,
+        "psi": 100,
+        "od": 14.0,
+        "wall": 0.667,
+        "id": 12.587
+      },
+      {
+        "size": 14.0,
+        "class": 26,
+        "psi": 80,
+        "od": 14.0,
+        "wall": 0.538,
+        "id": 12.858
+      },
+      {
+        "size": 14.0,
+        "class": 32.5,
+        "psi": 65,
+        "od": 14.0,
+        "wall": 0.431,
+        "id": 13.087
+      },
+      {
+        "size": 16.0,
+        "class": 7,
+        "psi": 335,
+        "od": 16.0,
+        "wall": 2.286,
+        "id": 11.154
+      },
+      {
+        "size": 16.0,
+        "class": 7.3,
+        "psi": 320,
+        "od": 16.0,
+        "wall": 2.192,
+        "id": 11.353
+      },
+      {
+        "size": 16.0,
+        "class": 9,
+        "psi": 250,
+        "od": 16.0,
+        "wall": 1.778,
+        "id": 12.231
+      },
+      {
+        "size": 16.0,
+        "class": 11,
+        "psi": 200,
+        "od": 16.0,
+        "wall": 1.455,
+        "id": 12.916
+      },
+      {
+        "size": 16.0,
+        "class": 13.5,
+        "psi": 160,
+        "od": 16.0,
+        "wall": 1.185,
+        "id": 13.487
+      },
+      {
+        "size": 16.0,
+        "class": 15.5,
+        "psi": 140,
+        "od": 16.0,
+        "wall": 1.032,
+        "id": 13.812
+      },
+      {
+        "size": 16.0,
+        "class": 17,
+        "psi": 125,
+        "od": 16.0,
+        "wall": 0.941,
+        "id": 14.005
+      },
+      {
+        "size": 16.0,
+        "class": 21,
+        "psi": 100,
+        "od": 16.0,
+        "wall": 0.762,
+        "id": 14.385
+      },
+      {
+        "size": 16.0,
+        "class": 26,
+        "psi": 80,
+        "od": 16.0,
+        "wall": 0.615,
+        "id": 14.695
+      },
+      {
+        "size": 16.0,
+        "class": 32.5,
+        "psi": 65,
+        "od": 16.0,
+        "wall": 0.492,
+        "id": 14.956
+      },
+      {
+        "size": 18.0,
+        "class": 7,
+        "psi": 335,
+        "od": 18.0,
+        "wall": 2.571,
+        "id": 12.549
+      },
+      {
+        "size": 18.0,
+        "class": 7.3,
+        "psi": 320,
+        "od": 18.0,
+        "wall": 2.466,
+        "id": 12.773
+      },
+      {
+        "size": 18.0,
+        "class": 9,
+        "psi": 250,
+        "od": 18.0,
+        "wall": 2.0,
+        "id": 13.76
+      },
+      {
+        "size": 18.0,
+        "class": 11,
+        "psi": 200,
+        "od": 18.0,
+        "wall": 1.636,
+        "id": 14.531
+      },
+      {
+        "size": 18.0,
+        "class": 13.5,
+        "psi": 160,
+        "od": 18.0,
+        "wall": 1.333,
+        "id": 15.173
+      },
+      {
+        "size": 18.0,
+        "class": 15.5,
+        "psi": 140,
+        "od": 18.0,
+        "wall": 1.161,
+        "id": 15.538
+      },
+      {
+        "size": 18.0,
+        "class": 17,
+        "psi": 125,
+        "od": 18.0,
+        "wall": 1.059,
+        "id": 15.755
+      },
+      {
+        "size": 18.0,
+        "class": 21,
+        "psi": 100,
+        "od": 18.0,
+        "wall": 0.857,
+        "id": 16.183
+      },
+      {
+        "size": 18.0,
+        "class": 26,
+        "psi": 80,
+        "od": 18.0,
+        "wall": 0.692,
+        "id": 16.532
+      },
+      {
+        "size": 18.0,
+        "class": 32.5,
+        "psi": 65,
+        "od": 18.0,
+        "wall": 0.554,
+        "id": 16.826
+      },
+      {
+        "size": 20.0,
+        "class": 7,
+        "psi": 335,
+        "od": 20.0,
+        "wall": 2.857,
+        "id": 13.943
+      },
+      {
+        "size": 20.0,
+        "class": 7.3,
+        "psi": 320,
+        "od": 20.0,
+        "wall": 2.74,
+        "id": 14.192
+      },
+      {
+        "size": 20.0,
+        "class": 9,
+        "psi": 250,
+        "od": 20.0,
+        "wall": 2.222,
+        "id": 15.289
+      },
+      {
+        "size": 20.0,
+        "class": 11,
+        "psi": 200,
+        "od": 20.0,
+        "wall": 1.818,
+        "id": 16.145
+      },
+      {
+        "size": 20.0,
+        "class": 13.5,
+        "psi": 160,
+        "od": 20.0,
+        "wall": 1.481,
+        "id": 16.859
+      },
+      {
+        "size": 20.0,
+        "class": 15.5,
+        "psi": 140,
+        "od": 20.0,
+        "wall": 1.29,
+        "id": 17.265
+      },
+      {
+        "size": 20.0,
+        "class": 17,
+        "psi": 125,
+        "od": 20.0,
+        "wall": 1.176,
+        "id": 17.506
+      },
+      {
+        "size": 20.0,
+        "class": 21,
+        "psi": 100,
+        "od": 20.0,
+        "wall": 0.952,
+        "id": 17.981
+      },
+      {
+        "size": 20.0,
+        "class": 26,
+        "psi": 80,
+        "od": 20.0,
+        "wall": 0.769,
+        "id": 18.369
+      },
+      {
+        "size": 20.0,
+        "class": 32.5,
+        "psi": 65,
+        "od": 20.0,
+        "wall": 0.615,
+        "id": 18.695
+      },
+      {
+        "size": 22.0,
+        "class": 7,
+        "psi": 335,
+        "od": 22.0,
+        "wall": 3.143,
+        "id": 15.337
+      },
+      {
+        "size": 22.0,
+        "class": 7.3,
+        "psi": 320,
+        "od": 22.0,
+        "wall": 3.014,
+        "id": 15.611
+      },
+      {
+        "size": 22.0,
+        "class": 9,
+        "psi": 250,
+        "od": 22.0,
+        "wall": 2.444,
+        "id": 16.818
+      },
+      {
+        "size": 22.0,
+        "class": 11,
+        "psi": 200,
+        "od": 22.0,
+        "wall": 2.0,
+        "id": 17.76
+      },
+      {
+        "size": 22.0,
+        "class": 13.5,
+        "psi": 160,
+        "od": 22.0,
+        "wall": 1.63,
+        "id": 18.545
+      },
+      {
+        "size": 22.0,
+        "class": 15.5,
+        "psi": 140,
+        "od": 22.0,
+        "wall": 1.419,
+        "id": 18.991
+      },
+      {
+        "size": 22.0,
+        "class": 17,
+        "psi": 125,
+        "od": 22.0,
+        "wall": 1.294,
+        "id": 19.256
+      },
+      {
+        "size": 22.0,
+        "class": 21,
+        "psi": 100,
+        "od": 22.0,
+        "wall": 1.048,
+        "id": 19.779
+      },
+      {
+        "size": 22.0,
+        "class": 26,
+        "psi": 80,
+        "od": 22.0,
+        "wall": 0.846,
+        "id": 20.206
+      },
+      {
+        "size": 22.0,
+        "class": 32.5,
+        "psi": 65,
+        "od": 22.0,
+        "wall": 0.677,
+        "id": 20.565
+      },
+      {
+        "size": 24.0,
+        "class": 7,
+        "psi": 335,
+        "od": 24.0,
+        "wall": 3.429,
+        "id": 16.731
+      },
+      {
+        "size": 24.0,
+        "class": 7.3,
+        "psi": 320,
+        "od": 24.0,
+        "wall": 3.288,
+        "id": 17.03
+      },
+      {
+        "size": 24.0,
+        "class": 9,
+        "psi": 250,
+        "od": 24.0,
+        "wall": 2.667,
+        "id": 18.347
+      },
+      {
+        "size": 24.0,
+        "class": 11,
+        "psi": 200,
+        "od": 24.0,
+        "wall": 2.182,
+        "id": 19.375
+      },
+      {
+        "size": 24.0,
+        "class": 13.5,
+        "psi": 160,
+        "od": 24.0,
+        "wall": 1.778,
+        "id": 20.231
+      },
+      {
+        "size": 24.0,
+        "class": 15.5,
+        "psi": 140,
+        "od": 24.0,
+        "wall": 1.548,
+        "id": 20.717
+      },
+      {
+        "size": 24.0,
+        "class": 17,
+        "psi": 125,
+        "od": 24.0,
+        "wall": 1.412,
+        "id": 21.007
+      },
+      {
+        "size": 24.0,
+        "class": 21,
+        "psi": 100,
+        "od": 24.0,
+        "wall": 1.143,
+        "id": 21.577
+      },
+      {
+        "size": 24.0,
+        "class": 26,
+        "psi": 80,
+        "od": 24.0,
+        "wall": 0.923,
+        "id": 22.043
+      },
+      {
+        "size": 24.0,
+        "class": 32.5,
+        "psi": 65,
+        "od": 24.0,
+        "wall": 0.738,
+        "id": 22.434
+      },
+      {
+        "size": 26.0,
+        "class": 7,
+        "psi": 335,
+        "od": 26.0,
+        "wall": 3.714,
+        "id": 18.126
+      },
+      {
+        "size": 26.0,
+        "class": 7.3,
+        "psi": 320,
+        "od": 26.0,
+        "wall": 3.562,
+        "id": 18.449
+      },
+      {
+        "size": 26.0,
+        "class": 9,
+        "psi": 250,
+        "od": 26.0,
+        "wall": 2.889,
+        "id": 19.876
+      },
+      {
+        "size": 26.0,
+        "class": 11,
+        "psi": 200,
+        "od": 26.0,
+        "wall": 2.364,
+        "id": 20.989
+      },
+      {
+        "size": 26.0,
+        "class": 13.5,
+        "psi": 160,
+        "od": 26.0,
+        "wall": 1.926,
+        "id": 21.917
+      },
+      {
+        "size": 26.0,
+        "class": 15.5,
+        "psi": 140,
+        "od": 26.0,
+        "wall": 1.677,
+        "id": 22.444
+      },
+      {
+        "size": 26.0,
+        "class": 17,
+        "psi": 125,
+        "od": 26.0,
+        "wall": 1.529,
+        "id": 22.758
+      },
+      {
+        "size": 26.0,
+        "class": 21,
+        "psi": 100,
+        "od": 26.0,
+        "wall": 1.238,
+        "id": 23.375
+      },
+      {
+        "size": 26.0,
+        "class": 26,
+        "psi": 80,
+        "od": 26.0,
+        "wall": 1.0,
+        "id": 23.88
+      },
+      {
+        "size": 26.0,
+        "class": 32.5,
+        "psi": 65,
+        "od": 26.0,
+        "wall": 0.8,
+        "id": 24.304
+      },
+      {
+        "size": 28.0,
+        "class": 7,
+        "psi": 335,
+        "od": 28.0,
+        "wall": 4.0,
+        "id": 19.52
+      },
+      {
+        "size": 28.0,
+        "class": 7.3,
+        "psi": 320,
+        "od": 28.0,
+        "wall": 3.836,
+        "id": 19.868
+      },
+      {
+        "size": 28.0,
+        "class": 9,
+        "psi": 250,
+        "od": 28.0,
+        "wall": 3.111,
+        "id": 21.404
+      },
+      {
+        "size": 28.0,
+        "class": 11,
+        "psi": 200,
+        "od": 28.0,
+        "wall": 2.545,
+        "id": 22.604
+      },
+      {
+        "size": 28.0,
+        "class": 13.5,
+        "psi": 160,
+        "od": 28.0,
+        "wall": 2.074,
+        "id": 23.603
+      },
+      {
+        "size": 28.0,
+        "class": 15.5,
+        "psi": 140,
+        "od": 28.0,
+        "wall": 1.806,
+        "id": 24.17
+      },
+      {
+        "size": 28.0,
+        "class": 17,
+        "psi": 125,
+        "od": 28.0,
+        "wall": 1.647,
+        "id": 24.508
+      },
+      {
+        "size": 28.0,
+        "class": 21,
+        "psi": 100,
+        "od": 28.0,
+        "wall": 1.333,
+        "id": 25.173
+      },
+      {
+        "size": 28.0,
+        "class": 26,
+        "psi": 80,
+        "od": 28.0,
+        "wall": 1.077,
+        "id": 25.717
+      },
+      {
+        "size": 28.0,
+        "class": 32.5,
+        "psi": 65,
+        "od": 28.0,
+        "wall": 0.862,
+        "id": 26.174
+      },
+      {
+        "size": 30.0,
+        "class": 9,
+        "psi": 250,
+        "od": 30.0,
+        "wall": 3.333,
+        "id": 22.933
+      },
+      {
+        "size": 30.0,
+        "class": 11,
+        "psi": 200,
+        "od": 30.0,
+        "wall": 2.727,
+        "id": 24.218
+      },
+      {
+        "size": 30.0,
+        "class": 13.5,
+        "psi": 160,
+        "od": 30.0,
+        "wall": 2.222,
+        "id": 25.289
+      },
+      {
+        "size": 30.0,
+        "class": 15.5,
+        "psi": 140,
+        "od": 30.0,
+        "wall": 1.935,
+        "id": 25.897
+      },
+      {
+        "size": 30.0,
+        "class": 17,
+        "psi": 125,
+        "od": 30.0,
+        "wall": 1.765,
+        "id": 26.259
+      },
+      {
+        "size": 30.0,
+        "class": 21,
+        "psi": 100,
+        "od": 30.0,
+        "wall": 1.429,
+        "id": 26.971
+      },
+      {
+        "size": 30.0,
+        "class": 26,
+        "psi": 80,
+        "od": 30.0,
+        "wall": 1.154,
+        "id": 27.554
+      },
+      {
+        "size": 30.0,
+        "class": 32.5,
+        "psi": 65,
+        "od": 30.0,
+        "wall": 0.923,
+        "id": 28.043
+      },
+      {
+        "size": 32.0,
+        "class": 9,
+        "psi": 250,
+        "od": 32.0,
+        "wall": 3.556,
+        "id": 24.462
+      },
+      {
+        "size": 32.0,
+        "class": 11,
+        "psi": 200,
+        "od": 32.0,
+        "wall": 2.909,
+        "id": 25.833
+      },
+      {
+        "size": 32.0,
+        "class": 13.5,
+        "psi": 160,
+        "od": 32.0,
+        "wall": 2.37,
+        "id": 26.975
+      },
+      {
+        "size": 32.0,
+        "class": 15.5,
+        "psi": 140,
+        "od": 32.0,
+        "wall": 2.065,
+        "id": 27.623
+      },
+      {
+        "size": 32.0,
+        "class": 17,
+        "psi": 125,
+        "od": 32.0,
+        "wall": 1.882,
+        "id": 28.009
+      },
+      {
+        "size": 32.0,
+        "class": 21,
+        "psi": 100,
+        "od": 32.0,
+        "wall": 1.524,
+        "id": 28.77
+      },
+      {
+        "size": 32.0,
+        "class": 26,
+        "psi": 80,
+        "od": 32.0,
+        "wall": 1.231,
+        "id": 29.391
+      },
+      {
+        "size": 32.0,
+        "class": 32.5,
+        "psi": 65,
+        "od": 32.0,
+        "wall": 0.985,
+        "id": 29.913
+      },
+      {
+        "size": 34.0,
+        "class": 9,
+        "psi": 250,
+        "od": 34.0,
+        "wall": 3.778,
+        "id": 25.991
+      },
+      {
+        "size": 34.0,
+        "class": 11,
+        "psi": 200,
+        "od": 34.0,
+        "wall": 3.091,
+        "id": 27.447
+      },
+      {
+        "size": 34.0,
+        "class": 13.5,
+        "psi": 160,
+        "od": 34.0,
+        "wall": 2.519,
+        "id": 28.661
+      },
+      {
+        "size": 34.0,
+        "class": 15.5,
+        "psi": 140,
+        "od": 34.0,
+        "wall": 2.194,
+        "id": 29.35
+      },
+      {
+        "size": 34.0,
+        "class": 17,
+        "psi": 125,
+        "od": 34.0,
+        "wall": 2.0,
+        "id": 29.76
+      },
+      {
+        "size": 34.0,
+        "class": 21,
+        "psi": 100,
+        "od": 34.0,
+        "wall": 1.619,
+        "id": 30.568
+      },
+      {
+        "size": 34.0,
+        "class": 26,
+        "psi": 80,
+        "od": 34.0,
+        "wall": 1.308,
+        "id": 31.228
+      },
+      {
+        "size": 34.0,
+        "class": 32.5,
+        "psi": 65,
+        "od": 34.0,
+        "wall": 1.046,
+        "id": 31.782
+      },
+      {
+        "size": 36.0,
+        "class": 9,
+        "psi": 250,
+        "od": 36.0,
+        "wall": 4.0,
+        "id": 27.52
+      },
+      {
+        "size": 36.0,
+        "class": 11,
+        "psi": 200,
+        "od": 36.0,
+        "wall": 3.273,
+        "id": 29.062
+      },
+      {
+        "size": 36.0,
+        "class": 13.5,
+        "psi": 160,
+        "od": 36.0,
+        "wall": 2.667,
+        "id": 30.347
+      },
+      {
+        "size": 36.0,
+        "class": 15.5,
+        "psi": 140,
+        "od": 36.0,
+        "wall": 2.323,
+        "id": 31.076
+      },
+      {
+        "size": 36.0,
+        "class": 17,
+        "psi": 125,
+        "od": 36.0,
+        "wall": 2.118,
+        "id": 31.511
+      },
+      {
+        "size": 36.0,
+        "class": 21,
+        "psi": 100,
+        "od": 36.0,
+        "wall": 1.714,
+        "id": 32.366
+      },
+      {
+        "size": 36.0,
+        "class": 26,
+        "psi": 80,
+        "od": 36.0,
+        "wall": 1.385,
+        "id": 33.065
+      },
+      {
+        "size": 36.0,
+        "class": 32.5,
+        "psi": 65,
+        "od": 36.0,
+        "wall": 1.108,
+        "id": 33.652
+      },
+      {
+        "size": 42.0,
+        "class": 11,
+        "psi": 200,
+        "od": 42.0,
+        "wall": 3.818,
+        "id": 33.906
+      },
+      {
+        "size": 42.0,
+        "class": 13.5,
+        "psi": 160,
+        "od": 42.0,
+        "wall": 3.111,
+        "id": 35.404
+      },
+      {
+        "size": 42.0,
+        "class": 15.5,
+        "psi": 140,
+        "od": 42.0,
+        "wall": 2.71,
+        "id": 36.255
+      },
+      {
+        "size": 42.0,
+        "class": 17,
+        "psi": 125,
+        "od": 42.0,
+        "wall": 2.471,
+        "id": 36.762
+      },
+      {
+        "size": 42.0,
+        "class": 21,
+        "psi": 100,
+        "od": 42.0,
+        "wall": 2.0,
+        "id": 37.76
+      },
+      {
+        "size": 42.0,
+        "class": 26,
+        "psi": 80,
+        "od": 42.0,
+        "wall": 1.615,
+        "id": 38.575
+      },
+      {
+        "size": 42.0,
+        "class": 32.5,
+        "psi": 65,
+        "od": 42.0,
+        "wall": 1.292,
+        "id": 39.26
+      },
+      {
+        "size": 48.0,
+        "class": 13.5,
+        "psi": 160,
+        "od": 48.0,
+        "wall": 3.556,
+        "id": 40.461
+      },
+      {
+        "size": 48.0,
+        "class": 15.5,
+        "psi": 140,
+        "od": 48.0,
+        "wall": 3.097,
+        "id": 41.435
+      },
+      {
+        "size": 48.0,
+        "class": 17,
+        "psi": 125,
+        "od": 48.0,
+        "wall": 2.824,
+        "id": 42.014
+      },
+      {
+        "size": 48.0,
+        "class": 21,
+        "psi": 100,
+        "od": 48.0,
+        "wall": 2.286,
+        "id": 43.154
+      },
+      {
+        "size": 48.0,
+        "class": 26,
+        "psi": 80,
+        "od": 48.0,
+        "wall": 1.846,
+        "id": 44.086
+      },
+      {
+        "size": 48.0,
+        "class": 32.5,
+        "psi": 65,
+        "od": 48.0,
+        "wall": 1.477,
+        "id": 44.869
+      },
+      {
+        "size": 54.0,
+        "class": 15.5,
+        "psi": 140,
+        "od": 54.0,
+        "wall": 3.484,
+        "id": 46.614
+      },
+      {
+        "size": 54.0,
+        "class": 17,
+        "psi": 125,
+        "od": 54.0,
+        "wall": 3.176,
+        "id": 47.266
+      },
+      {
+        "size": 54.0,
+        "class": 21,
+        "psi": 100,
+        "od": 54.0,
+        "wall": 2.571,
+        "id": 48.549
+      },
+      {
+        "size": 54.0,
+        "class": 26,
+        "psi": 80,
+        "od": 54.0,
+        "wall": 2.077,
+        "id": 49.597
+      },
+      {
+        "size": 54.0,
+        "class": 32.5,
+        "psi": 65,
+        "od": 54.0,
+        "wall": 1.662,
+        "id": 50.478
+      }
+    ]
+  },
+  {
+    "id": "hdpe-dips",
+    "label": "PE4710 HDPE · DIPS / DIOD",
+    "standard": "PE4710 · check AWWA C906 / applicable standard on printline",
+    "series": "DIPS / DIOD",
+    "kind": "DR",
+    "ratingLabel": "Reference water pressure class at 73 °F",
+    "wallLabel": "Reference minimum wall",
+    "idLabel": "Catalog average ID",
+    "joint": "Butt fusion and other approved joining systems depend on the pipe and application.",
+    "installation": "For open-cut installation, verify bedding, haunch support, compaction, cover and groundwater against the approved trench detail. See PPI Chapter 7.",
+    "sources": [
+      [
+        "WL Plastics WL 104 PE4710 dimensions and pressure class",
+        "https://assets-us-01.kc-usercontent.com/f7dec664-322b-0073-7390-77fead5d7f4a/9214cf3c-47d6-4e06-b22b-4aded2244cde/24-08_WLPlastics%20WL104-%20DIPS%20Pipe_FINAL.pdf"
+      ],
+      [
+        "PPI Handbook Chapter 7: Underground Installation of PE Piping",
+        "https://www.plasticpipe.org/common/Uploaded%20files/1-PPI/Manuals-Design%20Guides/Handbook%20of%20PE%20Pipe/SECOND_EDITION_HANDBOOK_OF_PE_PIPE_2008/Chapter_7__-_Underground_Installation_of_PE_Piping/Chapter%207%20-%20Underground%20Installation%20of%20PE%20Piping.pdf"
+      ],
+      [
+        "AWWA standards list",
+        "https://www.awwa.org/standards/standards-list/"
+      ]
+    ],
+    "note": "This is a PE4710 water-pressure reference. Confirm resin, DR, sizing series, temperature and product standard. C906 waterworks coverage starts at 4 in. Normal availability and approvals vary by manufacturer and size.",
+    "sizes": [
+      {
+        "size": 4.0,
+        "class": 7,
+        "psi": 335,
+        "od": 4.8,
+        "wall": 0.686,
+        "id": 3.346
+      },
+      {
+        "size": 4.0,
+        "class": 7.3,
+        "psi": 320,
+        "od": 4.8,
+        "wall": 0.658,
+        "id": 3.406
+      },
+      {
+        "size": 4.0,
+        "class": 9,
+        "psi": 250,
+        "od": 4.8,
+        "wall": 0.533,
+        "id": 3.669
+      },
+      {
+        "size": 4.0,
+        "class": 11,
+        "psi": 200,
+        "od": 4.8,
+        "wall": 0.436,
+        "id": 3.875
+      },
+      {
+        "size": 4.0,
+        "class": 13.5,
+        "psi": 160,
+        "od": 4.8,
+        "wall": 0.356,
+        "id": 4.046
+      },
+      {
+        "size": 4.0,
+        "class": 15.5,
+        "psi": 140,
+        "od": 4.8,
+        "wall": 0.31,
+        "id": 4.143
+      },
+      {
+        "size": 4.0,
+        "class": 17,
+        "psi": 125,
+        "od": 4.8,
+        "wall": 0.282,
+        "id": 4.201
+      },
+      {
+        "size": 4.0,
+        "class": 19,
+        "psi": 110,
+        "od": 4.8,
+        "wall": 0.253,
+        "id": 4.264
+      },
+      {
+        "size": 4.0,
+        "class": 21,
+        "psi": 100,
+        "od": 4.8,
+        "wall": 0.229,
+        "id": 4.315
+      },
+      {
+        "size": 4.0,
+        "class": 26,
+        "psi": 80,
+        "od": 4.8,
+        "wall": 0.185,
+        "id": 4.409
+      },
+      {
+        "size": 4.0,
+        "class": 32.5,
+        "psi": 65,
+        "od": 4.8,
+        "wall": 0.148,
+        "id": 4.487
+      },
+      {
+        "size": 6.0,
+        "class": 7,
+        "psi": 335,
+        "od": 6.9,
+        "wall": 0.986,
+        "id": 4.81
+      },
+      {
+        "size": 6.0,
+        "class": 7.3,
+        "psi": 320,
+        "od": 6.9,
+        "wall": 0.945,
+        "id": 4.896
+      },
+      {
+        "size": 6.0,
+        "class": 9,
+        "psi": 250,
+        "od": 6.9,
+        "wall": 0.767,
+        "id": 5.275
+      },
+      {
+        "size": 6.0,
+        "class": 11,
+        "psi": 200,
+        "od": 6.9,
+        "wall": 0.627,
+        "id": 5.57
+      },
+      {
+        "size": 6.0,
+        "class": 13.5,
+        "psi": 160,
+        "od": 6.9,
+        "wall": 0.511,
+        "id": 5.816
+      },
+      {
+        "size": 6.0,
+        "class": 15.5,
+        "psi": 140,
+        "od": 6.9,
+        "wall": 0.445,
+        "id": 5.956
+      },
+      {
+        "size": 6.0,
+        "class": 17,
+        "psi": 125,
+        "od": 6.9,
+        "wall": 0.406,
+        "id": 6.04
+      },
+      {
+        "size": 6.0,
+        "class": 19,
+        "psi": 110,
+        "od": 6.9,
+        "wall": 0.363,
+        "id": 6.13
+      },
+      {
+        "size": 6.0,
+        "class": 21,
+        "psi": 100,
+        "od": 6.9,
+        "wall": 0.329,
+        "id": 6.203
+      },
+      {
+        "size": 6.0,
+        "class": 26,
+        "psi": 80,
+        "od": 6.9,
+        "wall": 0.265,
+        "id": 6.337
+      },
+      {
+        "size": 6.0,
+        "class": 32.5,
+        "psi": 65,
+        "od": 6.9,
+        "wall": 0.212,
+        "id": 6.45
+      },
+      {
+        "size": 8.0,
+        "class": 7,
+        "psi": 335,
+        "od": 9.05,
+        "wall": 1.293,
+        "id": 6.309
+      },
+      {
+        "size": 8.0,
+        "class": 7.3,
+        "psi": 320,
+        "od": 9.05,
+        "wall": 1.24,
+        "id": 6.422
+      },
+      {
+        "size": 8.0,
+        "class": 9,
+        "psi": 250,
+        "od": 9.05,
+        "wall": 1.006,
+        "id": 6.918
+      },
+      {
+        "size": 8.0,
+        "class": 11,
+        "psi": 200,
+        "od": 9.05,
+        "wall": 0.823,
+        "id": 7.306
+      },
+      {
+        "size": 8.0,
+        "class": 13.5,
+        "psi": 160,
+        "od": 9.05,
+        "wall": 0.67,
+        "id": 7.629
+      },
+      {
+        "size": 8.0,
+        "class": 15.5,
+        "psi": 140,
+        "od": 9.05,
+        "wall": 0.584,
+        "id": 7.812
+      },
+      {
+        "size": 8.0,
+        "class": 17,
+        "psi": 125,
+        "od": 9.05,
+        "wall": 0.532,
+        "id": 7.921
+      },
+      {
+        "size": 8.0,
+        "class": 21,
+        "psi": 100,
+        "od": 9.05,
+        "wall": 0.431,
+        "id": 8.136
+      },
+      {
+        "size": 8.0,
+        "class": 26,
+        "psi": 80,
+        "od": 9.05,
+        "wall": 0.348,
+        "id": 8.312
+      },
+      {
+        "size": 8.0,
+        "class": 32.5,
+        "psi": 65,
+        "od": 9.05,
+        "wall": 0.278,
+        "id": 8.46
+      },
+      {
+        "size": 10.0,
+        "class": 7,
+        "psi": 335,
+        "od": 11.1,
+        "wall": 1.586,
+        "id": 7.738
+      },
+      {
+        "size": 10.0,
+        "class": 7.3,
+        "psi": 320,
+        "od": 11.1,
+        "wall": 1.521,
+        "id": 7.876
+      },
+      {
+        "size": 10.0,
+        "class": 9,
+        "psi": 250,
+        "od": 11.1,
+        "wall": 1.233,
+        "id": 8.485
+      },
+      {
+        "size": 10.0,
+        "class": 11,
+        "psi": 200,
+        "od": 11.1,
+        "wall": 1.009,
+        "id": 8.961
+      },
+      {
+        "size": 10.0,
+        "class": 13.5,
+        "psi": 160,
+        "od": 11.1,
+        "wall": 0.822,
+        "id": 9.357
+      },
+      {
+        "size": 10.0,
+        "class": 15.5,
+        "psi": 140,
+        "od": 11.1,
+        "wall": 0.716,
+        "id": 9.582
+      },
+      {
+        "size": 10.0,
+        "class": 17,
+        "psi": 125,
+        "od": 11.1,
+        "wall": 0.653,
+        "id": 9.716
+      },
+      {
+        "size": 10.0,
+        "class": 19,
+        "psi": 110,
+        "od": 11.1,
+        "wall": 0.584,
+        "id": 9.861
+      },
+      {
+        "size": 10.0,
+        "class": 21,
+        "psi": 100,
+        "od": 11.1,
+        "wall": 0.529,
+        "id": 9.979
+      },
+      {
+        "size": 10.0,
+        "class": 26,
+        "psi": 80,
+        "od": 11.1,
+        "wall": 0.427,
+        "id": 10.195
+      },
+      {
+        "size": 10.0,
+        "class": 32.5,
+        "psi": 65,
+        "od": 11.1,
+        "wall": 0.342,
+        "id": 10.376
+      },
+      {
+        "size": 12.0,
+        "class": 7,
+        "psi": 335,
+        "od": 13.2,
+        "wall": 1.886,
+        "id": 9.202
+      },
+      {
+        "size": 12.0,
+        "class": 7.3,
+        "psi": 320,
+        "od": 13.2,
+        "wall": 1.808,
+        "id": 9.367
+      },
+      {
+        "size": 12.0,
+        "class": 9,
+        "psi": 250,
+        "od": 13.2,
+        "wall": 1.467,
+        "id": 10.091
+      },
+      {
+        "size": 12.0,
+        "class": 11,
+        "psi": 200,
+        "od": 13.2,
+        "wall": 1.2,
+        "id": 10.656
+      },
+      {
+        "size": 12.0,
+        "class": 13.5,
+        "psi": 160,
+        "od": 13.2,
+        "wall": 0.978,
+        "id": 11.127
+      },
+      {
+        "size": 12.0,
+        "class": 15.5,
+        "psi": 140,
+        "od": 13.2,
+        "wall": 0.852,
+        "id": 11.395
+      },
+      {
+        "size": 12.0,
+        "class": 17,
+        "psi": 125,
+        "od": 13.2,
+        "wall": 0.776,
+        "id": 11.554
+      },
+      {
+        "size": 12.0,
+        "class": 19,
+        "psi": 110,
+        "od": 13.2,
+        "wall": 0.695,
+        "id": 11.727
+      },
+      {
+        "size": 12.0,
+        "class": 21,
+        "psi": 100,
+        "od": 13.2,
+        "wall": 0.629,
+        "id": 11.867
+      },
+      {
+        "size": 12.0,
+        "class": 26,
+        "psi": 80,
+        "od": 13.2,
+        "wall": 0.508,
+        "id": 12.124
+      },
+      {
+        "size": 12.0,
+        "class": 32.5,
+        "psi": 65,
+        "od": 13.2,
+        "wall": 0.406,
+        "id": 12.339
+      },
+      {
+        "size": 14.0,
+        "class": 7,
+        "psi": 335,
+        "od": 15.3,
+        "wall": 2.186,
+        "id": 10.666
+      },
+      {
+        "size": 14.0,
+        "class": 7.3,
+        "psi": 320,
+        "od": 15.3,
+        "wall": 2.096,
+        "id": 10.857
+      },
+      {
+        "size": 14.0,
+        "class": 9,
+        "psi": 250,
+        "od": 15.3,
+        "wall": 1.7,
+        "id": 11.696
+      },
+      {
+        "size": 14.0,
+        "class": 11,
+        "psi": 200,
+        "od": 15.3,
+        "wall": 1.391,
+        "id": 12.351
+      },
+      {
+        "size": 14.0,
+        "class": 13.5,
+        "psi": 160,
+        "od": 15.3,
+        "wall": 1.133,
+        "id": 12.897
+      },
+      {
+        "size": 14.0,
+        "class": 15.5,
+        "psi": 140,
+        "od": 15.3,
+        "wall": 0.987,
+        "id": 13.207
+      },
+      {
+        "size": 14.0,
+        "class": 17,
+        "psi": 125,
+        "od": 15.3,
+        "wall": 0.9,
+        "id": 13.392
+      },
+      {
+        "size": 14.0,
+        "class": 19,
+        "psi": 110,
+        "od": 15.3,
+        "wall": 0.805,
+        "id": 13.593
+      },
+      {
+        "size": 14.0,
+        "class": 21,
+        "psi": 100,
+        "od": 15.3,
+        "wall": 0.729,
+        "id": 13.755
+      },
+      {
+        "size": 14.0,
+        "class": 26,
+        "psi": 80,
+        "od": 15.3,
+        "wall": 0.588,
+        "id": 14.052
+      },
+      {
+        "size": 14.0,
+        "class": 32.5,
+        "psi": 65,
+        "od": 15.3,
+        "wall": 0.471,
+        "id": 14.302
+      },
+      {
+        "size": 16.0,
+        "class": 7,
+        "psi": 335,
+        "od": 17.4,
+        "wall": 2.486,
+        "id": 12.13
+      },
+      {
+        "size": 16.0,
+        "class": 7.3,
+        "psi": 320,
+        "od": 17.4,
+        "wall": 2.384,
+        "id": 12.347
+      },
+      {
+        "size": 16.0,
+        "class": 9,
+        "psi": 250,
+        "od": 17.4,
+        "wall": 1.933,
+        "id": 13.301
+      },
+      {
+        "size": 16.0,
+        "class": 11,
+        "psi": 200,
+        "od": 17.4,
+        "wall": 1.582,
+        "id": 14.047
+      },
+      {
+        "size": 16.0,
+        "class": 13.5,
+        "psi": 160,
+        "od": 17.4,
+        "wall": 1.289,
+        "id": 14.668
+      },
+      {
+        "size": 16.0,
+        "class": 15.5,
+        "psi": 140,
+        "od": 17.4,
+        "wall": 1.123,
+        "id": 15.02
+      },
+      {
+        "size": 16.0,
+        "class": 17,
+        "psi": 125,
+        "od": 17.4,
+        "wall": 1.024,
+        "id": 15.23
+      },
+      {
+        "size": 16.0,
+        "class": 19,
+        "psi": 110,
+        "od": 17.4,
+        "wall": 0.916,
+        "id": 15.455
+      },
+      {
+        "size": 16.0,
+        "class": 21,
+        "psi": 100,
+        "od": 17.4,
+        "wall": 0.829,
+        "id": 15.643
+      },
+      {
+        "size": 16.0,
+        "class": 26,
+        "psi": 80,
+        "od": 17.4,
+        "wall": 0.669,
+        "id": 15.981
+      },
+      {
+        "size": 16.0,
+        "class": 32.5,
+        "psi": 65,
+        "od": 17.4,
+        "wall": 0.535,
+        "id": 16.265
+      },
+      {
+        "size": 18.0,
+        "class": 7,
+        "psi": 335,
+        "od": 19.5,
+        "wall": 2.786,
+        "id": 13.594
+      },
+      {
+        "size": 18.0,
+        "class": 7.3,
+        "psi": 320,
+        "od": 19.5,
+        "wall": 2.671,
+        "id": 13.837
+      },
+      {
+        "size": 18.0,
+        "class": 9,
+        "psi": 250,
+        "od": 19.5,
+        "wall": 2.167,
+        "id": 14.907
+      },
+      {
+        "size": 18.0,
+        "class": 11,
+        "psi": 200,
+        "od": 19.5,
+        "wall": 1.773,
+        "id": 15.742
+      },
+      {
+        "size": 18.0,
+        "class": 13.5,
+        "psi": 160,
+        "od": 19.5,
+        "wall": 1.444,
+        "id": 16.438
+      },
+      {
+        "size": 18.0,
+        "class": 15.5,
+        "psi": 140,
+        "od": 19.5,
+        "wall": 1.258,
+        "id": 16.833
+      },
+      {
+        "size": 18.0,
+        "class": 17,
+        "psi": 125,
+        "od": 19.5,
+        "wall": 1.147,
+        "id": 17.068
+      },
+      {
+        "size": 18.0,
+        "class": 19,
+        "psi": 110,
+        "od": 19.5,
+        "wall": 1.026,
+        "id": 17.324
+      },
+      {
+        "size": 18.0,
+        "class": 21,
+        "psi": 100,
+        "od": 19.5,
+        "wall": 0.929,
+        "id": 17.531
+      },
+      {
+        "size": 18.0,
+        "class": 26,
+        "psi": 80,
+        "od": 19.5,
+        "wall": 0.75,
+        "id": 17.91
+      },
+      {
+        "size": 18.0,
+        "class": 32.5,
+        "psi": 65,
+        "od": 19.5,
+        "wall": 0.6,
+        "id": 18.228
+      },
+      {
+        "size": 20.0,
+        "class": 7,
+        "psi": 335,
+        "od": 21.6,
+        "wall": 3.086,
+        "id": 15.058
+      },
+      {
+        "size": 20.0,
+        "class": 7.3,
+        "psi": 320,
+        "od": 21.6,
+        "wall": 2.959,
+        "id": 15.327
+      },
+      {
+        "size": 20.0,
+        "class": 9,
+        "psi": 250,
+        "od": 21.6,
+        "wall": 2.4,
+        "id": 16.512
+      },
+      {
+        "size": 20.0,
+        "class": 11,
+        "psi": 200,
+        "od": 21.6,
+        "wall": 1.964,
+        "id": 17.437
+      },
+      {
+        "size": 20.0,
+        "class": 13.5,
+        "psi": 160,
+        "od": 21.6,
+        "wall": 1.6,
+        "id": 18.208
+      },
+      {
+        "size": 20.0,
+        "class": 15.5,
+        "psi": 140,
+        "od": 21.6,
+        "wall": 1.394,
+        "id": 18.646
+      },
+      {
+        "size": 20.0,
+        "class": 17,
+        "psi": 125,
+        "od": 21.6,
+        "wall": 1.271,
+        "id": 18.906
+      },
+      {
+        "size": 20.0,
+        "class": 19,
+        "psi": 110,
+        "od": 21.6,
+        "wall": 1.137,
+        "id": 19.19
+      },
+      {
+        "size": 20.0,
+        "class": 21,
+        "psi": 100,
+        "od": 21.6,
+        "wall": 1.029,
+        "id": 19.419
+      },
+      {
+        "size": 20.0,
+        "class": 26,
+        "psi": 80,
+        "od": 21.6,
+        "wall": 0.831,
+        "id": 19.839
+      },
+      {
+        "size": 20.0,
+        "class": 32.5,
+        "psi": 65,
+        "od": 21.6,
+        "wall": 0.665,
+        "id": 20.191
+      },
+      {
+        "size": 24.0,
+        "class": 7,
+        "psi": 335,
+        "od": 25.8,
+        "wall": 3.686,
+        "id": 17.986
+      },
+      {
+        "size": 24.0,
+        "class": 7.3,
+        "psi": 320,
+        "od": 25.8,
+        "wall": 3.534,
+        "id": 18.307
+      },
+      {
+        "size": 24.0,
+        "class": 9,
+        "psi": 250,
+        "od": 25.8,
+        "wall": 2.867,
+        "id": 19.723
+      },
+      {
+        "size": 24.0,
+        "class": 11,
+        "psi": 200,
+        "od": 25.8,
+        "wall": 2.345,
+        "id": 20.828
+      },
+      {
+        "size": 24.0,
+        "class": 13.5,
+        "psi": 160,
+        "od": 25.8,
+        "wall": 1.911,
+        "id": 21.748
+      },
+      {
+        "size": 24.0,
+        "class": 15.5,
+        "psi": 140,
+        "od": 25.8,
+        "wall": 1.665,
+        "id": 22.271
+      },
+      {
+        "size": 24.0,
+        "class": 17,
+        "psi": 125,
+        "od": 25.8,
+        "wall": 1.518,
+        "id": 22.583
+      },
+      {
+        "size": 24.0,
+        "class": 19,
+        "psi": 110,
+        "od": 25.8,
+        "wall": 1.358,
+        "id": 22.921
+      },
+      {
+        "size": 24.0,
+        "class": 21,
+        "psi": 100,
+        "od": 25.8,
+        "wall": 1.229,
+        "id": 23.195
+      },
+      {
+        "size": 24.0,
+        "class": 26,
+        "psi": 80,
+        "od": 25.8,
+        "wall": 0.992,
+        "id": 23.696
+      },
+      {
+        "size": 24.0,
+        "class": 32.5,
+        "psi": 65,
+        "od": 25.8,
+        "wall": 0.794,
+        "id": 24.117
+      },
+      {
+        "size": 30.0,
+        "class": 9,
+        "psi": 250,
+        "od": 32.0,
+        "wall": 3.556,
+        "id": 24.462
+      },
+      {
+        "size": 30.0,
+        "class": 11,
+        "psi": 200,
+        "od": 32.0,
+        "wall": 2.909,
+        "id": 25.833
+      },
+      {
+        "size": 30.0,
+        "class": 13.5,
+        "psi": 160,
+        "od": 32.0,
+        "wall": 2.37,
+        "id": 26.975
+      },
+      {
+        "size": 30.0,
+        "class": 15.5,
+        "psi": 140,
+        "od": 32.0,
+        "wall": 2.065,
+        "id": 27.623
+      },
+      {
+        "size": 30.0,
+        "class": 17,
+        "psi": 125,
+        "od": 32.0,
+        "wall": 1.882,
+        "id": 28.009
+      },
+      {
+        "size": 30.0,
+        "class": 19,
+        "psi": 110,
+        "od": 32.0,
+        "wall": 1.684,
+        "id": 28.429
+      },
+      {
+        "size": 30.0,
+        "class": 21,
+        "psi": 100,
+        "od": 32.0,
+        "wall": 1.524,
+        "id": 28.77
+      },
+      {
+        "size": 30.0,
+        "class": 26,
+        "psi": 80,
+        "od": 32.0,
+        "wall": 1.231,
+        "id": 29.391
+      },
+      {
+        "size": 30.0,
+        "class": 32.5,
+        "psi": 65,
+        "od": 32.0,
+        "wall": 0.985,
+        "id": 29.913
+      },
+      {
+        "size": 36.0,
+        "class": 9,
+        "psi": 250,
+        "od": 38.3,
+        "wall": 4.256,
+        "id": 29.278
+      },
+      {
+        "size": 36.0,
+        "class": 11,
+        "psi": 200,
+        "od": 38.3,
+        "wall": 3.482,
+        "id": 30.919
+      },
+      {
+        "size": 36.0,
+        "class": 13.5,
+        "psi": 160,
+        "od": 38.3,
+        "wall": 2.837,
+        "id": 32.286
+      },
+      {
+        "size": 36.0,
+        "class": 15.5,
+        "psi": 140,
+        "od": 38.3,
+        "wall": 2.471,
+        "id": 33.062
+      },
+      {
+        "size": 36.0,
+        "class": 17,
+        "psi": 125,
+        "od": 38.3,
+        "wall": 2.253,
+        "id": 33.524
+      },
+      {
+        "size": 36.0,
+        "class": 19,
+        "psi": 110,
+        "od": 38.3,
+        "wall": 2.016,
+        "id": 34.026
+      },
+      {
+        "size": 36.0,
+        "class": 21,
+        "psi": 100,
+        "od": 38.3,
+        "wall": 1.824,
+        "id": 34.433
+      },
+      {
+        "size": 36.0,
+        "class": 26,
+        "psi": 80,
+        "od": 38.3,
+        "wall": 1.473,
+        "id": 35.177
+      },
+      {
+        "size": 36.0,
+        "class": 32.5,
+        "psi": 65,
+        "od": 38.3,
+        "wall": 1.178,
+        "id": 35.802
+      }
+    ]
+  },
+  {
+    "id": "ductile-pc",
+    "label": "Ductile iron · pressure class",
+    "standard": "ANSI/AWWA C150 / C151",
+    "series": "DIOD",
+    "kind": "Pressure class",
+    "ratingLabel": "Pipe class, rated water working pressure",
+    "wallLabel": "Reference nominal wall",
+    "idLabel": "Estimated unlined bore",
+    "joint": "Push-on, mechanical, restrained and flanged joints have different requirements. Verify the actual joint and fitting ratings.",
+    "installation": "Check the specified laying condition, cover, and bedding or backfill. See the utility detail and DIPRA installation guide.",
+    "sources": [
+      [
+        "AMERICAN ductile iron dimensional reference",
+        "https://american-usa.atl1.cdn.digitaloceanspaces.com/adip_assets/complete-american-ductile-iron-pipe-and-fittings-manual-2-17-25.pdf#page=52"
+      ],
+      [
+        "DIPRA installation guide and references",
+        "https://dipra.org/technical-resources/design-steps/installation/installation-guides/"
+      ]
+    ],
+    "note": "Published pressure classes depend on size. Dimensions are nominal and bore excludes lining.",
+    "sizes": [
+      {
+        "size": 4,
+        "class": 350,
+        "psi": 350,
+        "od": 4.8,
+        "wall": 0.25,
+        "id": 4.3
+      },
+      {
+        "size": 6,
+        "class": 350,
+        "psi": 350,
+        "od": 6.9,
+        "wall": 0.25,
+        "id": 6.4
+      },
+      {
+        "size": 8,
+        "class": 350,
+        "psi": 350,
+        "od": 9.05,
+        "wall": 0.25,
+        "id": 8.55
+      },
+      {
+        "size": 10,
+        "class": 350,
+        "psi": 350,
+        "od": 11.1,
+        "wall": 0.26,
+        "id": 10.58
+      },
+      {
+        "size": 12,
+        "class": 350,
+        "psi": 350,
+        "od": 13.2,
+        "wall": 0.28,
+        "id": 12.64
+      },
+      {
+        "size": 14,
+        "class": 250,
+        "psi": 250,
+        "od": 15.3,
+        "wall": 0.28,
+        "id": 14.74
+      },
+      {
+        "size": 14,
+        "class": 300,
+        "psi": 300,
+        "od": 15.3,
+        "wall": 0.3,
+        "id": 14.7
+      },
+      {
+        "size": 14,
+        "class": 350,
+        "psi": 350,
+        "od": 15.3,
+        "wall": 0.31,
+        "id": 14.68
+      },
+      {
+        "size": 16,
+        "class": 250,
+        "psi": 250,
+        "od": 17.4,
+        "wall": 0.3,
+        "id": 16.8
+      },
+      {
+        "size": 16,
+        "class": 300,
+        "psi": 300,
+        "od": 17.4,
+        "wall": 0.32,
+        "id": 16.76
+      },
+      {
+        "size": 16,
+        "class": 350,
+        "psi": 350,
+        "od": 17.4,
+        "wall": 0.34,
+        "id": 16.72
+      },
+      {
+        "size": 18,
+        "class": 250,
+        "psi": 250,
+        "od": 19.5,
+        "wall": 0.31,
+        "id": 18.88
+      },
+      {
+        "size": 18,
+        "class": 300,
+        "psi": 300,
+        "od": 19.5,
+        "wall": 0.34,
+        "id": 18.82
+      },
+      {
+        "size": 18,
+        "class": 350,
+        "psi": 350,
+        "od": 19.5,
+        "wall": 0.36,
+        "id": 18.78
+      },
+      {
+        "size": 20,
+        "class": 250,
+        "psi": 250,
+        "od": 21.6,
+        "wall": 0.33,
+        "id": 20.94
+      },
+      {
+        "size": 20,
+        "class": 300,
+        "psi": 300,
+        "od": 21.6,
+        "wall": 0.36,
+        "id": 20.88
+      },
+      {
+        "size": 20,
+        "class": 350,
+        "psi": 350,
+        "od": 21.6,
+        "wall": 0.38,
+        "id": 20.84
+      },
+      {
+        "size": 24,
+        "class": 200,
+        "psi": 200,
+        "od": 25.8,
+        "wall": 0.33,
+        "id": 25.14
+      },
+      {
+        "size": 24,
+        "class": 250,
+        "psi": 250,
+        "od": 25.8,
+        "wall": 0.37,
+        "id": 25.06
+      },
+      {
+        "size": 24,
+        "class": 300,
+        "psi": 300,
+        "od": 25.8,
+        "wall": 0.4,
+        "id": 25.0
+      },
+      {
+        "size": 24,
+        "class": 350,
+        "psi": 350,
+        "od": 25.8,
+        "wall": 0.43,
+        "id": 24.94
+      },
+      {
+        "size": 30,
+        "class": 150,
+        "psi": 150,
+        "od": 32,
+        "wall": 0.34,
+        "id": 31.32
+      },
+      {
+        "size": 30,
+        "class": 200,
+        "psi": 200,
+        "od": 32,
+        "wall": 0.38,
+        "id": 31.24
+      },
+      {
+        "size": 30,
+        "class": 250,
+        "psi": 250,
+        "od": 32,
+        "wall": 0.42,
+        "id": 31.16
+      },
+      {
+        "size": 30,
+        "class": 300,
+        "psi": 300,
+        "od": 32,
+        "wall": 0.45,
+        "id": 31.1
+      },
+      {
+        "size": 30,
+        "class": 350,
+        "psi": 350,
+        "od": 32,
+        "wall": 0.49,
+        "id": 31.02
+      },
+      {
+        "size": 36,
+        "class": 150,
+        "psi": 150,
+        "od": 38.3,
+        "wall": 0.38,
+        "id": 37.54
+      },
+      {
+        "size": 36,
+        "class": 200,
+        "psi": 200,
+        "od": 38.3,
+        "wall": 0.42,
+        "id": 37.46
+      },
+      {
+        "size": 36,
+        "class": 250,
+        "psi": 250,
+        "od": 38.3,
+        "wall": 0.47,
+        "id": 37.36
+      },
+      {
+        "size": 36,
+        "class": 300,
+        "psi": 300,
+        "od": 38.3,
+        "wall": 0.51,
+        "id": 37.28
+      },
+      {
+        "size": 36,
+        "class": 350,
+        "psi": 350,
+        "od": 38.3,
+        "wall": 0.56,
+        "id": 37.18
+      },
+      {
+        "size": 42,
+        "class": 150,
+        "psi": 150,
+        "od": 44.5,
+        "wall": 0.41,
+        "id": 43.68
+      },
+      {
+        "size": 42,
+        "class": 200,
+        "psi": 200,
+        "od": 44.5,
+        "wall": 0.47,
+        "id": 43.56
+      },
+      {
+        "size": 42,
+        "class": 250,
+        "psi": 250,
+        "od": 44.5,
+        "wall": 0.52,
+        "id": 43.46
+      },
+      {
+        "size": 42,
+        "class": 300,
+        "psi": 300,
+        "od": 44.5,
+        "wall": 0.57,
+        "id": 43.36
+      },
+      {
+        "size": 42,
+        "class": 350,
+        "psi": 350,
+        "od": 44.5,
+        "wall": 0.63,
+        "id": 43.24
+      },
+      {
+        "size": 48,
+        "class": 150,
+        "psi": 150,
+        "od": 50.8,
+        "wall": 0.46,
+        "id": 49.88
+      },
+      {
+        "size": 48,
+        "class": 200,
+        "psi": 200,
+        "od": 50.8,
+        "wall": 0.52,
+        "id": 49.76
+      },
+      {
+        "size": 48,
+        "class": 250,
+        "psi": 250,
+        "od": 50.8,
+        "wall": 0.58,
+        "id": 49.64
+      },
+      {
+        "size": 48,
+        "class": 300,
+        "psi": 300,
+        "od": 50.8,
+        "wall": 0.64,
+        "id": 49.52
+      },
+      {
+        "size": 48,
+        "class": 350,
+        "psi": 350,
+        "od": 50.8,
+        "wall": 0.7,
+        "id": 49.4
+      },
+      {
+        "size": 54,
+        "class": 150,
+        "psi": 150,
+        "od": 57.56,
+        "wall": 0.51,
+        "id": 56.54
+      },
+      {
+        "size": 54,
+        "class": 200,
+        "psi": 200,
+        "od": 57.56,
+        "wall": 0.58,
+        "id": 56.4
+      },
+      {
+        "size": 54,
+        "class": 250,
+        "psi": 250,
+        "od": 57.56,
+        "wall": 0.65,
+        "id": 56.26
+      },
+      {
+        "size": 54,
+        "class": 300,
+        "psi": 300,
+        "od": 57.56,
+        "wall": 0.72,
+        "id": 56.12
+      },
+      {
+        "size": 54,
+        "class": 350,
+        "psi": 350,
+        "od": 57.56,
+        "wall": 0.79,
+        "id": 55.98
+      },
+      {
+        "size": 60,
+        "class": 150,
+        "psi": 150,
+        "od": 61.61,
+        "wall": 0.54,
+        "id": 60.53
+      },
+      {
+        "size": 60,
+        "class": 200,
+        "psi": 200,
+        "od": 61.61,
+        "wall": 0.61,
+        "id": 60.39
+      },
+      {
+        "size": 60,
+        "class": 250,
+        "psi": 250,
+        "od": 61.61,
+        "wall": 0.68,
+        "id": 60.25
+      },
+      {
+        "size": 60,
+        "class": 300,
+        "psi": 300,
+        "od": 61.61,
+        "wall": 0.76,
+        "id": 60.09
+      },
+      {
+        "size": 60,
+        "class": 350,
+        "psi": 350,
+        "od": 61.61,
+        "wall": 0.83,
+        "id": 59.95
+      },
+      {
+        "size": 64,
+        "class": 150,
+        "psi": 150,
+        "od": 65.67,
+        "wall": 0.56,
+        "id": 64.55
+      },
+      {
+        "size": 64,
+        "class": 200,
+        "psi": 200,
+        "od": 65.67,
+        "wall": 0.64,
+        "id": 64.39
+      },
+      {
+        "size": 64,
+        "class": 250,
+        "psi": 250,
+        "od": 65.67,
+        "wall": 0.72,
+        "id": 64.23
+      },
+      {
+        "size": 64,
+        "class": 300,
+        "psi": 300,
+        "od": 65.67,
+        "wall": 0.8,
+        "id": 64.07
+      },
+      {
+        "size": 64,
+        "class": 350,
+        "psi": 350,
+        "od": 65.67,
+        "wall": 0.87,
+        "id": 63.93
+      }
+    ]
+  },
+  {
+    "id": "ductile-tc",
+    "label": "Ductile iron · thickness class",
+    "standard": "ANSI/AWWA C150 / C151",
+    "series": "DIOD",
+    "kind": "Thickness class",
+    "ratingLabel": "Special thickness class",
+    "wallLabel": "Reference nominal wall",
+    "idLabel": "Estimated unlined bore",
+    "joint": "Push-on, mechanical, restrained and flanged joints have different requirements. Verify the actual joint and fitting ratings.",
+    "installation": "Check the specified laying condition, cover, and bedding or backfill. See the utility detail and DIPRA installation guide.",
+    "sources": [
+      [
+        "AMERICAN ductile iron dimensional reference",
+        "https://liberty.american-usa.com/SubmittalsPDF/ADIP/PDF/OtherTopics/SPECIAL_THICKNESS_CLASS.pdf"
+      ],
+      [
+        "DIPRA installation guide and references",
+        "https://dipra.org/technical-resources/design-steps/installation/installation-guides/"
+      ]
+    ],
+    "note": "Classes 50–56 describe nominal metal wall thickness. Establish rated working pressure using the pipe documentation and applicable design. Bore excludes lining.",
+    "sizes": [
+      {
+        "size": 4,
+        "class": 51,
+        "psi": null,
+        "od": 4.8,
+        "wall": 0.26,
+        "id": 4.28
+      },
+      {
+        "size": 4,
+        "class": 52,
+        "psi": null,
+        "od": 4.8,
+        "wall": 0.29,
+        "id": 4.22
+      },
+      {
+        "size": 4,
+        "class": 53,
+        "psi": null,
+        "od": 4.8,
+        "wall": 0.32,
+        "id": 4.16
+      },
+      {
+        "size": 4,
+        "class": 54,
+        "psi": null,
+        "od": 4.8,
+        "wall": 0.35,
+        "id": 4.1
+      },
+      {
+        "size": 4,
+        "class": 55,
+        "psi": null,
+        "od": 4.8,
+        "wall": 0.38,
+        "id": 4.04
+      },
+      {
+        "size": 4,
+        "class": 56,
+        "psi": null,
+        "od": 4.8,
+        "wall": 0.41,
+        "id": 3.98
+      },
+      {
+        "size": 6,
+        "class": 50,
+        "psi": null,
+        "od": 6.9,
+        "wall": 0.25,
+        "id": 6.4
+      },
+      {
+        "size": 6,
+        "class": 51,
+        "psi": null,
+        "od": 6.9,
+        "wall": 0.28,
+        "id": 6.34
+      },
+      {
+        "size": 6,
+        "class": 52,
+        "psi": null,
+        "od": 6.9,
+        "wall": 0.31,
+        "id": 6.28
+      },
+      {
+        "size": 6,
+        "class": 53,
+        "psi": null,
+        "od": 6.9,
+        "wall": 0.34,
+        "id": 6.22
+      },
+      {
+        "size": 6,
+        "class": 54,
+        "psi": null,
+        "od": 6.9,
+        "wall": 0.37,
+        "id": 6.16
+      },
+      {
+        "size": 6,
+        "class": 55,
+        "psi": null,
+        "od": 6.9,
+        "wall": 0.4,
+        "id": 6.1
+      },
+      {
+        "size": 6,
+        "class": 56,
+        "psi": null,
+        "od": 6.9,
+        "wall": 0.43,
+        "id": 6.04
+      },
+      {
+        "size": 8,
+        "class": 50,
+        "psi": null,
+        "od": 9.05,
+        "wall": 0.27,
+        "id": 8.51
+      },
+      {
+        "size": 8,
+        "class": 51,
+        "psi": null,
+        "od": 9.05,
+        "wall": 0.3,
+        "id": 8.45
+      },
+      {
+        "size": 8,
+        "class": 52,
+        "psi": null,
+        "od": 9.05,
+        "wall": 0.33,
+        "id": 8.39
+      },
+      {
+        "size": 8,
+        "class": 53,
+        "psi": null,
+        "od": 9.05,
+        "wall": 0.36,
+        "id": 8.33
+      },
+      {
+        "size": 8,
+        "class": 54,
+        "psi": null,
+        "od": 9.05,
+        "wall": 0.39,
+        "id": 8.27
+      },
+      {
+        "size": 8,
+        "class": 55,
+        "psi": null,
+        "od": 9.05,
+        "wall": 0.42,
+        "id": 8.21
+      },
+      {
+        "size": 8,
+        "class": 56,
+        "psi": null,
+        "od": 9.05,
+        "wall": 0.45,
+        "id": 8.15
+      },
+      {
+        "size": 10,
+        "class": 50,
+        "psi": null,
+        "od": 11.1,
+        "wall": 0.29,
+        "id": 10.52
+      },
+      {
+        "size": 10,
+        "class": 51,
+        "psi": null,
+        "od": 11.1,
+        "wall": 0.32,
+        "id": 10.46
+      },
+      {
+        "size": 10,
+        "class": 52,
+        "psi": null,
+        "od": 11.1,
+        "wall": 0.35,
+        "id": 10.4
+      },
+      {
+        "size": 10,
+        "class": 53,
+        "psi": null,
+        "od": 11.1,
+        "wall": 0.38,
+        "id": 10.34
+      },
+      {
+        "size": 10,
+        "class": 54,
+        "psi": null,
+        "od": 11.1,
+        "wall": 0.41,
+        "id": 10.28
+      },
+      {
+        "size": 10,
+        "class": 55,
+        "psi": null,
+        "od": 11.1,
+        "wall": 0.44,
+        "id": 10.22
+      },
+      {
+        "size": 10,
+        "class": 56,
+        "psi": null,
+        "od": 11.1,
+        "wall": 0.47,
+        "id": 10.16
+      },
+      {
+        "size": 12,
+        "class": 50,
+        "psi": null,
+        "od": 13.2,
+        "wall": 0.31,
+        "id": 12.58
+      },
+      {
+        "size": 12,
+        "class": 51,
+        "psi": null,
+        "od": 13.2,
+        "wall": 0.34,
+        "id": 12.52
+      },
+      {
+        "size": 12,
+        "class": 52,
+        "psi": null,
+        "od": 13.2,
+        "wall": 0.37,
+        "id": 12.46
+      },
+      {
+        "size": 12,
+        "class": 53,
+        "psi": null,
+        "od": 13.2,
+        "wall": 0.4,
+        "id": 12.4
+      },
+      {
+        "size": 12,
+        "class": 54,
+        "psi": null,
+        "od": 13.2,
+        "wall": 0.43,
+        "id": 12.34
+      },
+      {
+        "size": 12,
+        "class": 55,
+        "psi": null,
+        "od": 13.2,
+        "wall": 0.46,
+        "id": 12.28
+      },
+      {
+        "size": 12,
+        "class": 56,
+        "psi": null,
+        "od": 13.2,
+        "wall": 0.49,
+        "id": 12.22
+      },
+      {
+        "size": 14,
+        "class": 50,
+        "psi": null,
+        "od": 15.3,
+        "wall": 0.33,
+        "id": 14.64
+      },
+      {
+        "size": 14,
+        "class": 51,
+        "psi": null,
+        "od": 15.3,
+        "wall": 0.36,
+        "id": 14.58
+      },
+      {
+        "size": 14,
+        "class": 52,
+        "psi": null,
+        "od": 15.3,
+        "wall": 0.39,
+        "id": 14.52
+      },
+      {
+        "size": 14,
+        "class": 53,
+        "psi": null,
+        "od": 15.3,
+        "wall": 0.42,
+        "id": 14.46
+      },
+      {
+        "size": 14,
+        "class": 54,
+        "psi": null,
+        "od": 15.3,
+        "wall": 0.45,
+        "id": 14.4
+      },
+      {
+        "size": 14,
+        "class": 55,
+        "psi": null,
+        "od": 15.3,
+        "wall": 0.48,
+        "id": 14.34
+      },
+      {
+        "size": 14,
+        "class": 56,
+        "psi": null,
+        "od": 15.3,
+        "wall": 0.51,
+        "id": 14.28
+      },
+      {
+        "size": 16,
+        "class": 50,
+        "psi": null,
+        "od": 17.4,
+        "wall": 0.34,
+        "id": 16.72
+      },
+      {
+        "size": 16,
+        "class": 51,
+        "psi": null,
+        "od": 17.4,
+        "wall": 0.37,
+        "id": 16.66
+      },
+      {
+        "size": 16,
+        "class": 52,
+        "psi": null,
+        "od": 17.4,
+        "wall": 0.4,
+        "id": 16.6
+      },
+      {
+        "size": 16,
+        "class": 53,
+        "psi": null,
+        "od": 17.4,
+        "wall": 0.43,
+        "id": 16.54
+      },
+      {
+        "size": 16,
+        "class": 54,
+        "psi": null,
+        "od": 17.4,
+        "wall": 0.46,
+        "id": 16.48
+      },
+      {
+        "size": 16,
+        "class": 55,
+        "psi": null,
+        "od": 17.4,
+        "wall": 0.49,
+        "id": 16.42
+      },
+      {
+        "size": 16,
+        "class": 56,
+        "psi": null,
+        "od": 17.4,
+        "wall": 0.52,
+        "id": 16.36
+      },
+      {
+        "size": 18,
+        "class": 50,
+        "psi": null,
+        "od": 19.5,
+        "wall": 0.35,
+        "id": 18.8
+      },
+      {
+        "size": 18,
+        "class": 51,
+        "psi": null,
+        "od": 19.5,
+        "wall": 0.38,
+        "id": 18.74
+      },
+      {
+        "size": 18,
+        "class": 52,
+        "psi": null,
+        "od": 19.5,
+        "wall": 0.41,
+        "id": 18.68
+      },
+      {
+        "size": 18,
+        "class": 53,
+        "psi": null,
+        "od": 19.5,
+        "wall": 0.44,
+        "id": 18.62
+      },
+      {
+        "size": 18,
+        "class": 54,
+        "psi": null,
+        "od": 19.5,
+        "wall": 0.47,
+        "id": 18.56
+      },
+      {
+        "size": 18,
+        "class": 55,
+        "psi": null,
+        "od": 19.5,
+        "wall": 0.5,
+        "id": 18.5
+      },
+      {
+        "size": 18,
+        "class": 56,
+        "psi": null,
+        "od": 19.5,
+        "wall": 0.53,
+        "id": 18.44
+      },
+      {
+        "size": 20,
+        "class": 50,
+        "psi": null,
+        "od": 21.6,
+        "wall": 0.36,
+        "id": 20.88
+      },
+      {
+        "size": 20,
+        "class": 51,
+        "psi": null,
+        "od": 21.6,
+        "wall": 0.39,
+        "id": 20.82
+      },
+      {
+        "size": 20,
+        "class": 52,
+        "psi": null,
+        "od": 21.6,
+        "wall": 0.42,
+        "id": 20.76
+      },
+      {
+        "size": 20,
+        "class": 53,
+        "psi": null,
+        "od": 21.6,
+        "wall": 0.45,
+        "id": 20.7
+      },
+      {
+        "size": 20,
+        "class": 54,
+        "psi": null,
+        "od": 21.6,
+        "wall": 0.48,
+        "id": 20.64
+      },
+      {
+        "size": 20,
+        "class": 55,
+        "psi": null,
+        "od": 21.6,
+        "wall": 0.51,
+        "id": 20.58
+      },
+      {
+        "size": 20,
+        "class": 56,
+        "psi": null,
+        "od": 21.6,
+        "wall": 0.54,
+        "id": 20.52
+      },
+      {
+        "size": 24,
+        "class": 50,
+        "psi": null,
+        "od": 25.8,
+        "wall": 0.38,
+        "id": 25.04
+      },
+      {
+        "size": 24,
+        "class": 51,
+        "psi": null,
+        "od": 25.8,
+        "wall": 0.41,
+        "id": 24.98
+      },
+      {
+        "size": 24,
+        "class": 52,
+        "psi": null,
+        "od": 25.8,
+        "wall": 0.44,
+        "id": 24.92
+      },
+      {
+        "size": 24,
+        "class": 53,
+        "psi": null,
+        "od": 25.8,
+        "wall": 0.47,
+        "id": 24.86
+      },
+      {
+        "size": 24,
+        "class": 54,
+        "psi": null,
+        "od": 25.8,
+        "wall": 0.5,
+        "id": 24.8
+      },
+      {
+        "size": 24,
+        "class": 55,
+        "psi": null,
+        "od": 25.8,
+        "wall": 0.53,
+        "id": 24.74
+      },
+      {
+        "size": 24,
+        "class": 56,
+        "psi": null,
+        "od": 25.8,
+        "wall": 0.56,
+        "id": 24.68
+      },
+      {
+        "size": 30,
+        "class": 50,
+        "psi": null,
+        "od": 32,
+        "wall": 0.39,
+        "id": 31.22
+      },
+      {
+        "size": 30,
+        "class": 51,
+        "psi": null,
+        "od": 32,
+        "wall": 0.43,
+        "id": 31.14
+      },
+      {
+        "size": 30,
+        "class": 52,
+        "psi": null,
+        "od": 32,
+        "wall": 0.47,
+        "id": 31.06
+      },
+      {
+        "size": 30,
+        "class": 53,
+        "psi": null,
+        "od": 32,
+        "wall": 0.51,
+        "id": 30.98
+      },
+      {
+        "size": 30,
+        "class": 54,
+        "psi": null,
+        "od": 32,
+        "wall": 0.55,
+        "id": 30.9
+      },
+      {
+        "size": 30,
+        "class": 55,
+        "psi": null,
+        "od": 32,
+        "wall": 0.59,
+        "id": 30.82
+      },
+      {
+        "size": 30,
+        "class": 56,
+        "psi": null,
+        "od": 32,
+        "wall": 0.63,
+        "id": 30.74
+      },
+      {
+        "size": 36,
+        "class": 50,
+        "psi": null,
+        "od": 38.3,
+        "wall": 0.43,
+        "id": 37.44
+      },
+      {
+        "size": 36,
+        "class": 51,
+        "psi": null,
+        "od": 38.3,
+        "wall": 0.48,
+        "id": 37.34
+      },
+      {
+        "size": 36,
+        "class": 52,
+        "psi": null,
+        "od": 38.3,
+        "wall": 0.53,
+        "id": 37.24
+      },
+      {
+        "size": 36,
+        "class": 53,
+        "psi": null,
+        "od": 38.3,
+        "wall": 0.58,
+        "id": 37.14
+      },
+      {
+        "size": 36,
+        "class": 54,
+        "psi": null,
+        "od": 38.3,
+        "wall": 0.63,
+        "id": 37.04
+      },
+      {
+        "size": 36,
+        "class": 55,
+        "psi": null,
+        "od": 38.3,
+        "wall": 0.68,
+        "id": 36.94
+      },
+      {
+        "size": 36,
+        "class": 56,
+        "psi": null,
+        "od": 38.3,
+        "wall": 0.73,
+        "id": 36.84
+      },
+      {
+        "size": 42,
+        "class": 50,
+        "psi": null,
+        "od": 44.5,
+        "wall": 0.47,
+        "id": 43.56
+      },
+      {
+        "size": 42,
+        "class": 51,
+        "psi": null,
+        "od": 44.5,
+        "wall": 0.53,
+        "id": 43.44
+      },
+      {
+        "size": 42,
+        "class": 52,
+        "psi": null,
+        "od": 44.5,
+        "wall": 0.59,
+        "id": 43.32
+      },
+      {
+        "size": 42,
+        "class": 53,
+        "psi": null,
+        "od": 44.5,
+        "wall": 0.65,
+        "id": 43.2
+      },
+      {
+        "size": 42,
+        "class": 54,
+        "psi": null,
+        "od": 44.5,
+        "wall": 0.71,
+        "id": 43.08
+      },
+      {
+        "size": 42,
+        "class": 55,
+        "psi": null,
+        "od": 44.5,
+        "wall": 0.77,
+        "id": 42.96
+      },
+      {
+        "size": 42,
+        "class": 56,
+        "psi": null,
+        "od": 44.5,
+        "wall": 0.83,
+        "id": 42.84
+      },
+      {
+        "size": 48,
+        "class": 50,
+        "psi": null,
+        "od": 50.8,
+        "wall": 0.51,
+        "id": 49.78
+      },
+      {
+        "size": 48,
+        "class": 51,
+        "psi": null,
+        "od": 50.8,
+        "wall": 0.58,
+        "id": 49.64
+      },
+      {
+        "size": 48,
+        "class": 52,
+        "psi": null,
+        "od": 50.8,
+        "wall": 0.65,
+        "id": 49.5
+      },
+      {
+        "size": 48,
+        "class": 53,
+        "psi": null,
+        "od": 50.8,
+        "wall": 0.72,
+        "id": 49.36
+      },
+      {
+        "size": 48,
+        "class": 54,
+        "psi": null,
+        "od": 50.8,
+        "wall": 0.79,
+        "id": 49.22
+      },
+      {
+        "size": 48,
+        "class": 55,
+        "psi": null,
+        "od": 50.8,
+        "wall": 0.86,
+        "id": 49.08
+      },
+      {
+        "size": 48,
+        "class": 56,
+        "psi": null,
+        "od": 50.8,
+        "wall": 0.93,
+        "id": 48.94
+      },
+      {
+        "size": 54,
+        "class": 50,
+        "psi": null,
+        "od": 57.56,
+        "wall": 0.57,
+        "id": 56.42
+      },
+      {
+        "size": 54,
+        "class": 51,
+        "psi": null,
+        "od": 57.56,
+        "wall": 0.65,
+        "id": 56.26
+      },
+      {
+        "size": 54,
+        "class": 52,
+        "psi": null,
+        "od": 57.56,
+        "wall": 0.73,
+        "id": 56.1
+      },
+      {
+        "size": 54,
+        "class": 53,
+        "psi": null,
+        "od": 57.56,
+        "wall": 0.81,
+        "id": 55.94
+      },
+      {
+        "size": 54,
+        "class": 54,
+        "psi": null,
+        "od": 57.56,
+        "wall": 0.89,
+        "id": 55.78
+      },
+      {
+        "size": 54,
+        "class": 55,
+        "psi": null,
+        "od": 57.56,
+        "wall": 0.97,
+        "id": 55.62
+      },
+      {
+        "size": 54,
+        "class": 56,
+        "psi": null,
+        "od": 57.56,
+        "wall": 1.05,
+        "id": 55.46
+      }
+    ]
+  }
+]

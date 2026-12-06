@@ -76,8 +76,8 @@ gtag('config', 'G-RQNLJW3FHK');
 <meta property="og:image:width" content="1536">
 <meta property="og:image:height" content="1024">
 <meta property="og:image:alt" content="UPUSA shield and Field Tools title next to a red fitting on a blue water main">
-<link rel="stylesheet" href="/assets/field-tools-jobs.css">
-<script src="/assets/field-tools-jobs.js" defer></script>
+<link rel="stylesheet" href="/assets/field-tools-jobs.css?v=quick-job">
+<script src="/assets/field-tools-jobs.js?v=quick-job" defer></script>
 </head>
 <body class="cutter-page">
 <header class="site-header">
@@ -166,8 +166,13 @@ gtag('config', 'G-RQNLJW3FHK');
         <form data-jobs-save hidden>
           <h3>Save to My Jobs</h3>
           <label>Job <select name="job" required></select></label>
-          <p><a href="/field-tools#my-jobs">Open My Jobs to create or edit a job</a></p>
-          <label>Input source
+          <fieldset data-jobs-quick hidden disabled>
+            <legend>New job</legend>
+            <label>Job name <input name="newJobName" maxlength="120"></label>
+            <label>Town <input name="newJobTown" maxlength="100"></label>
+            <label>Street <input name="newJobStreet" maxlength="160"></label>
+          </fieldset>
+          <label>Where did the inputs come from?
             <select name="source" required>
               <option value="">Select a source</option>
               <option>Field measurements</option>

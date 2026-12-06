@@ -1,0 +1,16 @@
+.calculator-job-note{margin-top:1rem}
+.calculator-job-note label,.result-share label{display:block;font-weight:700}
+.calculator-job-note textarea,.result-share textarea{display:block;box-sizing:border-box;width:100%;margin:.35rem 0 .7rem;padding:.55rem .65rem;background:#09111b;color:#f1f5fa;border:1px solid #637488;border-radius:.35rem;font:inherit;resize:vertical}
+.result-share textarea{min-height:12rem;font-size:.9rem}
+.result-share{margin-top:1.25rem}
+.result-share[hidden],.result-share [hidden]{display:none!important}
+.result-share summary,.result-share-actions a,.result-share-actions button{display:inline-flex;align-items:center;min-height:44px;padding:.35rem .75rem;border:1px solid #638099;border-radius:.4rem;background:#172c40;color:#eef7ff;font:inherit;font-weight:700;text-decoration:none;cursor:pointer}
+.result-share summary{gap:.6em;list-style:none}
+.result-share summary::-webkit-details-marker{display:none}
+.result-share summary::after{content:"+";color:#91ceff}
+.result-share[open] summary::after{content:"−"}
+.result-share-panel{margin-top:.45rem;padding:.75rem;background:#101a25;border:1px solid #536b80;border-radius:.4rem}
+.result-share-actions{display:flex;flex-wrap:wrap;gap:.45rem}
+.calculator-job-note :focus-visible,.result-share :focus-visible{outline:3px solid #91ceff;outline-offset:3px}
+.result-share-status{margin:.45rem 0 0;font-size:.88rem;color:#c7d5e3}
+.result-share-status:empty{margin:0}

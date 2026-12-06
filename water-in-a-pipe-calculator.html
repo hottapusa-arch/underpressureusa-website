@@ -65,6 +65,8 @@ gtag('config', 'G-RQNLJW3FHK');
 <script src="/assets/water-in-a-pipe.js" defer></script>
 <link rel="stylesheet" href="/assets/field-tool-share.css">
 <script src="/assets/field-tool-share.js" defer></script>
+<link rel="stylesheet" href="/assets/calculator-result-share.css">
+<script src="/assets/calculator-result-share.js" defer></script>
 </head>
 <body class="cutter-page">
 <header class="site-header">
@@ -120,6 +122,11 @@ gtag('config', 'G-RQNLJW3FHK');
         </div>
         <p id="volume-error" class="cutter-error" role="alert"></p>
       </form>
+      <div class="calculator-job-note">
+        <label for="calculator-job-note">Job note <small>(optional)</small></label>
+        <textarea id="calculator-job-note" maxlength="400" rows="2" aria-describedby="calculator-job-note-help" placeholder="Example: Oak Street at the north tie-in"></textarea>
+        <small id="calculator-job-note-help">Include a location or detail the crew needs. This goes with your results when you share them.</small>
+      </div>
       <noscript><p>Enable JavaScript to use the calculator.</p></noscript>
     </section>
     <section class="cutter-panel" aria-labelledby="volume-estimate">
@@ -132,6 +139,20 @@ gtag('config', 'G-RQNLJW3FHK');
           <div id="volume-time-row" hidden><dt>Time to move one pipe volume</dt><dd id="volume-time"></dd></div>
         </dl>
       </div>
+      <details class="result-share" data-result-share="volume" data-form-id="volume-form" data-result-id="volume-results" data-title="Water in a Pipe Calculator" data-url="https://underpressureusa.us/water-in-a-pipe-calculator" hidden>
+        <summary>Share Results</summary>
+        <div class="result-share-panel">
+          <label for="calculator-result-preview">Message preview</label>
+          <textarea id="calculator-result-preview" data-result-preview rows="9" readonly></textarea>
+          <div class="result-share-actions">
+            <button type="button" data-result-native hidden>Share…</button>
+            <a data-result-text>Text results</a>
+            <a data-result-email>Email results</a>
+            <button type="button" data-result-copy>Copy results</button>
+          </div>
+          <p class="result-share-status" data-result-status role="status"></p>
+        </div>
+      </details>
     </section>
   </div>
   <section class="cutter-notes" aria-labelledby="volume-model">

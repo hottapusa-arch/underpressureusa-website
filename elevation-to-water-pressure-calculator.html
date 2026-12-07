@@ -56,11 +56,11 @@ function gtag(){dataLayer.push(arguments);}
 gtag('js', new Date());
 gtag('config', 'G-RQNLJW3FHK');
 </script>
-<script src="/assets/elevation-to-water-pressure.js?v=20261206-analytics" defer></script>
+<script src="/assets/elevation-to-water-pressure.js?v=20261207-web" defer></script>
 <link rel="stylesheet" href="/assets/field-tool-share.css">
 <script src="/assets/field-tool-share.js" defer></script>
 <link rel="stylesheet" href="/assets/calculator-result-share.css">
-<script src="/assets/calculator-result-share.js?v=20261206-analytics" defer></script>
+<script src="/assets/calculator-result-share.js?v=20261207-web" defer></script>
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Under Pressure USA">
 <meta property="og:title" content="Elevation to Water Pressure Calculator">
@@ -70,6 +70,8 @@ gtag('config', 'G-RQNLJW3FHK');
 <meta property="og:image:width" content="1536">
 <meta property="og:image:height" content="1024">
 <meta property="og:image:alt" content="UPUSA shield and Field Tools title next to a red fitting on a blue water main">
+<link rel="stylesheet" href="/assets/field-tools-jobs.css?v=20261207-web">
+<script src="/assets/field-tools-jobs.js?v=20261207-web" defer></script>
 </head>
 <body class="cutter-page">
 <header class="site-header">
@@ -125,12 +127,27 @@ gtag('config', 'G-RQNLJW3FHK');
       <div aria-live="polite" aria-atomic="true">
         <p id="elevation-prompt" class="cutter-muted">Enter both elevations, then select Calculate pressure.</p>
         <dl id="elevation-results" class="cutter-results" hidden>
-          <div><dt>Elevation relative to A</dt><dd id="elevation-change"></dd></div>
+          <div id="target-pressure-row" data-primary-result hidden><dt>Estimated static pressure at B</dt><dd id="pressure-b"></dd></div>
           <div><dt>Static pressure change from A</dt><dd id="pressure-change"></dd></div>
-          <div id="target-pressure-row" hidden><dt>Estimated static pressure at B</dt><dd id="pressure-b"></dd></div>
+          <div><dt>Elevation relative to A</dt><dd id="elevation-change"></dd></div>
         </dl>
         <p id="elevation-warning" class="cutter-error" hidden></p>
       </div>
+      <div class="jobs-result-actions">
+      <details class="result-share jobs-save-panel" data-jobs-panel hidden>
+        <summary>Save to My Jobs</summary>
+        <form data-jobs-save hidden>
+          <label>Job <select name="job" required></select></label>
+          <fieldset data-jobs-quick hidden disabled>
+            <legend>New job</legend>
+            <label>Job name <input name="newJobName" maxlength="120"></label>
+            <label>Town <input name="newJobTown" maxlength="100"></label>
+            <label>Street <input name="newJobStreet" maxlength="160"></label>
+          </fieldset>
+          <button type="submit">Save calculation</button>
+          <p role="status"></p>
+        </form>
+      </details>
       <details class="result-share" data-result-share="elevation" data-form-id="elevation-form" data-result-id="elevation-results" data-title="Elevation to Water Pressure Calculator" data-url="https://underpressureusa.us/elevation-to-water-pressure-calculator" hidden>
         <summary>Share Results</summary>
         <div class="result-share-panel">
@@ -145,6 +162,7 @@ gtag('config', 'G-RQNLJW3FHK');
           <p class="result-share-status" data-result-status role="status"></p>
         </div>
       </details>
+      </div>
     </section>
   </div>
   <section class="cutter-notes" aria-labelledby="static-pressure-notes">

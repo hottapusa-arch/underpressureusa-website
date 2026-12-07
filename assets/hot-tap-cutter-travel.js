@@ -62,8 +62,9 @@ function calculate(event) {
     const format = value => value.toFixed(units.value === 'in' ? 3 : 2) + ' ' + units.value;
     document.getElementById('pipe-id-result').textContent = format(result.bore);
     document.getElementById('tooth-travel-result').textContent = format(result.toothTravel);
-    document.getElementById('pilot-travel-result').textContent =
-      result.pilotTravel === null ? 'Enter pilot protrusion' : format(result.pilotTravel);
+    const pilotOutput = document.getElementById('pilot-travel-result');
+    pilotOutput.textContent = result.pilotTravel === null ? 'Enter pilot protrusion' : format(result.pilotTravel);
+    pilotOutput.toggleAttribute('data-result-detail', result.pilotTravel === null);
     prompt.hidden = true;
     values.hidden = false;
     if (typeof gtag === 'function') {

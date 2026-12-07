@@ -63,6 +63,7 @@ function calculateElevation(event) {
     field('pressure-change').textContent = pressureChange === 0
       ? '0 psi' : `${pressureChange > 0 ? '+' : '−'}${formatMagnitude(pressureChange)} psi`;
     field('target-pressure-row').hidden = pressureB === null;
+    field('pressure-change').parentElement.toggleAttribute('data-primary-result', pressureB === null);
     field('pressure-b').textContent = pressureB === null
       ? '' : `${pressureB < 0 ? '−' : ''}${formatMagnitude(pressureB)} psi`;
     if (pressureB !== null && pressureB < 0) {

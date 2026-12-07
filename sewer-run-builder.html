@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sewer Run Builder | Under Pressure USA</title>
+<meta name="description" content="Plot a gravity sewer run and compare field invert readings with the planned profile.">
+<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/assets/field-tools-jobs.css?v=20261207-web">
+<script src="/assets/sewer-run-builder.js" defer></script>
+<style>
+  body.sewer-run-page .site-header{position:relative;inset:auto;display:flex;justify-content:space-between;align-items:center;padding:1rem;background:#090e14}
+  body.sewer-run-page .site-header img{width:4.25rem;height:auto}
+  body.sewer-run-page .site-header nav{display:flex;gap:1rem}
+  body.sewer-run-page .jobs-hub{padding-bottom:3rem}
+  .run-segment{margin:.7rem 0;padding:.8rem;border:1px solid #425b74;border-radius:.6rem}
+  .run-fields{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,11rem),1fr));gap:0 .8rem}
+  .run-panel{margin:1.2rem 0;padding:1rem;border:1px solid #425b74;border-radius:.6rem;background:#101a25}
+  .run-panel h2{margin:0 0 .65rem;font-size:1.45rem}
+  .run-profile{width:100%;height:245px;display:block;margin:.8rem 0;background:#09111b;border-radius:.4rem}
+  .run-error{color:#ffb3ab}
+  .run-readings{padding-left:1.5rem}
+  .run-readings li{padding:.3rem 0}
+</style>
+<link rel="canonical" href="https://underpressureusa.us/sewer-run-builder">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-RQNLJW3FHK"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-RQNLJW3FHK');
+</script>
+</head>
+<body class="sewer-run-page">
+<header class="site-header">
+  <a class="brand" href="/" aria-label="Under Pressure USA home"><img src="/assets/images/logo.png" alt="Under Pressure USA"></a>
+  <nav aria-label="Main navigation"><a href="/learn">Learn</a><a href="/shop">Shop</a></nav>
+</header>
+<main class="jobs-hub" data-run-builder>
+  <p><a href="/field-tools">← All Field Tools</a></p>
+  <h1>Sewer Run Builder</h1>
+  <p class="app-muted">Plot the planned profile, then check your measured inverts along the run. Use horizontal distances and a common elevation datum. All measurements are in decimal feet.</p>
+  <p id="run-load-status" role="status"></p>
+  <form id="run-plan" class="run-panel">
+    <h2>Build the plan</h2>
+    <label>Run name <input name="title" maxlength="100" placeholder="Park Street, MH-12 to MH-10" required></label>
+    <div id="run-segments"></div>
+    <div class="jobs-actions">
+      <button type="button" id="run-add-segment">Add segment</button>
+      <button type="submit">Update profile</button>
+    </div>
+    <p id="run-plan-error" class="run-error" role="alert"></p>
+  </form>
+  <section id="run-profile-section" class="run-panel" hidden aria-labelledby="run-profile-title">
+    <h2 id="run-profile-title" tabindex="-1">Plan and field profile</h2>
+    <p class="app-muted">Blue lines show the plan. Amber dots show field readings. Tap the chart to check a distance, or enter the point below. Elevations are exaggerated for readability.</p>
+    <canvas class="run-profile" id="run-chart" aria-label="Sewer profile chart. The segment and distance fields below provide the same target invert." role="img"></canvas>
+    <form id="run-reading">
+      <div class="run-fields">
+        <label>Segment <select name="segment"></select></label>
+        <label>Distance from segment start (ft) <input name="offset" type="number" inputmode="decimal" min="0" step="any" value="0" required></label>
+        <label>Measured invert (ft) <input name="elevation" type="number" inputmode="text" step="any" required></label>
+      </div>
+      <p id="run-target" aria-live="polite"></p>
+      <button type="submit">Add field reading</button>
+      <p id="run-reading-status" role="status"></p>
+    </form>
+    <h3>Field readings</h3>
+    <ul class="run-readings" id="run-readings"></ul>
+  </section>
+  <form id="run-save" class="run-panel" hidden>
+    <h2>Save to My Jobs</h2>
+    <label>Job <select name="job" required></select></label>
+    <label id="run-new-job" hidden>New job name <input name="jobName" maxlength="120" disabled></label>
+    <label>Work item <select name="work" required></select></label>
+    <label id="run-new-work" hidden>Work item name <input name="workName" maxlength="100" disabled></label>
+    <button type="submit">Save sewer run</button>
+    <p id="run-save-status" role="status"></p>
+  </form>
+</main>
+</body>
+</html>

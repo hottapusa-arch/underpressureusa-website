@@ -46,17 +46,83 @@ const resultFields = {
       ['Estimated static pressure at B', 'pressure-b', 'pressure-a'],
     ],
   },
+  hydrotest: {
+    inputs: [
+      ['Make-up water added', 'hydro-water', 'gal'],
+      ['Test duration', 'hydro-duration', 'min'],
+      ['Test pressure', 'hydro-pressure', 'psi'],
+      ['Project allowance', 'hydro-allowance', '@hydro-allowance-unit'],
+    ],
+    outputs: [
+      ['Actual make-up rate', 'hydro-rate-result'],
+      ['Allowed for this test duration', 'hydro-total-result'],
+      ['Actual vs. allowance', 'hydro-comparison-result'],
+    ],
+  },
+  headLoss: {
+    inputs: [
+      ['Starting pressure', 'head-start', 'psi'],
+      ['Flow', 'head-flow', 'GPM'],
+      ['Pipe inside diameter', 'head-id', 'in.'],
+      ['Pipe length', 'head-length', 'ft'],
+      ['End elevation minus start', 'head-rise', 'ft'],
+      ['Hazen–Williams C factor', 'head-c'],
+      ['Fittings as equivalent pipe length', 'head-fittings', 'ft'],
+    ],
+    outputs: [
+      ['Estimated end pressure', 'head-end-result'],
+      ['Friction loss', 'head-loss-result'],
+      ['Pressure change from elevation', 'head-elevation-result'],
+      ['Average velocity', 'head-velocity-result'],
+    ],
+    warning: 'head-warning',
+    source: 'head-applied',
+  },
+  pipeDiameter: {
+    inputs: [
+      ['Measured outside diameter', 'diameter-od', '@diameter-units'],
+      ['Full wall or coupon thickness', 'diameter-wall', '@diameter-units'],
+      ['Outer layer depth to barrel', 'diameter-outer', '@diameter-units'],
+      ['Barrel surface to finished bore', 'diameter-inner', '@diameter-units'],
+    ],
+    outputs: [
+      ['Barrel OD at measured layer', 'diameter-barrel-result'],
+      ['Finished bore ID', 'diameter-bore-result'],
+    ],
+  },
+  sewer: {
+    inputs: [
+      ['Upstream manhole', 'sewer-upstream-id'],
+      ['Downstream manhole', 'sewer-downstream-id'],
+      ['Horizontal run', 'sewer-run', 'ft'],
+      ['Distance from upstream invert', 'sewer-check-distance', 'ft'],
+      ['Measured invert', 'sewer-field-invert', 'ft'],
+    ],
+    outputs: [
+      ['Upstream invert', 'sewer-upstream-result'],
+      ['Downstream invert', 'sewer-downstream-result'],
+      ['Target invert at check point', 'sewer-target-result'],
+      ['Field reading vs. target', 'sewer-deviation-result'],
+      ['Grade', 'sewer-grade-result'],
+      ['Direction', 'sewer-direction'],
+      ['Vertical change', 'sewer-drop'],
+      ['Fall per foot', 'sewer-fall'],
+    ],
+  },
 };
 
 const byId = id => document.getElementById(id);
-const inputText = id => byId(id).value.trim();
+const inputText = id => {
+  const input = byId(id);
+  return input.disabled ? '' : input.value.trim();
+};
 
 function resultMessage(config, title, url, note) {
   const lines = [title];
   for (const [label, id, unit] of config.inputs) {
     const value = inputText(id);
     if (value) {
-      const suffix = unit === '@units' ? inputText('units') : unit;
+      const suffix = unit?.startsWith('@') ? inputText(unit.slice(1)) : unit;
       lines.push(`${label}: ${value}${suffix ? ' ' + suffix : ''}`);
     }
   }
@@ -65,7 +131,9 @@ function resultMessage(config, title, url, note) {
     const result = byId(id).textContent.trim();
     if (result) lines.push(`${label}: ${result}`);
   }
-  const warning = byId('elevation-warning');
+  const source = config.source && byId(config.source);
+  if (source && !source.hidden) lines.push('Pipe ID source: ' + source.textContent.trim());
+  const warning = byId(config.warning || 'elevation-warning');
   if (warning && !warning.hidden) lines.push('', warning.textContent.trim());
   if (note) lines.push('', 'Job note: ' + note);
   lines.push('', url);
@@ -80,6 +148,7 @@ function encodeMessage(value) {
 for (const panel of document.querySelectorAll('[data-result-share]')) {
   const config = resultFields[panel.dataset.resultShare];
   const results = byId(panel.dataset.resultId);
+  const resultHeading = document.getElementById(results.closest('.cutter-panel').getAttribute('aria-labelledby'));
   const title = panel.dataset.title;
   const url = panel.dataset.url;
   const calculatorId = new URL(url).pathname.slice(1).replace(/-calculator$/, '');
@@ -91,6 +160,53 @@ for (const panel of document.querySelectorAll('[data-result-share]')) {
   const copy = panel.querySelector('[data-result-copy]');
   const nativeShare = panel.querySelector('[data-result-native]');
   const status = panel.querySelector('[data-result-status]');
+  let lastInput;
+  let editing = false;
+  const dock = document.createElement('div');
+  dock.className = 'calculator-result-dock';
+  const edit = document.createElement('button');
+  const shareResult = document.createElement('button');
+  edit.type = shareResult.type = 'button';
+  edit.className = 'result-dock-primary';
+  shareResult.textContent = 'Share result';
+  dock.append(edit, shareResult);
+  panel.closest('.cutter-panel').append(dock);
+
+  function renderDock() {
+    dock.hidden = results.hidden && !editing;
+    document.body.classList.toggle('result-dock-active', !dock.hidden);
+    edit.textContent = editing ? 'Recalculate' : 'Edit inputs';
+    shareResult.hidden = editing;
+  }
+
+  function scrollBehavior() {
+    return window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth';
+  }
+
+  form.addEventListener('input', event => {
+    if (event.target.matches('input:not([type=hidden]),select')) lastInput = event.target;
+  });
+  edit.addEventListener('click', () => {
+    if (editing) {
+      form.requestSubmit();
+      return;
+    }
+    editing = true;
+    renderDock();
+    const isVisible = input => input && !input.disabled && input.getClientRects().length;
+    const target = isVisible(lastInput) ? lastInput
+      : Array.from(form.querySelectorAll('input[type=number]')).find(isVisible);
+    if (target) {
+      target.focus({ preventScroll: true });
+      target.scrollIntoView({ behavior: scrollBehavior(), block: 'center' });
+    }
+  });
+  shareResult.addEventListener('click', () => {
+    panel.open = true;
+    const summary = panel.querySelector('summary');
+    summary.focus({ preventScroll: true });
+    summary.scrollIntoView({ behavior: scrollBehavior(), block: 'center' });
+  });
 
   function refreshShare() {
     panel.hidden = results.hidden;
@@ -100,6 +216,15 @@ for (const panel of document.querySelectorAll('[data-result-share]')) {
       return;
     }
     preview.value = resultMessage(config, title, url, note.value.trim());
+  }
+
+  const device = window.UPUSANative;
+  function openShareTarget(url) {
+    if (!device) {
+      window.location.assign(url);
+      return;
+    }
+    device.open(url).catch(() => { status.textContent = 'Use Share or Copy results on this device.'; });
   }
 
   function trackShare(method) {
@@ -114,19 +239,19 @@ for (const panel of document.querySelectorAll('[data-result-share]')) {
   textLink.addEventListener('click', () => {
     if (results.hidden) return;
     trackShare('text');
-    window.location.assign('sms:?body=' + encodeMessage(preview.value));
+    openShareTarget('sms:?body=' + encodeMessage(preview.value));
   });
   emailLink.addEventListener('click', () => {
     if (results.hidden) return;
     trackShare('email');
-    window.location.assign('mailto:?subject=' + encodeMessage(title + ' — Calculation')
+    openShareTarget('mailto:?subject=' + encodeMessage(title + ' — Calculation')
       + '&body=' + encodeMessage(preview.value.replace(/\r?\n/g, '\r\n')));
   });
-  nativeShare.hidden = typeof navigator.share !== 'function';
+  nativeShare.hidden = !device && typeof navigator.share !== 'function';
   nativeShare.addEventListener('click', async () => {
     if (results.hidden) return;
     try {
-      await navigator.share({ title, text: preview.value });
+      await (device || navigator).share({ title, text: preview.value });
       trackShare('native');
     } catch (error) {
       if (error.name !== 'AbortError') {
@@ -137,7 +262,8 @@ for (const panel of document.querySelectorAll('[data-result-share]')) {
   copy.addEventListener('click', async () => {
     if (results.hidden) return;
     try {
-      await navigator.clipboard.writeText(preview.value);
+      if (device) await device.copy(preview.value);
+      else await navigator.clipboard.writeText(preview.value);
       trackShare('copy');
       status.textContent = 'Results copied.';
     } catch {
@@ -150,9 +276,26 @@ for (const panel of document.querySelectorAll('[data-result-share]')) {
   form.addEventListener('reset', () => {
     note.value = '';
     panel.open = false;
+    lastInput = undefined;
+    editing = false;
+    renderDock();
   });
   new MutationObserver(refreshShare).observe(results.parentElement, {
     attributes: true, attributeFilter: ['hidden'], childList: true, characterData: true, subtree: true,
   });
+  if (resultHeading) {
+    resultHeading.tabIndex = -1;
+    new MutationObserver(() => {
+      if (!results.hidden) editing = false;
+      renderDock();
+      if (results.hidden) return;
+      resultHeading.focus({ preventScroll: true });
+      window.requestAnimationFrame(() => {
+        if (results.hidden) return;
+        resultHeading.scrollIntoView({ behavior: scrollBehavior(), block: 'start' });
+      });
+    }).observe(results, { attributes: true, attributeFilter: ['hidden'] });
+  }
+  renderDock();
   refreshShare();
 }

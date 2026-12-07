@@ -47,6 +47,21 @@ gtag('config', 'G-RQNLJW3FHK');
 <meta property="og:image:width" content="1536">
 <meta property="og:image:height" content="1024">
 <meta property="og:image:alt" content="UPUSA shield and Field Tools title next to a red fitting on a blue water main">
+<link rel="manifest" href="/field-tools.webmanifest">
+<link rel="apple-touch-icon" href="/assets/images/field-tools-icon-180.png">
+<meta name="theme-color" content="#09111b">
+<script src="/assets/field-tools-app.js" defer></script>
+<style>
+  .field-tools-install { width:min(1100px,calc(100% - 2.5rem)); margin:1.25rem auto; }
+  .field-tools-install summary { cursor:pointer; min-height:44px; display:list-item; padding:.55rem 0; font-weight:700; }
+  .field-tools-install p { margin:.45rem 0; }
+  .field-tools-install [role="status"] { color:#b6d7f1; }
+  .field-tools-install button[hidden], .field-tools-install [hidden] { display:none!important; }
+</style>
+<link rel="stylesheet" href="/assets/field-tools-jobs.css?v=20261207-web">
+<script src="/assets/sewer-run-builder.js" defer></script>
+<script src="/assets/field-tools-jobs.js?v=20261207-web" defer></script>
+<script src="/assets/field-tools-feedback.js" defer></script>
 </head>
 <body class="field-tools-page">
 <header class="site-header">
@@ -78,6 +93,18 @@ gtag('config', 'G-RQNLJW3FHK');
       </header>
     </div>
   </div>
+  <aside class="field-tools-install" aria-label="Offline Field Tools">
+    <p role="status" data-tool-offline-status>Preparing the tools for offline use…</p>
+    <button class="btn primary" type="button" data-tool-install hidden>Install Field Tools</button>
+    <details data-tool-install-help>
+      <summary>Add Field Tools to your phone</summary>
+      <p><strong>On iPhone</strong>, open this page in Safari. Tap Safari’s <strong>Share</strong> icon (a square with an up arrow). If you’re in Safari’s page menu, tap <strong>Share</strong> at the top. Scroll down and tap <strong>Add to Home Screen</strong>, turn on <strong>Open as Web App</strong>, then tap <strong>Add</strong>.</p>
+      <p><strong>On Android</strong>, open this page in Chrome. Tap <strong>Install Field Tools</strong> if it appears. Otherwise, open Chrome’s <strong>⋮</strong> menu and choose <strong>Install and create shortcut</strong> (or <strong>Add to Home screen</strong>), then tap <strong>Install</strong>.</p>
+      <p>Launch <strong>Field Tools</strong> from your new home-screen icon while you’re still online. Wait until it says <strong>Ready for offline use on this device</strong>. The eight calculators, Sewer Run Builder, and Pipe Spec Finder work offline. Knowledge Center articles and sending results need a connection or available messaging service.</p>
+    </details>
+    <noscript><p>Enable JavaScript to set up offline tools.</p></noscript>
+  </aside>
+  <div class="field-tools-install"><a class="field-tools-jobs-link" href="#my-jobs">My Jobs</a></div>
   <div class="tools-grid tool-list">
   <article class="tools-card">
     <h2><a href="/hot-tap-cutter-travel-calculator">Hot Tap Cutter Travel Calculator</a></h2>
@@ -96,10 +123,71 @@ gtag('config', 'G-RQNLJW3FHK');
     <p>Estimate gallons in a run of pipe and how long one pipe volume takes to move at a steady flow.</p>
   </article>
   <article class="tools-card">
+    <h2><a href="/sewer-slope-and-invert-calculator">Sewer Slope &amp; Invert Calculator</a></h2>
+    <p>Check slope, calculate a missing invert, or compare a field reading with plan grade.</p>
+  </article>
+  <article class="tools-card">
+    <h2><a href="/sewer-run-builder">Sewer Run Builder</a></h2>
+    <p>Draw the planned sewer profile and save field readings along the run.</p>
+  </article>
+  <article class="tools-card">
+    <h2><a href="/pipe-id-and-barrel-od-calculator">Pipe ID &amp; Barrel OD Calculator</a></h2>
+    <p>Calculate finished bore from measured thickness, or find PCCP barrel OD.</p>
+  </article>
+  <article class="tools-card">
+    <h2><a href="/head-loss-and-end-pressure-calculator">Head Loss &amp; End Pressure Calculator</a></h2>
+    <p>Separate friction loss from elevation change and estimate the pressure at the end.</p>
+  </article>
+  <article class="tools-card">
+    <h2><a href="/hydrotest-make-up-water-calculator">Hydrotest Make-Up Water Calculator</a></h2>
+    <p>Calculate the make-up rate and compare it with the project allowance.</p>
+  </article>
+  <article class="tools-card">
     <h2><a href="/pipe-spec-finder">Pipe Spec Finder</a></h2>
     <p>Look up PVC, HDPE, and ductile iron by standard, OD series, nominal size, and class.</p>
   </article>
 </div>
+  <section class="jobs-hub" id="my-jobs" data-jobs-hub aria-labelledby="my-jobs-heading">
+    <h2 id="my-jobs-heading">My Jobs</h2>
+    <p>Save jobs and calculations on this device. Export a backup before changing phones or clearing site data.</p>
+    <div class="jobs-actions">
+      <button type="button" data-jobs-new>New job</button>
+      <button type="button" data-jobs-nearby aria-pressed="false">Jobs near me</button>
+    </div>
+    <label for="field-jobs-search">Search jobs</label>
+    <input id="field-jobs-search" type="search" data-jobs-search placeholder="Town, street, job number, or keyword">
+    <p data-jobs-status role="status"></p>
+    <form data-jobs-editor hidden>
+      <label>Job name <input name="name" maxlength="120" required></label>
+      <label>Town <input name="town" maxlength="100"></label>
+      <label>Street <input name="street" maxlength="160"></label>
+      <label>Job number <input name="number" maxlength="80"></label>
+      <label>Work type <input name="type" maxlength="80" placeholder="Hot tap, line stop, valve insert"></label>
+      <label>Status <select name="status"><option>Planned</option><option>In Progress</option><option>Complete</option></select></label>
+      <label>Job notes <textarea name="notes" rows="3" maxlength="2000"></textarea></label>
+      <div class="jobs-actions">
+        <button type="submit">Save job</button>
+        <button type="button" data-jobs-cancel>Cancel</button>
+      </div>
+    </form>
+    <div data-jobs-list></div>
+    <details>
+      <summary>Back up or restore jobs</summary>
+      <p>A backup includes your job notes, calculations, and GPS pins. Keep it somewhere safe.</p>
+      <button type="button" data-jobs-export>Export backup</button>
+      <label class="jobs-file">Restore from a backup <input type="file" data-jobs-import accept=".json,application/json"></label>
+    </details>
+  </section>
+  <details class="app-feedback">
+  <summary>Send Feedback</summary>
+  <p>What went wrong, or what would make this more useful on the job?</p>
+  <div class="app-feedback-actions">
+    <a id="feedback-email" href="mailto:info@underpressureusa.us?subject=UPUSA%20Field%20Tools%20Feedback">Open email draft</a>
+    <button id="feedback-copy" type="button">Copy email address</button>
+  </div>
+  <p id="feedback-address">info@underpressureusa.us</p>
+  <p id="feedback-status" role="status"></p>
+</details>
 </main>
 </body>
 </html>

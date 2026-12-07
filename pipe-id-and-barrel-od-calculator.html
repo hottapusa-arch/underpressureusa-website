@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Pipe ID &amp; Barrel OD Calculator | Under Pressure USA</title>
+<meta name="description" content="Calculate pipe bore from a full wall measurement, or find PCCP barrel OD from the outside layers.">
+<link rel="stylesheet" href="/style.css">
+<style>
+*{box-sizing:border-box}
+body.cutter-page{margin:0;background:#0a1016;color:#f1f5fa;font-family:Inter,system-ui,sans-serif;line-height:1.6}
+.cutter-page .site-header{position:relative;inset:auto;display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:1rem max(1.25rem,calc((100% - 1160px)/2));background:#090e14;backdrop-filter:none}
+.cutter-page .brand img{display:block;width:4.25rem;height:auto}
+.cutter-page .site-header nav{display:flex;flex-wrap:wrap;gap:1rem}
+.cutter-page a{color:#68baff;text-underline-offset:.2em}
+.cutter-page main{width:min(1100px,calc(100% - 2.5rem));margin:0 auto;padding:clamp(2rem,6vw,4.4rem) 0 4rem}
+.cutter-intro{max-width:760px;margin-bottom:2rem}
+.cutter-intro .eyebrow{color:#68baff}
+.cutter-page h1{font:400 clamp(2.65rem,7.5vw,6.2rem)/.98 Anton,Impact,sans-serif;text-transform:uppercase;letter-spacing:.01em;margin:.65rem 0 1.05rem;color:#f4f7fb}
+.cutter-page h2{font-size:clamp(1.3rem,2vw,1.65rem);line-height:1.25;margin:0 0 .85rem}
+.cutter-page p{margin:.55rem 0 1rem}
+.cutter-panels{display:grid;grid-template-columns:1.1fr 1fr;gap:1rem;align-items:start}
+.cutter-panel{padding:clamp(1rem,3vw,1.75rem);background:#111a24;border:1px solid #304052;border-radius:.75rem;min-width:0}
+.cutter-inputs{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin:1rem 0 1.25rem}
+.cutter-page label{display:block;color:#f1f5fa;font-size:.93rem;font-weight:700}
+.cutter-page input,.cutter-page select{width:100%;margin-top:.3rem;min-height:2.8rem;background:#09111b;color:#f1f5fa;border:1px solid #637488;border-radius:.35rem;padding:.5rem .65rem;font:inherit}
+.cutter-page select{max-width:12rem}
+#diameter-mode{max-width:none}
+#diameter-units{width:auto;min-width:7rem}
+.diameter-units-row{display:flex;justify-content:space-between;align-items:center;gap:.8rem;margin:.7rem 0}
+.diameter-figure{margin:.8rem 0;padding:.55rem;background:#132234;border:1px solid #365371;border-radius:.65rem}
+.diameter-figure img{display:block;width:100%;max-width:340px;height:auto;margin:auto}
+.diameter-figure figcaption{font-size:.83rem;text-align:center;color:#b9cada}
+.diameter-steps{display:grid;gap:.7rem;margin:.8rem 0}
+.diameter-number[hidden]{display:none}
+.diameter-number{display:inline-grid;place-items:center;background:#244e70;color:#d9efff;border-radius:50%;width:1.35rem;height:1.35rem;margin-right:.3rem;font-size:.78rem}
+.diameter-outer .diameter-number{background:#594027;color:#ffdf9e}
+.diameter-bore{padding:.1rem 0 .55rem;border-top:1px solid #365371}
+.diameter-bore summary{cursor:pointer;display:flex;align-items:center;min-height:44px;color:#8fceff;font-weight:700}
+.cutter-page #diameter-form button[type=submit]{flex:1 1 100%;min-height:48px}
+#diameter-secondary summary{cursor:pointer;min-height:44px;display:flex;align-items:center;color:#b9cada}
+#diameter-secondary .cutter-actions{margin:.25rem 0 .65rem}
+@media(max-width:720px){
+  body.cutter-page .diameter-intro p,.diameter-pccp #diameter-od-note{display:none}
+  .diameter-pccp .diameter-field:not([hidden]){
+    display:grid;grid-template-columns:1fr minmax(5.5rem,34%);gap:.55rem;align-items:center;
+  }
+  .cutter-page .diameter-pccp .diameter-field input{margin-top:0}
+}
+.cutter-page small,.cutter-muted{color:#bccad8;font-size:.89rem}
+.cutter-actions{display:flex;flex-wrap:wrap;gap:.55rem}
+.cutter-page button{padding:.6rem .9rem;min-height:2.8rem;border:1px solid #637488;border-radius:.35rem;background:#152535;color:#f1f5fa;font:inherit;font-weight:700;cursor:pointer}
+.cutter-page button[type=submit]{background:#1388e6;border-color:#70bdff;color:#071624}
+.cutter-page :focus-visible{outline:3px solid #91ceff;outline-offset:3px}
+.cutter-error{color:#ffb3ab;font-weight:700;min-height:1.65rem}
+.cutter-results{margin:0}
+.cutter-results div{padding:.75rem 0;border-bottom:1px solid #304052}
+.cutter-results div:last-child{border:0}
+.cutter-results dt{font-weight:700}
+.cutter-results dd{margin:0;font-size:clamp(1.55rem,4vw,2.3rem);line-height:1.2;color:#8dceff;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+.cutter-notes{max-width:790px;margin:2rem 0 0}
+.cutter-notes summary{cursor:pointer;font-weight:700}
+.cutter-notes details{border-block-start:1px solid #304052;padding-top:.8rem;margin-top:1rem}
+.cutter-notes ul{padding-left:1.35rem}
+.cutter-notes code{overflow-wrap:anywhere}
+@media(max-width:760px){.cutter-panels{grid-template-columns:1fr}}
+@media(max-width:390px){.cutter-inputs{grid-template-columns:1fr}}
+.cutter-results [hidden]{display:none}
+</style>
+
+<script src="/assets/pipe-id-and-barrel-od.js" defer></script>
+<link rel="stylesheet" href="/assets/calculator-result-share.css">
+<script src="/assets/calculator-result-share.js?v=20261207-web" defer></script>
+<link rel="stylesheet" href="/assets/field-tools-jobs.css?v=20261207-web">
+<script src="/assets/field-tools-jobs.js?v=20261207-web" defer></script>
+<link rel="canonical" href="https://underpressureusa.us/pipe-id-and-barrel-od-calculator">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-RQNLJW3FHK"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-RQNLJW3FHK');
+</script>
+</head>
+<body data-tool-page class="cutter-page">
+<header class="site-header">
+  <a class="brand" href="/" aria-label="Under Pressure USA home"><img src="/assets/images/logo.png" alt="Under Pressure USA"></a>
+  <nav aria-label="Main navigation"><a href="/learn">Learn</a><a href="/shop">Shop</a></nav>
+</header>
+<main>
+  <header class="cutter-intro diameter-intro">
+    <h1>Pipe ID &amp; Barrel OD</h1>
+    <p>Calculate pipe bore from a full wall measurement, or find PCCP barrel OD from the outside layers.</p>
+  <p><a href="/field-tools">← All Field Tools</a></p>
+  </header>
+  <div class="cutter-panels">
+    <section class="cutter-panel" aria-labelledby="diameter-inputs">
+      <h2 id="diameter-inputs">Enter your measurements</h2>
+      <form id="diameter-form">
+        <label for="diameter-mode">What are you measuring?</label>
+        <select id="diameter-mode">
+          <option value="standard">Standard pipe ID</option>
+          <option value="pccp">PCCP barrel OD</option>
+        </select>
+        <figure id="diameter-pccp-sketch" class="diameter-figure" hidden>
+          <img width="680" height="294" src="/assets/images/pccp-measurement-sketch.png" alt="Step 1 measures across the entire pipe to the outside surfaces. Step 2 measures inward on one side, from the outside surface to the selected barrel surface.">
+          <figcaption>Measurement sketch. Layers are illustrative.</figcaption>
+        </figure>
+        <div class="diameter-units-row"><label for="diameter-units">Measurement units</label><select id="diameter-units"><option value="in">Inches</option><option value="mm">Millimeters</option></select></div>
+        <div class="diameter-steps">
+          <div class="diameter-field"><label for="diameter-od"><span id="diameter-first-step" class="diameter-number" aria-hidden="true" hidden>1</span>Outside diameter</label><input id="diameter-od" type="number" step="any" inputmode="decimal" required aria-describedby="diameter-od-note"><small id="diameter-od-note">Measure across the outside of the pipe body.</small></div>
+          <div><label for="diameter-wall">Full wall or coupon thickness</label><input id="diameter-wall" type="number" step="any" inputmode="decimal" required aria-describedby="diameter-wall-note"><small id="diameter-wall-note">Measure from the same outside surface to the finished bore on one side.</small></div>
+          <div class="diameter-field diameter-outer" hidden><label for="diameter-outer"><span class="diameter-number" aria-hidden="true">2</span>One-side depth to barrel</label><input id="diameter-outer" type="number" step="any" inputmode="decimal" disabled></div>
+          <details id="diameter-bore" class="diameter-bore" hidden>
+            <summary>Add bore measurement (optional)</summary>
+            <div><label for="diameter-inner">Barrel surface to finished bore</label><input id="diameter-inner" type="number" step="any" inputmode="decimal" disabled aria-describedby="diameter-inner-note"><small id="diameter-inner-note">Use the verified thickness on one side, from the same barrel surface to the finished bore.</small></div>
+          </details>
+        </div>
+        <div class="cutter-actions">
+          <button type="submit" id="diameter-submit">Calculate pipe ID</button>
+        </div>
+        <details id="diameter-secondary">
+          <summary>Example and reset</summary>
+          <div class="cutter-actions">
+            <button type="button" id="diameter-example">Load example</button>
+            <button type="reset">Clear</button>
+          </div>
+        </details>
+        <p id="diameter-error" class="cutter-error" role="alert"></p>
+      </form>
+      <div class="calculator-job-note">
+        <label for="calculator-job-note">Job note <small>(optional)</small></label>
+        <textarea id="calculator-job-note" maxlength="400" rows="2" aria-describedby="calculator-job-note-help" placeholder="Example: Transmission main, dimensions from drawing"></textarea>
+        <small id="calculator-job-note-help">Include a location or detail the crew needs. This goes with your results when you share them.</small>
+      </div>
+      <noscript><p>Enable JavaScript to use the calculator.</p></noscript>
+    </section>
+    <section class="cutter-panel" aria-labelledby="diameter-answer">
+      <h2 id="diameter-answer">Calculated diameters</h2>
+      <div aria-live="polite" aria-atomic="true">
+        <p id="diameter-prompt" class="cutter-muted">Enter your measurements, then select Calculate.</p>
+        <dl id="diameter-results" class="cutter-results" hidden>
+          <div data-primary-result hidden><dt>Barrel OD at measured layer</dt><dd id="diameter-barrel-result"></dd></div>
+          <div hidden><dt>Finished bore ID</dt><dd id="diameter-bore-result"></dd></div>
+        </dl>
+        <p id="diameter-bore-note" class="cutter-muted" hidden>To calculate bore ID, add the verified thickness from the barrel surface to the finished bore.</p>
+      </div>
+      <div class="jobs-result-actions">
+      <details class="result-share jobs-save-panel" data-jobs-panel hidden>
+        <summary>Save to My Jobs</summary>
+        <form data-jobs-save hidden>
+          <label>Job <select name="job" required></select></label>
+          <fieldset data-jobs-quick hidden disabled>
+            <legend>New job</legend>
+            <label>Job name <input name="newJobName" maxlength="120"></label>
+            <label>Town <input name="newJobTown" maxlength="100"></label>
+            <label>Street <input name="newJobStreet" maxlength="160"></label>
+          </fieldset>
+          <button type="submit">Save calculation</button>
+          <p role="status"></p>
+        </form>
+      </details>
+      <details class="result-share" data-result-share="pipeDiameter" data-form-id="diameter-form" data-result-id="diameter-results" data-title="Pipe ID &amp; Barrel OD Calculator" data-url="https://underpressureusa.us/pipe-id-and-barrel-od-calculator" hidden>
+        <summary>Share Results</summary>
+        <div class="result-share-panel">
+          <label for="calculator-result-preview">Message preview</label>
+          <textarea id="calculator-result-preview" data-result-preview rows="9" readonly></textarea>
+          <div class="result-share-actions">
+            <button type="button" data-result-native hidden>Share…</button>
+            <button type="button" data-result-text>Text results</button>
+            <button type="button" data-result-email>Email results</button>
+            <button type="button" data-result-copy>Copy results</button>
+          </div>
+          <p class="result-share-status" data-result-status role="status"></p>
+        </div>
+      </details>
+      </div>
+    </section>
+  </div>
+  <section class="cutter-notes" aria-labelledby="diameter-notes">
+    <h2 id="diameter-notes">Use the same surfaces for every measurement</h2>
+    <p>On lined-cylinder PCCP, the wire wraps the steel cylinder. On embedded-cylinder PCCP, the wire wraps the outside of the concrete core and the steel cylinder is inside that core. Identify the actual surface your depth measurement reaches before calling the result a steel cylinder OD. <a href="https://www.usbr.gov/research/publications/download_product.cfm?id=3102#page=27">Bureau of Reclamation PCCP cross-sections</a></p>
+    <p>These calculations assume round pipe and uniform thickness. Verify the pipe construction, dimensions, and fitting requirements using the approved job information.</p>
+    <details>
+      <summary>See the calculations</summary>
+      <p>Standard pipe ID = measured OD − 2 × full wall thickness.</p>
+      <p>PCCP barrel OD = measured OD − 2 × outer layer depth to the barrel. Finished bore ID = barrel OD − 2 × thickness from that barrel surface to the bore.</p>
+    </details>
+  </section>
+</main>
+</body>
+</html>

@@ -30,3 +30,14 @@ body.field-tools-page{margin:0;background:#0a1016;color:#f1f5fa;font-family:Inte
 .tool-note{max-width:760px;margin-top:1.5rem}
 @media(max-width:700px){.tools-grid,.pipe-fields{grid-template-columns:1fr}}
 .field-tools-page fieldset{padding:0;margin:0;border:0;min-width:0}
+
+.app-feedback{margin:.8rem 0 0;padding:0 .85rem;border:1px solid #30475d;border-radius:.7rem;background:#111e2c}
+.app-feedback summary{min-height:48px;display:flex;align-items:center;justify-content:space-between;cursor:pointer;font-weight:700;color:#8fceff}
+.app-feedback summary::-webkit-details-marker{display:none}
+.app-feedback summary::after{content:"+"}
+.app-feedback[open] summary::after{content:"−"}
+.app-feedback p{margin:0 0 .7rem}
+.app-feedback-actions{display:flex;flex-wrap:wrap;gap:.55rem;margin:0 0 .65rem}
+.app-feedback-actions a,.app-feedback-actions button{display:inline-flex;align-items:center;min-height:44px;padding:.4rem .7rem;border:1px solid #638099;border-radius:.45rem;background:#172c40;color:#f4f7fb;font:inherit;font-weight:700;text-decoration:none;cursor:pointer}
+#feedback-address{user-select:all;color:#b9cada}
+#feedback-status:empty{display:none}

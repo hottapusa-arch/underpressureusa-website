@@ -63,12 +63,12 @@ function gtag(){dataLayer.push(arguments);}
 gtag('js', new Date());
 gtag('config', 'G-RQNLJW3FHK');
 </script>
-<script src="/assets/hot-tap-cutter-travel.js?v=20261206-analytics" defer></script>
+<script src="/assets/hot-tap-cutter-travel.js?v=20261207-web" defer></script>
 <script src="/assets/cutter-travel-pipe-picker.js" defer></script>
 <link rel="stylesheet" href="/assets/field-tool-share.css">
 <script src="/assets/field-tool-share.js" defer></script>
 <link rel="stylesheet" href="/assets/calculator-result-share.css">
-<script src="/assets/calculator-result-share.js?v=20261206-analytics" defer></script>
+<script src="/assets/calculator-result-share.js?v=20261207-web" defer></script>
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Under Pressure USA">
 <meta property="og:title" content="Hot Tap Cutter Travel Calculator">
@@ -78,8 +78,8 @@ gtag('config', 'G-RQNLJW3FHK');
 <meta property="og:image:width" content="1536">
 <meta property="og:image:height" content="1024">
 <meta property="og:image:alt" content="UPUSA shield and Field Tools title next to a red fitting on a blue water main">
-<link rel="stylesheet" href="/assets/field-tools-jobs.css?v=simple-save">
-<script src="/assets/field-tools-jobs.js?v=simple-save" defer></script>
+<link rel="stylesheet" href="/assets/field-tools-jobs.css?v=20261207-web">
+<script src="/assets/field-tools-jobs.js?v=20261207-web" defer></script>
 </head>
 <body class="cutter-page">
 <header class="site-header">
@@ -156,9 +156,11 @@ gtag('config', 'G-RQNLJW3FHK');
       <div id="cutter-results" aria-live="polite" aria-atomic="true">
         <p id="result-prompt" class="cutter-muted">Enter dimensions and select Calculate travel.</p>
         <dl id="result-values" class="cutter-results" hidden>
+          <div data-primary-result>
+            <dt>Cutter travel from first tooth contact</dt><dd id="tooth-travel-result"></dd>
+            <dt>Pilot travel from first pilot contact</dt><dd id="pilot-travel-result" data-result-detail></dd>
+          </div>
           <div><dt>Calculated pipe bore</dt><dd id="pipe-id-result"></dd></div>
-          <div><dt>From first cutter-tooth contact</dt><dd id="tooth-travel-result"></dd></div>
-          <div><dt>From first pilot contact</dt><dd id="pilot-travel-result"></dd></div>
         </dl>
       </div>
       <div class="jobs-result-actions">

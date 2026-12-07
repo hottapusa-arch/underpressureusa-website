@@ -1,7 +1,7 @@
 'use strict';
 
 const CACHE_PREFIX = 'upusa-field-tools-';
-const CACHE_NAME = CACHE_PREFIX + 'v6';
+const CACHE_NAME = CACHE_PREFIX + 'v7';
 const pages = new Set([
   '/field-tools',
   '/hot-tap-cutter-travel-calculator',
@@ -9,6 +9,11 @@ const pages = new Set([
   '/water-in-a-pipe-calculator',
   '/elevation-to-water-pressure-calculator',
   '/pipe-spec-finder',
+  '/sewer-slope-and-invert-calculator',
+  '/sewer-run-builder',
+  '/pipe-id-and-barrel-od-calculator',
+  '/head-loss-and-end-pressure-calculator',
+  '/hydrotest-make-up-water-calculator',
 ]);
 const assets = new Set([
   '/style.css',
@@ -16,15 +21,15 @@ const assets = new Set([
   '/assets/field-tool-share.css',
   '/assets/field-tool-share.js',
   '/assets/field-tools-app.js',
-  '/assets/field-tools-jobs.js?v=simple-save',
-  '/assets/field-tools-jobs.css?v=simple-save',
+  '/assets/field-tools-jobs.js?v=20261207-web',
+  '/assets/field-tools-jobs.css?v=20261207-web',
   '/assets/calculator-result-share.css',
-  '/assets/calculator-result-share.js?v=20261206-analytics',
-  '/assets/hot-tap-cutter-travel.js?v=20261206-analytics',
+  '/assets/calculator-result-share.js?v=20261207-web',
+  '/assets/hot-tap-cutter-travel.js?v=20261207-web',
   '/assets/cutter-travel-pipe-picker.js',
   '/assets/line-stop-flow-velocity.js?v=20261206-analytics',
   '/assets/water-in-a-pipe.js?v=20261206-analytics',
-  '/assets/elevation-to-water-pressure.js?v=20261206-analytics',
+  '/assets/elevation-to-water-pressure.js?v=20261207-web',
   '/assets/pipe-spec-finder-standards.js',
   '/assets/pipe-spec-standards.json',
   '/assets/images/logo.png',
@@ -32,6 +37,14 @@ const assets = new Set([
   '/assets/images/field-tools-icon-180.png',
   '/assets/images/field-tools-icon-192.png',
   '/assets/images/field-tools-icon-512.png',
+  '/assets/field-tools-feedback.js',
+  '/assets/sewer-run-builder.js',
+  '/assets/pipe-id-picker.js',
+  '/assets/images/pccp-measurement-sketch.png',
+  '/assets/sewer-slope-and-invert.js',
+  '/assets/pipe-id-and-barrel-od.js',
+  '/assets/head-loss-and-end-pressure.js',
+  '/assets/hydrotest-make-up-water.js',
   '/field-tools.webmanifest',
 ]);
 

@@ -1,7 +1,7 @@
 'use strict';
 
 const CACHE_PREFIX = 'upusa-field-tools-';
-const CACHE_NAME = CACHE_PREFIX + 'v7';
+const CACHE_NAME = CACHE_PREFIX + 'v8';
 const pages = new Set([
   '/field-tools',
   '/hot-tap-cutter-travel-calculator',
@@ -37,7 +37,7 @@ const assets = new Set([
   '/assets/images/field-tools-icon-180.png',
   '/assets/images/field-tools-icon-192.png',
   '/assets/images/field-tools-icon-512.png',
-  '/assets/field-tools-feedback.js',
+  '/assets/field-tools-feedback.js?v=20261207-address',
   '/assets/sewer-run-builder.js',
   '/assets/pipe-id-picker.js',
   '/assets/images/pccp-measurement-sketch.png',

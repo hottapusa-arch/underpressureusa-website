@@ -5,7 +5,7 @@
   const address = document.getElementById('feedback-address');
   const status = document.getElementById('feedback-status');
   const native = window.UPUSANative;
-  const recipient = address.textContent.trim();
+  const recipient = 'info@underpressureusa.us';
   const subject = 'UPUSA Field Tools Feedback';
 
   function prepareDraft(versionLine = '') {
@@ -15,6 +15,7 @@
       + '&body=' + encodeURIComponent(body);
   }
 
+  address.textContent = recipient;
   prepareDraft();
   if (native?.appInfo) {
     native.appInfo().then(({ version, build }) => {

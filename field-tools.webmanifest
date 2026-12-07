@@ -1,0 +1,15 @@
+{
+  "id": "/field-tools",
+  "name": "UPUSA Field Tools",
+  "short_name": "Field Tools",
+  "description": "Utility calculators and pipe specifications from Under Pressure USA.",
+  "start_url": "/field-tools",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#09111b",
+  "theme_color": "#09111b",
+  "icons": [
+    {"src": "/assets/images/field-tools-icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "/assets/images/field-tools-icon-512.png", "sizes": "512x512", "type": "image/png"}
+  ]
+}

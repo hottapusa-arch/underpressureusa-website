@@ -1,7 +1,6 @@
 'use strict';
 
 (() => {
-  const device = window.UPUSANative;
   const storageKey = 'upusa-field-jobs-v1';
   const statuses = ['Planned', 'In Progress', 'Complete'];
   const id = () => crypto.randomUUID();
@@ -13,17 +12,6 @@
   const date = value => text(value, 40) && Number.isFinite(Date.parse(value));
   const uuid = value => typeof value === 'string' && /^[\da-f]{8}(?:-[\da-f]{4}){3}-[\da-f]{12}$/i.test(value);
   const coords = (lat, lon) => Number.isFinite(lat) && Math.abs(lat) <= 90 && Number.isFinite(lon) && Math.abs(lon) <= 180;
-  const workItemLimit = 100;
-  const defaultWorkItems = {
-    cutter: 'Hot Tap',
-    lineStop: 'Line Stop',
-    sewer: 'Sewer',
-    volume: 'Water Volume',
-    elevation: 'Water Pressure',
-    headLoss: 'Water Pressure',
-    hydrotest: 'Hydrotest',
-    pipeDiameter: 'Pipe Measurements',
-  };
   const fields = {name: 120, town: 100, street: 160, number: 80, type: 80, notes: 2000};
 
   function validJob(job) {
@@ -32,9 +20,7 @@
       && Array.isArray(job.pins) && job.pins.every(pin => pin && uuid(pin.id) && date(pin.at)
         && text(pin.label, 100) && coords(pin.lat, pin.lon))
       && Array.isArray(job.calculations) && job.calculations.every(entry => entry && uuid(entry.id)
-        && date(entry.at) && (entry.revised === undefined || date(entry.revised)) && text(entry.source, 80) && text(entry.detail, 300) && text(entry.result, 5000)
-        && (entry.workItem === undefined || text(entry.workItem, workItemLimit))
-        && (entry.sewerRun === undefined || window.UPUSASewerRun.valid(entry.sewerRun)));
+        && date(entry.at) && text(entry.source, 80) && text(entry.detail, 300) && text(entry.result, 5000));
   }
 
   function appendJobRecord(jobId, collection, record) {
@@ -57,8 +43,8 @@
     output.value = message;
     output.hidden = false;
     try {
-      if (device || navigator.share) {
-        await (device || navigator).share({ title, text: message });
+      if (navigator.share) {
+        await navigator.share({ title, text: message });
         return;
       }
       await navigator.clipboard.writeText(message);
@@ -73,13 +59,6 @@
   }
 
   const locate = () => new Promise((resolve, reject) => {
-    if (device) {
-      device.position().then(({ coords: { latitude: lat, longitude: lon } }) => {
-        if (coords(lat, lon)) resolve({ lat, lon });
-        else reject(Error('Invalid location'));
-      }, reject);
-      return;
-    }
     if (!navigator.geolocation) return reject(Error('Location unavailable'));
     navigator.geolocation.getCurrentPosition(position => {
       const { latitude: lat, longitude: lon } = position.coords;
@@ -109,8 +88,7 @@
       const words = search.value.toLowerCase().trim().split(/\s+/).filter(Boolean);
       const jobs = read().flatMap(job => {
         const haystack = [...Object.keys(fields).map(key => job[key]), job.status,
-          ...job.pins.map(pin => pin.label),
-          ...job.calculations.flatMap(entry => [entry.workItem, entry.result])]
+          ...job.pins.map(pin => pin.label), ...job.calculations.map(entry => entry.result)]
           .join(' ').toLowerCase();
         if (!words.every(word => haystack.includes(word))) return [];
         if (location && !job.pins.length) return [];
@@ -187,32 +165,15 @@
       const calculations = make('div', '', card);
       make('h3', 'Saved calculations', calculations);
       if (!job.calculations.length) make('p', 'Open a calculator and choose Save to My Jobs after calculating.', calculations);
-      const groups = new Map();
       for (const entry of [...job.calculations].reverse()) {
-        const group = entry.workItem || '';
-        if (!groups.has(group)) groups.set(group, []);
-        groups.get(group).push(entry);
-      }
-      for (const [group, entries] of groups) {
-        const section = make('details', '', calculations);
-        section.className = 'jobs-work-item';
-        make('summary', (group || 'Other calculations') + ' · ' + entries.length, section);
-        for (const entry of entries) {
-          const entryCard = make('details', '', section);
-          make('summary', entry.result.split('\n', 1)[0] + ' · ' + stamp(entry.at), entryCard);
-          make('pre', recordText(entry), entryCard);
-          if (entry.sewerRun) {
-            const openRun = make('a', 'Open sewer run', entryCard);
-            openRun.className = 'field-tools-jobs-link';
-            const params = new URLSearchParams({ job: job.id, run: entry.id });
-            openRun.href = '/sewer-run-builder?' + params;
-          }
-          const output = make('textarea', '', entryCard);
-          output.hidden = true;
-          output.readOnly = true;
-          output.setAttribute('aria-label', 'Calculation share text');
-          make('button', 'Share calculation', entryCard).onclick = () => share(job.name, recordText(entry), output, status);
-        }
+        const entryCard = make('details', '', calculations);
+        make('summary', entry.result.split('\n', 1)[0] + ' · ' + stamp(entry.at), entryCard);
+        make('pre', recordText(entry), entryCard);
+        const output = make('textarea', '', entryCard);
+        output.hidden = true;
+        output.readOnly = true;
+        output.setAttribute('aria-label', 'Calculation share text');
+        make('button', 'Share calculation', entryCard).onclick = () => share(job.name, recordText(entry), output, status);
       }
     }
 
@@ -221,8 +182,7 @@
     }
 
     function recordText(entry) {
-      return stamp(entry.at) + (entry.workItem ? '\nWork item: ' + entry.workItem : '')
-        + (entry.source ? '\nInput source: ' + entry.source : '')
+      return stamp(entry.at) + (entry.source ? '\nInput source: ' + entry.source : '')
         + (entry.detail ? '\nSource detail: ' + entry.detail : '') + '\n\n' + entry.result;
     }
 
@@ -269,19 +229,13 @@
       finally { button.disabled = false; }
     };
     search.oninput = safelyRender;
-    get('export').onclick = async () => {
+    get('export').onclick = () => {
       try {
         const backup = { format: 'upusa-field-jobs', version: 1, jobs: read() };
-        const fileName = 'UPUSA-jobs-' + now().slice(0, 10) + '.json';
-        if (device) {
-          await device.backup(fileName, JSON.stringify(backup, null, 2));
-          status.textContent = 'Keep your backup somewhere you can access from your next phone.';
-          return;
-        }
         const url = URL.createObjectURL(new Blob([JSON.stringify(backup, null, 2)], { type: 'application/json' }));
         const link = document.createElement('a');
         link.href = url;
-        link.download = fileName;
+        link.download = 'UPUSA-jobs-' + now().slice(0, 10) + '.json';
         link.click();
         setTimeout(() => URL.revokeObjectURL(url), 60000);
         status.textContent = 'Backup downloaded. Keep it somewhere you can access from your next phone.';
@@ -302,14 +256,8 @@
             jobs.set(restored.id, restored);
             continue;
           }
-          const merge = key => {
-            const records = new Map();
-            for (const item of [...restored[key], ...existing[key]]) {
-              const previous = records.get(item.id);
-              if (!previous || (item.revised || item.at) >= (previous.revised || previous.at)) records.set(item.id, item);
-            }
-            return [...records.values()].sort((a, b) => a.at.localeCompare(b.at));
-          };
+          const merge = key => [...new Map([...restored[key], ...existing[key]].map(item => [item.id, item])).values()]
+            .sort((a, b) => a.at.localeCompare(b.at));
           jobs.set(existing.id, { ...(existing.updated >= restored.updated ? existing : restored),
             pins: merge('pins'), calculations: merge('calculations') });
         }
@@ -335,37 +283,6 @@
     const sharePanel = document.querySelector('[data-result-share]');
     const preview = sharePanel.querySelector('[data-result-preview]');
     const result = document.getElementById(sharePanel.dataset.resultId);
-    const defaultWorkItem = defaultWorkItems[sharePanel.dataset.resultShare] || 'General';
-    const workLabel = make('label', 'Work item');
-    const workPicker = make('select', '', workLabel);
-    const customLabel = make('label', 'Work item name');
-    const customWork = make('input', '', customLabel);
-    customWork.maxLength = workItemLimit;
-    customWork.placeholder = 'Example: Sewer, MH-12 to MH-11';
-    calculator.querySelector('button[type=submit]').before(workLabel, customLabel);
-
-    function syncCustomWork() {
-      const custom = workPicker.value === 'new';
-      customLabel.hidden = !custom;
-      customWork.disabled = !custom;
-      customWork.required = custom;
-    }
-
-    function loadWorkItems(job, preferred = defaultWorkItem) {
-      const names = (job?.calculations || []).map(entry => entry.workItem).filter(Boolean);
-      const options = new Map();
-      for (const workItem of [...names, defaultWorkItem]) {
-        const key = workItem.toLowerCase();
-        if (!options.has(key)) options.set(key, workItem);
-      }
-      workPicker.replaceChildren(
-        ...[...options.values()].map(workItem => new Option(workItem, 'item:' + workItem)),
-        new Option('Create a work item', 'new')
-      );
-      workPicker.value = 'item:' + (options.get(preferred.toLowerCase()) || options.get(defaultWorkItem.toLowerCase()));
-      syncCustomWork();
-    }
-
     let calculatedAt = result.hidden ? null : now();
     new MutationObserver(() => {
       calculatedAt = result.hidden ? null : now();
@@ -383,7 +300,7 @@
       name.required = creating;
     }
 
-    function loadJobs(selection = picker.value, preferredWorkItem) {
+    function loadJobs(selection = picker.value) {
       const jobs = read().sort((a, b) => b.updated.localeCompare(a.updated));
       picker.replaceChildren(new Option('Select a job', ''), new Option('Create a new job', 'new'),
         ...jobs.map(job => new Option([job.name, job.town, job.street].filter(Boolean).join(' · '), job.id)));
@@ -393,18 +310,13 @@
         picker.value = jobs.length === 1 ? jobs[0].id : jobs.length ? '' : 'new';
       }
       syncNewJobFields();
-      loadWorkItems(jobs.find(job => job.id === picker.value), preferredWorkItem);
     }
     function refreshJobs() {
       try { loadJobs(); } catch { status.textContent = 'Could not read jobs on this device.'; }
     }
     window.addEventListener('pageshow', refreshJobs);
     window.addEventListener('storage', event => { if (event.key === storageKey) refreshJobs(); });
-    picker.addEventListener('change', refreshJobs);
-    workPicker.addEventListener('change', () => {
-      syncCustomWork();
-      if (!customWork.disabled) customWork.focus();
-    });
+    picker.addEventListener('change', syncNewJobFields);
     refreshJobs();
     calculator.onsubmit = event => {
       event.preventDefault();
@@ -423,13 +335,6 @@
         name.focus();
         return;
       }
-      const enteredWorkItem = workPicker.value === 'new'
-        ? customWork.value.trim().replace(/\s+/g, ' ') : workPicker.value.slice('item:'.length);
-      if (!enteredWorkItem) {
-        status.textContent = 'Enter a name for the work item.';
-        customWork.focus();
-        return;
-      }
       try {
         const jobs = read();
         const job = creating ? {
@@ -445,10 +350,7 @@
         const lookup = sourceId ? document.getElementById(sourceId) : null;
         const applied = lookup && !lookup.hidden ? lookup.textContent.trim() : '';
         const detail = applied.startsWith('Pipe dimensions edited.') ? '' : applied.slice(0, 300);
-        const matchingWorkItem = job.calculations.find(entry =>
-          entry.workItem?.toLowerCase() === enteredWorkItem.toLowerCase());
-        const workItem = matchingWorkItem?.workItem ?? enteredWorkItem;
-        job.calculations.push({ id: id(), at: calculatedAt, workItem,
+        job.calculations.push({ id: id(), at: calculatedAt,
           source: detail ? 'Pipe dimensions loaded from Pipe Spec Finder' : '', detail,
           result: preview.value });
         job.updated = now();
@@ -458,10 +360,9 @@
           name.value = '';
           calculator.elements.newJobTown.value = '';
           calculator.elements.newJobStreet.value = '';
+          loadJobs(job.id);
         }
-        customWork.value = '';
-        loadJobs(job.id, workItem);
-        status.textContent = 'Calculation saved to ' + job.name + '. Work item: ' + workItem + '.';
+        status.textContent = 'Calculation saved to ' + job.name + '.';
       } catch { status.textContent = 'Could not save this calculation. Check available device storage and try again.'; }
     };
     calculator.hidden = false;

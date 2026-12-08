@@ -46,6 +46,23 @@ const resultFields = {
       ['Estimated static pressure at B', 'pressure-b', 'pressure-a'],
     ],
   },
+  nonRevenueWater: {
+    inputs: [
+      ['Water supplied', 'nrw-supplied', '@nrw-units'],
+      ['Water billed', 'nrw-billed', '@nrw-units'],
+      ['Reporting period', 'nrw-days', 'days'],
+      ['Change in stored water', 'nrw-storage', '@nrw-units'],
+      ['Production cost in USD per 1,000 units', 'nrw-cost'],
+    ],
+    outputs: [
+      ['Non-revenue water', 'nrw-volume-result'],
+      ['NRW percentage', 'nrw-percent-result'],
+      ['Average daily NRW', 'nrw-daily-result'],
+      ['Projected annual NRW', 'nrw-annual-result'],
+      ['Supply adjusted for storage', 'nrw-net-result'],
+      ['Estimated production cost for the period', 'nrw-cost-result'],
+    ],
+  },
   waterLoss: {
     inputs: [
       ['Flow input', 'loss-mode'],

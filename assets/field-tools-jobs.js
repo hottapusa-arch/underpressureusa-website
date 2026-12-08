@@ -22,6 +22,7 @@
     elevation: 'Water Pressure',
     headLoss: 'Water Pressure',
     hydrotest: 'Hydrotest',
+    nonRevenueWater: 'Non-Revenue Water',
     waterLoss: 'Water Loss',
     pipeDiameter: 'Pipe Measurements',
   };

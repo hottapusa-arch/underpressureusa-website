@@ -1,7 +1,7 @@
 'use strict';
 
 const CACHE_PREFIX = 'upusa-field-tools-';
-const CACHE_NAME = CACHE_PREFIX + 'v14';
+const CACHE_NAME = CACHE_PREFIX + 'v15';
 const pages = new Set([
   '/field-tools',
   '/product-documents',
@@ -16,6 +16,7 @@ const pages = new Set([
   '/head-loss-and-end-pressure-calculator',
   '/hydrotest-make-up-water-calculator',
   '/water-loss-calculator',
+  '/non-revenue-water-calculator',
 ]);
 const assets = new Set([
   '/style.css',
@@ -27,6 +28,7 @@ const assets = new Set([
   '/assets/job-photos.js',
   '/assets/cast-iron-od.js',
   '/assets/water-loss.js',
+  '/assets/non-revenue-water.js',
   '/assets/field-tools-jobs.js?v=20261207-web',
   '/assets/field-tools-jobs.css?v=20261207-web',
   '/assets/calculator-result-share.css',

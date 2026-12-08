@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Non-Revenue Water Calculator | Under Pressure USA</title>
+<meta name="description" content="Calculate non-revenue water volume, percentage, daily average, annual projection, and estimated production cost from supplied and billed water.">
+<link rel="stylesheet" href="/style.css">
+<style>
+*{box-sizing:border-box}
+body.cutter-page{margin:0;background:#0a1016;color:#f1f5fa;font-family:Inter,system-ui,sans-serif;line-height:1.6}
+.cutter-page .site-header{position:relative;inset:auto;display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:1rem max(1.25rem,calc((100% - 1160px)/2));background:#090e14;backdrop-filter:none}
+.cutter-page .brand img{display:block;width:4.25rem;height:auto}
+.cutter-page .site-header nav{display:flex;flex-wrap:wrap;gap:1rem}
+.cutter-page a{color:#68baff;text-underline-offset:.2em}
+.cutter-page main{width:min(1100px,calc(100% - 2.5rem));margin:0 auto;padding:clamp(2rem,6vw,4.4rem) 0 4rem}
+.cutter-intro{max-width:760px;margin-bottom:2rem}
+.cutter-intro .eyebrow{color:#68baff}
+.cutter-page h1{font:400 clamp(2.65rem,7.5vw,6.2rem)/.98 Anton,Impact,sans-serif;text-transform:uppercase;letter-spacing:.01em;margin:.65rem 0 1.05rem;color:#f4f7fb}
+.cutter-page h2{font-size:clamp(1.3rem,2vw,1.65rem);line-height:1.25;margin:0 0 .85rem}
+.cutter-page p{margin:.55rem 0 1rem}
+.cutter-panels{display:grid;grid-template-columns:1.1fr 1fr;gap:1rem;align-items:start}
+.cutter-panel{padding:clamp(1rem,3vw,1.75rem);background:#111a24;border:1px solid #304052;border-radius:.75rem;min-width:0}
+.cutter-inputs{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin:1rem 0 1.25rem}
+.cutter-page label{display:block;color:#f1f5fa;font-size:.93rem;font-weight:700}
+.cutter-page input,.cutter-page select{width:100%;margin-top:.3rem;min-height:2.8rem;background:#09111b;color:#f1f5fa;border:1px solid #637488;border-radius:.35rem;padding:.5rem .65rem;font:inherit}
+.cutter-page select{max-width:12rem}
+#hydro-allowance-unit{max-width:none}
+.cutter-page small,.cutter-muted{color:#bccad8;font-size:.89rem}
+.cutter-actions{display:flex;flex-wrap:wrap;gap:.55rem}
+.cutter-page button{padding:.6rem .9rem;min-height:2.8rem;border:1px solid #637488;border-radius:.35rem;background:#152535;color:#f1f5fa;font:inherit;font-weight:700;cursor:pointer}
+.cutter-page button[type=submit]{background:#1388e6;border-color:#70bdff;color:#071624}
+.cutter-page :focus-visible{outline:3px solid #91ceff;outline-offset:3px}
+.cutter-error{color:#ffb3ab;font-weight:700;min-height:1.65rem}
+.cutter-results{margin:0}
+.cutter-results div{padding:.75rem 0;border-bottom:1px solid #304052}
+.cutter-results div:last-child{border:0}
+.cutter-results dt{font-weight:700}
+.cutter-results dd{margin:0;font-size:clamp(1.55rem,4vw,2.3rem);line-height:1.2;color:#8dceff;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+.cutter-notes{max-width:790px;margin:2rem 0 0}
+.cutter-notes summary{cursor:pointer;font-weight:700}
+.cutter-notes details{border-block-start:1px solid #304052;padding-top:.8rem;margin-top:1rem}
+.cutter-notes ul{padding-left:1.35rem}
+.cutter-notes code{overflow-wrap:anywhere}
+@media(max-width:760px){.cutter-panels{grid-template-columns:1fr}}
+@media(max-width:390px){.cutter-inputs{grid-template-columns:1fr}}
+.cutter-results [hidden]{display:none}
+
+#nrw-form :is(input,select){font-size:max(16px,1rem);min-width:0}
+.nrw-adjustment{margin-block:1rem}
+#nrw-bar-wrap{margin:1rem 0}
+#nrw-bar-wrap figcaption{font-weight:700;margin-bottom:.45rem}
+#nrw-bar{height:1.25rem;border-radius:.4rem;border:1px solid #40576c;background:linear-gradient(to right,#65b7ff 0 var(--billed-share),#ffb762 var(--billed-share) 100%)}
+.nrw-bar-key{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.5rem;margin-top:.45rem;font-size:.9rem}
+.nrw-bar-key span::before{content:"";display:inline-block;width:.7rem;height:.7rem;margin-right:.4rem;background:#65b7ff}
+.nrw-bar-key span + span::before{background:#ffb762}
+</style>
+
+<script src="/assets/non-revenue-water.js" defer></script>
+<link rel="stylesheet" href="/assets/calculator-result-share.css">
+<script src="/assets/calculator-result-share.js?v=20261207-web" defer></script>
+<link rel="stylesheet" href="/assets/field-tools-jobs.css?v=20261207-web">
+<script src="/assets/field-tools-jobs.js?v=20261207-web" defer></script>
+<link rel="canonical" href="https://underpressureusa.us/non-revenue-water-calculator">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-RQNLJW3FHK"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-RQNLJW3FHK');
+</script>
+</head>
+<body data-tool-page class="cutter-page">
+<header class="site-header">
+  <a class="brand" href="/" aria-label="Under Pressure USA home"><img src="/assets/images/logo.png" alt="Under Pressure USA"></a>
+  <nav aria-label="Main navigation"><a href="/learn">Learn</a><a href="/shop">Shop</a></nav>
+</header>
+<main>
+  <header class="cutter-intro">
+    <h1>Non-Revenue Water</h1>
+    <p>Compare the water supplied to your system with the volume billed for the same period.</p>
+    <p><a href="/field-tools">← All Field Tools</a></p>
+  </header>
+  <div class="cutter-panels">
+    <section class="cutter-panel" aria-labelledby="nrw-inputs">
+      <h2 id="nrw-inputs">Water balance inputs</h2>
+      <form id="nrw-form" autocomplete="off">
+        <div class="cutter-inputs">
+          <div><label for="nrw-units">Volume units</label><select id="nrw-units" aria-describedby="nrw-unit-help"><option value="gal">US gallons</option><option value="m³">Cubic meters</option></select><small id="nrw-unit-help">Use the same unit for every volume and the cost rate. Changing this selection does not convert your entries.</small></div>
+          <div><label for="nrw-supplied">Total water supplied</label><input id="nrw-supplied" type="number" min="0" step="any" inputmode="decimal" required></div>
+          <div><label for="nrw-billed">Total water billed</label><input id="nrw-billed" type="number" min="0" step="any" inputmode="decimal" required></div>
+          <div><label for="nrw-days">Reporting period (days)</label><input id="nrw-days" type="number" min="0" step="any" inputmode="decimal" required></div>
+          <div><label for="nrw-cost">Production cost per 1,000 units (USD, optional)</label><input id="nrw-cost" type="number" min="0" step="any" inputmode="decimal"></div>
+        </div>
+        <details class="nrw-adjustment">
+          <summary>Account for a storage change (optional)</summary>
+          <label for="nrw-storage">Ending storage minus starting storage</label><input id="nrw-storage" type="number" step="any" inputmode="decimal" aria-describedby="nrw-storage-help">
+          <small id="nrw-storage-help">Enter a positive amount if storage rose or a negative amount if it fell. The calculator subtracts this change from supplied water. Leave blank if the change is insignificant or already reflected in your supplied volume.</small>
+        </details>
+        <p class="cutter-muted">Use supplied and billed volumes for the same dates and system boundary. Align meter-read dates before comparing volumes.</p>
+        <div class="cutter-actions">
+          <button type="submit">Calculate</button>
+          <button type="submit" id="nrw-example" formnovalidate>Load example</button>
+          <button type="reset">Reset</button>
+        </div>
+        <p id="nrw-error" class="cutter-error" role="alert"></p>
+      </form>
+      <div class="calculator-job-note">
+        <label for="calculator-job-note">Job note <small>(optional)</small></label>
+        <textarea id="calculator-job-note" maxlength="400" rows="2" aria-describedby="calculator-job-note-help" placeholder="Example: November system balance, billing dates adjusted"></textarea>
+        <small id="calculator-job-note-help">Include a location or detail the crew needs. This goes with your results when you share them.</small>
+      </div>
+      <noscript><p>Enable JavaScript to use the calculator.</p></noscript>
+    </section>
+    <section class="cutter-panel" aria-labelledby="nrw-answer">
+      <h2 id="nrw-answer">Non-revenue water results</h2>
+      <div aria-live="polite" aria-atomic="true">
+        <p id="nrw-prompt" class="cutter-muted">Enter period volumes and select Calculate.</p>
+        <dl id="nrw-results" class="cutter-results" hidden>
+          <div data-primary-result><dt>Non-revenue water</dt><dd id="nrw-volume-result"></dd></div>
+          <div><dt>NRW percentage</dt><dd id="nrw-percent-result"></dd></div>
+          <div><dt>Average daily NRW</dt><dd id="nrw-daily-result"></dd></div>
+          <div><dt>Projected annual NRW</dt><dd id="nrw-annual-result"></dd></div>
+          <div hidden><dt>Supply adjusted for storage</dt><dd id="nrw-net-result"></dd></div>
+          <div hidden><dt>Estimated production cost for the period</dt><dd id="nrw-cost-result"></dd></div>
+        </dl>
+      </div>
+      <figure id="nrw-bar-wrap" hidden>
+        <figcaption>Billed water versus non-revenue water</figcaption>
+        <div id="nrw-bar" aria-hidden="true"></div>
+        <div class="nrw-bar-key"><span id="nrw-billed-label"></span><span id="nrw-nrw-label"></span></div>
+      </figure>
+      <div class="jobs-result-actions">
+      <details class="result-share jobs-save-panel" data-jobs-panel hidden>
+        <summary>Save to My Jobs</summary>
+        <form data-jobs-save hidden>
+          <label>Job <select name="job" required></select></label>
+          <fieldset data-jobs-quick hidden disabled>
+            <legend>New job</legend>
+            <label>Job name <input name="newJobName" maxlength="120"></label>
+            <label>Town <input name="newJobTown" maxlength="100"></label>
+            <label>Street <input name="newJobStreet" maxlength="160"></label>
+          </fieldset>
+          <button type="submit">Save calculation</button>
+          <p role="status"></p>
+        </form>
+      </details>
+      <details class="result-share" data-result-share="nonRevenueWater" data-form-id="nrw-form" data-result-id="nrw-results" data-title="Non-Revenue Water Calculator" data-url="https://underpressureusa.us/non-revenue-water-calculator" hidden>
+        <summary>Share Results</summary>
+        <div class="result-share-panel">
+          <label for="calculator-result-preview">Message preview</label>
+          <textarea id="calculator-result-preview" data-result-preview rows="9" readonly></textarea>
+          <div class="result-share-actions">
+            <button type="button" data-result-native hidden>Share…</button>
+            <button type="button" data-result-text>Text results</button>
+            <button type="button" data-result-email>Email results</button>
+            <button type="button" data-result-copy>Copy results</button>
+          </div>
+          <p class="result-share-status" data-result-status role="status"></p>
+        </div>
+      </details>
+      </div>
+    </section>
+  </div>
+  <section class="cutter-notes" aria-labelledby="nrw-notes">
+    <h2 id="nrw-notes">What counts as non-revenue water?</h2>
+    <p>Non-revenue water includes physical losses such as leaks and tank overflows, apparent losses such as inaccurate meters, water theft and billing errors, and authorized use the utility does not bill, such as hydrant flushing and firefighting. The calculated difference cannot tell you how much of it was physical leakage.</p>
+    <p>The cost result applies your entered production cost to the period’s NRW volume. Lost sales revenue is a separate calculation. The annual projection assumes this reporting period is representative of a full year.</p>
+    <p><a href="/non-revenue-water">What Is Non-Revenue Water and How Do You Calculate It?</a> · <a href="https://www.epa.gov/sites/default/files/2015-04/documents/epa816f13002.pdf">EPA water audit guidance</a></p>
+  </section>
+</main>
+</body>
+</html>

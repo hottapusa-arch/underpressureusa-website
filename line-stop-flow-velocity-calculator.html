@@ -47,6 +47,10 @@ body.cutter-page{margin:0;background:#0a1016;color:#f1f5fa;font-family:Inter,sys
 .cutter-notes code{overflow-wrap:anywhere}
 @media(max-width:760px){.cutter-panels{grid-template-columns:1fr}}
 @media(max-width:390px){.cutter-inputs{grid-template-columns:1fr}}
+.velocity-unit{display:block}
+@media(min-width:391px){
+  .velocity-measurement{display:grid;grid-row:span 3;grid-template-rows:subgrid;row-gap:0}
+}
 .velocity-picker{margin:0 0 1rem;padding:.75rem .85rem;border:1px solid #415369;border-radius:.4rem;background:#0c1622}
 .velocity-picker summary{cursor:pointer;color:#8dceff;font-weight:700}
 .velocity-picker select{max-width:none}
@@ -122,8 +126,8 @@ gtag('config', 'G-RQNLJW3FHK');
       <p id="velocity-applied" class="cutter-muted" role="status" hidden></p>
       <form id="velocity-form" autocomplete="off">
         <div class="cutter-inputs">
-          <div><label for="velocity-flow">Flow through the main (GPM)</label><input type="number" id="velocity-flow" inputmode="decimal" step="any" min="0" required aria-describedby="velocity-flow-note"><small id="velocity-flow-note">Use the expected flow at the stop during the work.</small></div>
-          <div><label for="velocity-id">Pipe inside diameter (in.)</label><input type="number" id="velocity-id" inputmode="decimal" step="any" min="0" required aria-describedby="velocity-id-note"><small id="velocity-id-note">Use the actual bore, including lining or deposits where relevant.</small></div>
+          <div class="velocity-measurement"><label for="velocity-flow">Flow through the main <span class="velocity-unit">(GPM)</span></label><input type="number" id="velocity-flow" inputmode="decimal" step="any" min="0" required aria-describedby="velocity-flow-note"><small id="velocity-flow-note">Use the expected flow at the stop during the work.</small></div>
+          <div class="velocity-measurement"><label for="velocity-id">Pipe inside diameter <span class="velocity-unit">(in.)</span></label><input type="number" id="velocity-id" inputmode="decimal" step="any" min="0" required aria-describedby="velocity-id-note"><small id="velocity-id-note">Use the actual bore, including lining or deposits where relevant.</small></div>
           <div class="velocity-family"><label for="velocity-direction">Flow direction <small>(optional job note)</small></label><input type="text" id="velocity-direction" maxlength="100" placeholder="From tank toward Main Street"></div>
         </div>
         <div class="cutter-actions">

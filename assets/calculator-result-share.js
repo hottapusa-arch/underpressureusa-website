@@ -46,6 +46,24 @@ const resultFields = {
       ['Estimated static pressure at B', 'pressure-b', 'pressure-a'],
     ],
   },
+  tankVolume: {
+    inputs: [
+      ['Tank shape', 'tank-shape'],
+      ['Measurement units', 'tank-unit'],
+      ['Inside length', 'tank-length', '@tank-unit'],
+      ['Inside width', 'tank-width', '@tank-unit'],
+      ['Inside diameter', 'tank-diameter', '@tank-unit'],
+      ['Inside tank height', 'tank-height', '@tank-unit'],
+      ['Starting water depth', 'tank-start', '@tank-unit'],
+      ['Ending water depth', 'tank-end', '@tank-unit'],
+    ],
+    outputs: [
+      ['Starting water volume', 'tank-start-result'],
+      ['Full tank capacity', 'tank-capacity-result'],
+      ['Ending water volume', 'tank-end-result'],
+      ['Volume change', 'tank-change-result'],
+    ],
+  },
   nonRevenueWater: {
     inputs: [
       ['Water supplied', 'nrw-supplied', '@nrw-units'],

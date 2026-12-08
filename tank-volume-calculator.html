@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Tank Volume Calculator | Under Pressure USA</title>
+<meta name="description" content="Calculate water volume, full capacity, and drawdown or refill for rectangular and vertical round tanks.">
+<link rel="stylesheet" href="/style.css">
+<style>
+*{box-sizing:border-box}
+body.cutter-page{margin:0;background:#0a1016;color:#f1f5fa;font-family:Inter,system-ui,sans-serif;line-height:1.6}
+.cutter-page .site-header{position:relative;inset:auto;display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:1rem max(1.25rem,calc((100% - 1160px)/2));background:#090e14;backdrop-filter:none}
+.cutter-page .brand img{display:block;width:4.25rem;height:auto}
+.cutter-page .site-header nav{display:flex;flex-wrap:wrap;gap:1rem}
+.cutter-page a{color:#68baff;text-underline-offset:.2em}
+.cutter-page main{width:min(1100px,calc(100% - 2.5rem));margin:0 auto;padding:clamp(2rem,6vw,4.4rem) 0 4rem}
+.cutter-intro{max-width:760px;margin-bottom:2rem}
+.cutter-intro .eyebrow{color:#68baff}
+.cutter-page h1{font:400 clamp(2.65rem,7.5vw,6.2rem)/.98 Anton,Impact,sans-serif;text-transform:uppercase;letter-spacing:.01em;margin:.65rem 0 1.05rem;color:#f4f7fb}
+.cutter-page h2{font-size:clamp(1.3rem,2vw,1.65rem);line-height:1.25;margin:0 0 .85rem}
+.cutter-page p{margin:.55rem 0 1rem}
+.cutter-panels{display:grid;grid-template-columns:1.1fr 1fr;gap:1rem;align-items:start}
+.cutter-panel{padding:clamp(1rem,3vw,1.75rem);background:#111a24;border:1px solid #304052;border-radius:.75rem;min-width:0}
+.cutter-inputs{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin:1rem 0 1.25rem}
+.cutter-page label{display:block;color:#f1f5fa;font-size:.93rem;font-weight:700}
+.cutter-page input,.cutter-page select{width:100%;margin-top:.3rem;min-height:2.8rem;background:#09111b;color:#f1f5fa;border:1px solid #637488;border-radius:.35rem;padding:.5rem .65rem;font:inherit}
+.cutter-page select{max-width:12rem}
+#hydro-allowance-unit{max-width:none}
+.cutter-page small,.cutter-muted{color:#bccad8;font-size:.89rem}
+.cutter-actions{display:flex;flex-wrap:wrap;gap:.55rem}
+.cutter-page button{padding:.6rem .9rem;min-height:2.8rem;border:1px solid #637488;border-radius:.35rem;background:#152535;color:#f1f5fa;font:inherit;font-weight:700;cursor:pointer}
+.cutter-page button[type=submit]{background:#1388e6;border-color:#70bdff;color:#071624}
+.cutter-page :focus-visible{outline:3px solid #91ceff;outline-offset:3px}
+.cutter-error{color:#ffb3ab;font-weight:700;min-height:1.65rem}
+.cutter-results{margin:0}
+.cutter-results div{padding:.75rem 0;border-bottom:1px solid #304052}
+.cutter-results div:last-child{border:0}
+.cutter-results dt{font-weight:700}
+.cutter-results dd{margin:0;font-size:clamp(1.55rem,4vw,2.3rem);line-height:1.2;color:#8dceff;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+.cutter-notes{max-width:790px;margin:2rem 0 0}
+.cutter-notes summary{cursor:pointer;font-weight:700}
+.cutter-notes details{border-block-start:1px solid #304052;padding-top:.8rem;margin-top:1rem}
+.cutter-notes ul{padding-left:1.35rem}
+.cutter-notes code{overflow-wrap:anywhere}
+@media(max-width:760px){.cutter-panels{grid-template-columns:1fr}}
+@media(max-width:390px){.cutter-inputs{grid-template-columns:1fr}}
+.cutter-results [hidden]{display:none}
+
+
+#tank-form :is(input,select){font-size:max(16px,1rem);min-width:0}
+#tank-form select{width:100%;max-width:none}
+.tank-figure{max-width:24rem;margin:1rem auto 1.35rem;text-align:center}
+.tank-figure figcaption{display:block;color:#8dceff;font-weight:700;margin-bottom:.4rem}
+.tank-cutaway{height:8rem;border:2px solid #6f8ca5;border-top:0;position:relative;overflow:hidden;border-radius:0 0 .55rem .55rem;background:#09111b}
+.tank-water{position:absolute;inset:auto 0 0;height:var(--fill,55%);background:#164775;border-top:2px solid #8dceff}
+.tank-cutaway span{position:absolute;left:.5rem;top:.4rem;padding:.12rem .35rem;background:#09111b;color:#f1f5fa;border-radius:.2rem;font-size:.78rem}
+.tank-cutaway i{position:absolute;bottom:0;right:15%;height:var(--fill,55%);border-left:2px dashed #f1f5fa}
+</style>
+
+<script src="/assets/tank-volume.js" defer></script>
+<link rel="stylesheet" href="/assets/calculator-result-share.css">
+<script src="/assets/calculator-result-share.js?v=tank-volume-1" defer></script>
+<link rel="stylesheet" href="/assets/field-tools-jobs.css?v=20261207-web">
+<script src="/assets/field-tools-jobs.js?v=tank-volume-1" defer></script>
+<link rel="canonical" href="https://underpressureusa.us/tank-volume-calculator">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-RQNLJW3FHK"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-RQNLJW3FHK');
+</script>
+</head>
+<body data-tool-page class="cutter-page">
+<header class="site-header">
+  <a class="brand" href="/" aria-label="Under Pressure USA home"><img src="/assets/images/logo.png" alt="Under Pressure USA"></a>
+  <nav aria-label="Main navigation"><a href="/learn">Learn</a><a href="/shop">Shop</a></nav>
+</header>
+<main>
+  <header class="cutter-intro">
+    <h1>Tank Volume</h1>
+    <p>Calculate water in a rectangular or vertical round tank, then compare two levels to see how much was added or drawn down.</p>
+    <p><a href="/field-tools">← All Field Tools</a></p>
+  </header>
+  <div class="cutter-panels">
+    <section class="cutter-panel" aria-labelledby="tank-inputs">
+      <h2 id="tank-inputs">Tank dimensions and water depth</h2>
+      <form id="tank-form" autocomplete="off">
+        <div class="cutter-inputs">
+          <div><label for="tank-shape">Tank shape</label><select id="tank-shape"><option value="rect">Rectangular</option><option value="round">Vertical round</option></select></div>
+          <div><label for="tank-unit">Units</label><select id="tank-unit"><option value="ft">Feet and US gallons</option><option value="m">Meters and cubic meters</option></select></div>
+        </div>
+        <figure class="tank-figure" id="tank-diagram">
+          <figcaption id="tank-diagram-width">Inside width</figcaption>
+          <div class="tank-cutaway" aria-hidden="true"><div class="tank-water"></div><span id="tank-diagram-level">Example water level</span><i></i></div>
+          <p>Measure water depth from the inside bottom up to the water surface.</p>
+        </figure>
+        <div class="cutter-inputs">
+          <div><label for="tank-length">Inside length <span data-tank-unit>(ft)</span></label><input id="tank-length" type="number" min="0" step="any" inputmode="decimal" required></div>
+          <div><label for="tank-width">Inside width <span data-tank-unit>(ft)</span></label><input id="tank-width" type="number" min="0" step="any" inputmode="decimal" required></div>
+          <div hidden><label for="tank-diameter">Inside diameter <span data-tank-unit>(ft)</span></label><input id="tank-diameter" type="number" min="0" step="any" inputmode="decimal" required disabled></div>
+          <div><label for="tank-height">Inside tank height <span data-tank-unit>(ft)</span></label><input id="tank-height" type="number" min="0" step="any" inputmode="decimal" required></div>
+          <div><label for="tank-start">Starting water depth <span data-tank-unit>(ft)</span></label><input id="tank-start" type="number" min="0" step="any" inputmode="decimal" required></div>
+          <div><label for="tank-end">Ending water depth (optional) <span data-tank-unit>(ft)</span></label><input id="tank-end" type="number" min="0" step="any" inputmode="decimal"></div>
+        </div>
+        <p class="cutter-muted">Leave ending depth blank for a single reading. Measure both depths from the same point.</p>
+        <div class="cutter-actions">
+          <button type="submit">Calculate</button>
+          <button type="button" id="tank-example">Load example</button>
+          <button type="reset">Reset</button>
+        </div>
+        <p id="tank-error" class="cutter-error" role="alert"></p>
+      </form>
+      <div class="calculator-job-note">
+        <label for="calculator-job-note">Job note <small>(optional)</small></label>
+        <textarea id="calculator-job-note" maxlength="400" rows="2" aria-describedby="calculator-job-note-help" placeholder="Example: North tank before and after refill"></textarea>
+        <small id="calculator-job-note-help">Include a location or detail the crew needs. This goes with your results when you share them.</small>
+      </div>
+      <noscript><p>Enable JavaScript to use the calculator.</p></noscript>
+    </section>
+    <section class="cutter-panel" aria-labelledby="tank-answer">
+      <h2 id="tank-answer">Tank volume results</h2>
+      <div aria-live="polite" aria-atomic="true">
+        <p id="tank-prompt" class="cutter-muted">Enter your tank measurements and select Calculate.</p>
+        <dl id="tank-results" class="cutter-results" hidden>
+          <div data-primary-result><dt>Starting water volume</dt><dd id="tank-start-result"></dd></div>
+          <div><dt>Full tank capacity</dt><dd id="tank-capacity-result"></dd></div>
+          <div hidden><dt>Ending water volume</dt><dd id="tank-end-result"></dd></div>
+          <div hidden><dt>Volume change</dt><dd id="tank-change-result"></dd></div>
+        </dl>
+      </div>
+      <div class="jobs-result-actions">
+      <details class="result-share jobs-save-panel" data-jobs-panel hidden>
+        <summary>Save to My Jobs</summary>
+        <form data-jobs-save hidden>
+          <label>Job <select name="job" required></select></label>
+          <fieldset data-jobs-quick hidden disabled>
+            <legend>New job</legend>
+            <label>Job name <input name="newJobName" maxlength="120"></label>
+            <label>Town <input name="newJobTown" maxlength="100"></label>
+            <label>Street <input name="newJobStreet" maxlength="160"></label>
+          </fieldset>
+          <button type="submit">Save calculation</button>
+          <p role="status"></p>
+        </form>
+      </details>
+      <details class="result-share" data-result-share="tankVolume" data-form-id="tank-form" data-result-id="tank-results" data-title="Tank Volume Calculator" data-url="https://underpressureusa.us/tank-volume-calculator" hidden>
+        <summary>Share Results</summary>
+        <div class="result-share-panel">
+          <label for="calculator-result-preview">Message preview</label>
+          <textarea id="calculator-result-preview" data-result-preview rows="9" readonly></textarea>
+          <div class="result-share-actions">
+            <button type="button" data-result-native hidden>Share…</button>
+            <button type="button" data-result-text>Text results</button>
+            <button type="button" data-result-email>Email results</button>
+            <button type="button" data-result-copy>Copy results</button>
+          </div>
+          <p class="result-share-status" data-result-status role="status"></p>
+        </div>
+      </details>
+      </div>
+    </section>
+  </div>
+  <section class="cutter-notes" aria-labelledby="tank-notes">
+    <h2 id="tank-notes">When to use this calculator</h2>
+    <p>Use inside dimensions for a flat-bottom tank with straight vertical walls. For a horizontal tank, tapered bottom, or irregular shape, use the tank’s capacity chart.</p>
+    <p>Full capacity is based on the inside height you enter. Use the maximum operating water depth as the height if you need capacity at that level.</p>
+  </section>
+</main>
+</body>
+</html>

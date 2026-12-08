@@ -33,6 +33,10 @@ function pipeCard({ product, row }) {
     ['OD series', product.series],
     ['Reference OD', `${row.od.toFixed(3)} in.`],
     [product.wallLabel, `${row.wall.toFixed(3)} in.`],
+    ...(row.linings ? [
+      ['Standard cement mortar bore', `${row.linings.standard.toFixed(2)} in.`],
+      ['Double cement mortar bore', `${row.linings.double.toFixed(2)} in.`],
+    ] : product.id.startsWith('ductile-') ? [['Cement-lined bore', 'Verify with manufacturer']] : []),
     [product.idLabel, `${row.id.toFixed(3)} in.`],
   ]) {
     const detail = makeElement('div');
@@ -84,6 +88,9 @@ async function startPipeLookup() {
     status.textContent = 'The pipe catalog could not load. Refresh the page to try again.';
     return;
   }
+
+  const odForm = document.getElementById('cast-od-form');
+  if (odForm) bindCastIronOd(odForm, catalog);
 
   for (const product of catalog) family.add(new Option(product.label, product.id));
 

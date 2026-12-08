@@ -1,7 +1,7 @@
 'use strict';
 
 const CACHE_PREFIX = 'upusa-field-tools-';
-const CACHE_NAME = CACHE_PREFIX + 'v12';
+const CACHE_NAME = CACHE_PREFIX + 'v14';
 const pages = new Set([
   '/field-tools',
   '/product-documents',
@@ -15,6 +15,7 @@ const pages = new Set([
   '/pipe-id-and-barrel-od-calculator',
   '/head-loss-and-end-pressure-calculator',
   '/hydrotest-make-up-water-calculator',
+  '/water-loss-calculator',
 ]);
 const assets = new Set([
   '/style.css',
@@ -22,6 +23,10 @@ const assets = new Set([
   '/assets/field-tool-share.css',
   '/assets/field-tool-share.js',
   '/assets/field-tools-app.js',
+  '/assets/vendor/exifr-lite.js',
+  '/assets/job-photos.js',
+  '/assets/cast-iron-od.js',
+  '/assets/water-loss.js',
   '/assets/field-tools-jobs.js?v=20261207-web',
   '/assets/field-tools-jobs.css?v=20261207-web',
   '/assets/calculator-result-share.css',

@@ -22,6 +22,7 @@
     elevation: 'Water Pressure',
     headLoss: 'Water Pressure',
     hydrotest: 'Hydrotest',
+    waterLoss: 'Water Loss',
     pipeDiameter: 'Pipe Measurements',
   };
   const fields = {name: 120, town: 100, street: 160, number: 80, type: 80, notes: 2000};
@@ -180,10 +181,12 @@
       preview.readOnly = true;
       preview.hidden = true;
       preview.setAttribute('aria-label', 'Job summary');
-      shareJob.onclick = () => share(job.name, [
+      const jobSummary = (includePins = include.checked) => [
         job.name, job.status, job.number, job.type, job.street, job.town, job.notes,
-        ...(include.checked ? job.pins.map(pinLine) : []), ...job.calculations.map(recordText),
-      ].filter(Boolean).join('\n\n'), preview, status);
+        ...(includePins ? job.pins.map(pinLine) : []), ...job.calculations.map(recordText),
+      ].filter(Boolean).join('\n\n');
+      shareJob.onclick = () => share(job.name, jobSummary(), preview, status);
+      window.UPUSAJobPhotos?.render(card, job, { make, locate, device, jobSummary });
       const calculations = make('div', '', card);
       make('h3', 'Saved calculations', calculations);
       if (!job.calculations.length) make('p', 'Open a calculator and choose Save to My Jobs after calculating.', calculations);
@@ -271,14 +274,18 @@
     search.oninput = safelyRender;
     get('export').onclick = async () => {
       try {
-        const backup = { format: 'upusa-field-jobs', version: 1, jobs: read() };
+        const jobs = read();
+        const photos = await window.UPUSAJobPhotos?.exportPhotos(jobs) ?? [];
+        const backup = { format: 'upusa-field-jobs', version: photos.length ? 2 : 1, jobs };
+        if (photos.length) backup.photos = photos;
+        const content = JSON.stringify(backup, null, 2);
         const fileName = 'UPUSA-jobs-' + now().slice(0, 10) + '.json';
         if (device) {
-          await device.backup(fileName, JSON.stringify(backup, null, 2));
+          await device.backup(fileName, content);
           status.textContent = 'Keep your backup somewhere you can access from your next phone.';
           return;
         }
-        const url = URL.createObjectURL(new Blob([JSON.stringify(backup, null, 2)], { type: 'application/json' }));
+        const url = URL.createObjectURL(new Blob([content], { type: 'application/json' }));
         const link = document.createElement('a');
         link.href = url;
         link.download = fileName;
@@ -291,9 +298,9 @@
       const file = event.target.files[0];
       if (!file) return;
       try {
-        if (file.size > 5_000_000) throw Error('File too large');
+
         const backup = JSON.parse(await file.text());
-        if (backup.format !== 'upusa-field-jobs' || backup.version !== 1
+        if (backup.format !== 'upusa-field-jobs' || ![1, 2].includes(backup.version)
           || !Array.isArray(backup.jobs) || !backup.jobs.every(validJob)) throw Error('Invalid backup');
         const jobs = new Map(read().map(job => [job.id, job]));
         for (const restored of backup.jobs) {
@@ -312,6 +319,14 @@
           };
           jobs.set(existing.id, { ...(existing.updated >= restored.updated ? existing : restored),
             pins: merge('pins'), calculations: merge('calculations') });
+        }
+        if (backup.version === 2) {
+          if (!window.UPUSAJobPhotos) throw Error('Photo storage unavailable');
+          await window.UPUSAJobPhotos.restorePhotos(backup.photos, new Set(backup.jobs.map(job => job.id)));
+          const newest = new Map(read().map(job => [job.id, job.updated]));
+          if ([...newest].some(([jobId, updated]) => !jobs.has(jobId) || jobs.get(jobId).updated < updated)) {
+            throw Error('Jobs changed while restoring');
+          }
         }
         write([...jobs.values()]);
         render();

@@ -4958,6 +4958,10 @@
     "installation": "Check the specified laying condition, cover, and bedding or backfill. See the utility detail and DIPRA installation guide.",
     "sources": [
       [
+        "U.S. Pipe published unlined and cement-lined bore chart",
+        "https://info.uspipe.com/hubfs/Digital%20Submittal%20Files/US_Pipe_Ductile_Iron_Pipe_Inside_Diameter_Chart.pdf"
+      ],
+      [
         "AMERICAN ductile iron dimensional reference",
         "https://american-usa.atl1.cdn.digitaloceanspaces.com/adip_assets/complete-american-ductile-iron-pipe-and-fittings-manual-2-17-25.pdf#page=52"
       ],
@@ -4974,7 +4978,11 @@
         "psi": 350,
         "od": 4.8,
         "wall": 0.25,
-        "id": 4.3
+        "id": 4.3,
+        "linings": {
+          "standard": 4.18,
+          "double": 4.05
+        }
       },
       {
         "size": 6,
@@ -4982,7 +4990,11 @@
         "psi": 350,
         "od": 6.9,
         "wall": 0.25,
-        "id": 6.4
+        "id": 6.4,
+        "linings": {
+          "standard": 6.28,
+          "double": 6.15
+        }
       },
       {
         "size": 8,
@@ -4990,7 +5002,11 @@
         "psi": 350,
         "od": 9.05,
         "wall": 0.25,
-        "id": 8.55
+        "id": 8.55,
+        "linings": {
+          "standard": 8.43,
+          "double": 8.3
+        }
       },
       {
         "size": 10,
@@ -4998,7 +5014,11 @@
         "psi": 350,
         "od": 11.1,
         "wall": 0.26,
-        "id": 10.58
+        "id": 10.58,
+        "linings": {
+          "standard": 10.46,
+          "double": 10.33
+        }
       },
       {
         "size": 12,
@@ -5006,7 +5026,11 @@
         "psi": 350,
         "od": 13.2,
         "wall": 0.28,
-        "id": 12.64
+        "id": 12.64,
+        "linings": {
+          "standard": 12.52,
+          "double": 12.39
+        }
       },
       {
         "size": 14,
@@ -5014,7 +5038,11 @@
         "psi": 250,
         "od": 15.3,
         "wall": 0.28,
-        "id": 14.74
+        "id": 14.74,
+        "linings": {
+          "standard": 14.55,
+          "double": 14.37
+        }
       },
       {
         "size": 14,
@@ -5022,7 +5050,11 @@
         "psi": 300,
         "od": 15.3,
         "wall": 0.3,
-        "id": 14.7
+        "id": 14.7,
+        "linings": {
+          "standard": 14.51,
+          "double": 14.33
+        }
       },
       {
         "size": 14,
@@ -5030,7 +5062,11 @@
         "psi": 350,
         "od": 15.3,
         "wall": 0.31,
-        "id": 14.68
+        "id": 14.68,
+        "linings": {
+          "standard": 14.49,
+          "double": 14.31
+        }
       },
       {
         "size": 16,
@@ -5038,7 +5074,11 @@
         "psi": 250,
         "od": 17.4,
         "wall": 0.3,
-        "id": 16.8
+        "id": 16.8,
+        "linings": {
+          "standard": 16.61,
+          "double": 16.43
+        }
       },
       {
         "size": 16,
@@ -5046,7 +5086,11 @@
         "psi": 300,
         "od": 17.4,
         "wall": 0.32,
-        "id": 16.76
+        "id": 16.76,
+        "linings": {
+          "standard": 16.57,
+          "double": 16.39
+        }
       },
       {
         "size": 16,
@@ -5054,7 +5098,11 @@
         "psi": 350,
         "od": 17.4,
         "wall": 0.34,
-        "id": 16.72
+        "id": 16.72,
+        "linings": {
+          "standard": 16.53,
+          "double": 16.35
+        }
       },
       {
         "size": 18,
@@ -5062,7 +5110,11 @@
         "psi": 250,
         "od": 19.5,
         "wall": 0.31,
-        "id": 18.88
+        "id": 18.88,
+        "linings": {
+          "standard": 18.69,
+          "double": 18.51
+        }
       },
       {
         "size": 18,
@@ -5070,7 +5122,11 @@
         "psi": 300,
         "od": 19.5,
         "wall": 0.34,
-        "id": 18.82
+        "id": 18.82,
+        "linings": {
+          "standard": 18.63,
+          "double": 18.45
+        }
       },
       {
         "size": 18,
@@ -5078,7 +5134,11 @@
         "psi": 350,
         "od": 19.5,
         "wall": 0.36,
-        "id": 18.78
+        "id": 18.78,
+        "linings": {
+          "standard": 18.59,
+          "double": 18.41
+        }
       },
       {
         "size": 20,
@@ -5086,7 +5146,11 @@
         "psi": 250,
         "od": 21.6,
         "wall": 0.33,
-        "id": 20.94
+        "id": 20.94,
+        "linings": {
+          "standard": 20.75,
+          "double": 20.57
+        }
       },
       {
         "size": 20,
@@ -5094,7 +5158,11 @@
         "psi": 300,
         "od": 21.6,
         "wall": 0.36,
-        "id": 20.88
+        "id": 20.88,
+        "linings": {
+          "standard": 20.69,
+          "double": 20.51
+        }
       },
       {
         "size": 20,
@@ -5102,7 +5170,11 @@
         "psi": 350,
         "od": 21.6,
         "wall": 0.38,
-        "id": 20.84
+        "id": 20.84,
+        "linings": {
+          "standard": 20.65,
+          "double": 20.47
+        }
       },
       {
         "size": 24,
@@ -5110,7 +5182,11 @@
         "psi": 200,
         "od": 25.8,
         "wall": 0.33,
-        "id": 25.14
+        "id": 25.14,
+        "linings": {
+          "standard": 24.95,
+          "double": 24.77
+        }
       },
       {
         "size": 24,
@@ -5118,7 +5194,11 @@
         "psi": 250,
         "od": 25.8,
         "wall": 0.37,
-        "id": 25.06
+        "id": 25.06,
+        "linings": {
+          "standard": 24.87,
+          "double": 24.69
+        }
       },
       {
         "size": 24,
@@ -5126,7 +5206,11 @@
         "psi": 300,
         "od": 25.8,
         "wall": 0.4,
-        "id": 25.0
+        "id": 25.0,
+        "linings": {
+          "standard": 24.81,
+          "double": 24.63
+        }
       },
       {
         "size": 24,
@@ -5134,7 +5218,11 @@
         "psi": 350,
         "od": 25.8,
         "wall": 0.43,
-        "id": 24.94
+        "id": 24.94,
+        "linings": {
+          "standard": 24.75,
+          "double": 24.57
+        }
       },
       {
         "size": 30,
@@ -5142,7 +5230,11 @@
         "psi": 150,
         "od": 32,
         "wall": 0.34,
-        "id": 31.32
+        "id": 31.32,
+        "linings": {
+          "standard": 31.07,
+          "double": 30.82
+        }
       },
       {
         "size": 30,
@@ -5150,7 +5242,11 @@
         "psi": 200,
         "od": 32,
         "wall": 0.38,
-        "id": 31.24
+        "id": 31.24,
+        "linings": {
+          "standard": 30.99,
+          "double": 30.74
+        }
       },
       {
         "size": 30,
@@ -5158,7 +5254,11 @@
         "psi": 250,
         "od": 32,
         "wall": 0.42,
-        "id": 31.16
+        "id": 31.16,
+        "linings": {
+          "standard": 30.91,
+          "double": 30.66
+        }
       },
       {
         "size": 30,
@@ -5166,7 +5266,11 @@
         "psi": 300,
         "od": 32,
         "wall": 0.45,
-        "id": 31.1
+        "id": 31.1,
+        "linings": {
+          "standard": 30.85,
+          "double": 30.6
+        }
       },
       {
         "size": 30,
@@ -5174,7 +5278,11 @@
         "psi": 350,
         "od": 32,
         "wall": 0.49,
-        "id": 31.02
+        "id": 31.02,
+        "linings": {
+          "standard": 30.77,
+          "double": 30.52
+        }
       },
       {
         "size": 36,
@@ -5182,7 +5290,11 @@
         "psi": 150,
         "od": 38.3,
         "wall": 0.38,
-        "id": 37.54
+        "id": 37.54,
+        "linings": {
+          "standard": 37.29,
+          "double": 37.04
+        }
       },
       {
         "size": 36,
@@ -5190,7 +5302,11 @@
         "psi": 200,
         "od": 38.3,
         "wall": 0.42,
-        "id": 37.46
+        "id": 37.46,
+        "linings": {
+          "standard": 37.21,
+          "double": 36.96
+        }
       },
       {
         "size": 36,
@@ -5198,7 +5314,11 @@
         "psi": 250,
         "od": 38.3,
         "wall": 0.47,
-        "id": 37.36
+        "id": 37.36,
+        "linings": {
+          "standard": 37.11,
+          "double": 36.86
+        }
       },
       {
         "size": 36,
@@ -5206,7 +5326,11 @@
         "psi": 300,
         "od": 38.3,
         "wall": 0.51,
-        "id": 37.28
+        "id": 37.28,
+        "linings": {
+          "standard": 37.03,
+          "double": 36.78
+        }
       },
       {
         "size": 36,
@@ -5214,7 +5338,11 @@
         "psi": 350,
         "od": 38.3,
         "wall": 0.56,
-        "id": 37.18
+        "id": 37.18,
+        "linings": {
+          "standard": 36.93,
+          "double": 36.68
+        }
       },
       {
         "size": 42,
@@ -5222,7 +5350,11 @@
         "psi": 150,
         "od": 44.5,
         "wall": 0.41,
-        "id": 43.68
+        "id": 43.68,
+        "linings": {
+          "standard": 43.43,
+          "double": 43.18
+        }
       },
       {
         "size": 42,
@@ -5230,7 +5362,11 @@
         "psi": 200,
         "od": 44.5,
         "wall": 0.47,
-        "id": 43.56
+        "id": 43.56,
+        "linings": {
+          "standard": 43.31,
+          "double": 43.06
+        }
       },
       {
         "size": 42,
@@ -5238,7 +5374,11 @@
         "psi": 250,
         "od": 44.5,
         "wall": 0.52,
-        "id": 43.46
+        "id": 43.46,
+        "linings": {
+          "standard": 43.21,
+          "double": 42.96
+        }
       },
       {
         "size": 42,
@@ -5246,7 +5386,11 @@
         "psi": 300,
         "od": 44.5,
         "wall": 0.57,
-        "id": 43.36
+        "id": 43.36,
+        "linings": {
+          "standard": 43.11,
+          "double": 42.86
+        }
       },
       {
         "size": 42,
@@ -5254,7 +5398,11 @@
         "psi": 350,
         "od": 44.5,
         "wall": 0.63,
-        "id": 43.24
+        "id": 43.24,
+        "linings": {
+          "standard": 42.99,
+          "double": 42.74
+        }
       },
       {
         "size": 48,
@@ -5262,7 +5410,11 @@
         "psi": 150,
         "od": 50.8,
         "wall": 0.46,
-        "id": 49.88
+        "id": 49.88,
+        "linings": {
+          "standard": 49.63,
+          "double": 49.38
+        }
       },
       {
         "size": 48,
@@ -5270,7 +5422,11 @@
         "psi": 200,
         "od": 50.8,
         "wall": 0.52,
-        "id": 49.76
+        "id": 49.76,
+        "linings": {
+          "standard": 49.51,
+          "double": 49.26
+        }
       },
       {
         "size": 48,
@@ -5278,7 +5434,11 @@
         "psi": 250,
         "od": 50.8,
         "wall": 0.58,
-        "id": 49.64
+        "id": 49.64,
+        "linings": {
+          "standard": 49.39,
+          "double": 49.14
+        }
       },
       {
         "size": 48,
@@ -5286,7 +5446,11 @@
         "psi": 300,
         "od": 50.8,
         "wall": 0.64,
-        "id": 49.52
+        "id": 49.52,
+        "linings": {
+          "standard": 49.27,
+          "double": 49.02
+        }
       },
       {
         "size": 48,
@@ -5294,7 +5458,11 @@
         "psi": 350,
         "od": 50.8,
         "wall": 0.7,
-        "id": 49.4
+        "id": 49.4,
+        "linings": {
+          "standard": 49.15,
+          "double": 48.9
+        }
       },
       {
         "size": 54,
@@ -5302,7 +5470,11 @@
         "psi": 150,
         "od": 57.56,
         "wall": 0.51,
-        "id": 56.54
+        "id": 56.54,
+        "linings": {
+          "standard": 56.29,
+          "double": 56.04
+        }
       },
       {
         "size": 54,
@@ -5310,7 +5482,11 @@
         "psi": 200,
         "od": 57.56,
         "wall": 0.58,
-        "id": 56.4
+        "id": 56.4,
+        "linings": {
+          "standard": 56.15,
+          "double": 55.9
+        }
       },
       {
         "size": 54,
@@ -5318,7 +5494,11 @@
         "psi": 250,
         "od": 57.56,
         "wall": 0.65,
-        "id": 56.26
+        "id": 56.26,
+        "linings": {
+          "standard": 56.01,
+          "double": 55.76
+        }
       },
       {
         "size": 54,
@@ -5326,7 +5506,11 @@
         "psi": 300,
         "od": 57.56,
         "wall": 0.72,
-        "id": 56.12
+        "id": 56.12,
+        "linings": {
+          "standard": 55.87,
+          "double": 55.62
+        }
       },
       {
         "size": 54,
@@ -5334,7 +5518,11 @@
         "psi": 350,
         "od": 57.56,
         "wall": 0.79,
-        "id": 55.98
+        "id": 55.98,
+        "linings": {
+          "standard": 55.73,
+          "double": 55.48
+        }
       },
       {
         "size": 60,
@@ -5342,7 +5530,11 @@
         "psi": 150,
         "od": 61.61,
         "wall": 0.54,
-        "id": 60.53
+        "id": 60.53,
+        "linings": {
+          "standard": 60.28,
+          "double": 60.03
+        }
       },
       {
         "size": 60,
@@ -5350,7 +5542,11 @@
         "psi": 200,
         "od": 61.61,
         "wall": 0.61,
-        "id": 60.39
+        "id": 60.39,
+        "linings": {
+          "standard": 60.14,
+          "double": 59.89
+        }
       },
       {
         "size": 60,
@@ -5358,7 +5554,11 @@
         "psi": 250,
         "od": 61.61,
         "wall": 0.68,
-        "id": 60.25
+        "id": 60.25,
+        "linings": {
+          "standard": 60.0,
+          "double": 59.75
+        }
       },
       {
         "size": 60,
@@ -5366,7 +5566,11 @@
         "psi": 300,
         "od": 61.61,
         "wall": 0.76,
-        "id": 60.09
+        "id": 60.09,
+        "linings": {
+          "standard": 59.84,
+          "double": 59.59
+        }
       },
       {
         "size": 60,
@@ -5374,7 +5578,11 @@
         "psi": 350,
         "od": 61.61,
         "wall": 0.83,
-        "id": 59.95
+        "id": 59.95,
+        "linings": {
+          "standard": 59.7,
+          "double": 59.45
+        }
       },
       {
         "size": 64,
@@ -5431,6 +5639,10 @@
     "installation": "Check the specified laying condition, cover, and bedding or backfill. See the utility detail and DIPRA installation guide.",
     "sources": [
       [
+        "U.S. Pipe published unlined and cement-lined bore chart",
+        "https://info.uspipe.com/hubfs/Digital%20Submittal%20Files/US_Pipe_Ductile_Iron_Pipe_Inside_Diameter_Chart.pdf"
+      ],
+      [
         "AMERICAN ductile iron dimensional reference",
         "https://liberty.american-usa.com/SubmittalsPDF/ADIP/PDF/OtherTopics/SPECIAL_THICKNESS_CLASS.pdf"
       ],
@@ -5447,7 +5659,11 @@
         "psi": null,
         "od": 4.8,
         "wall": 0.26,
-        "id": 4.28
+        "id": 4.28,
+        "linings": {
+          "standard": 4.16,
+          "double": 4.03
+        }
       },
       {
         "size": 4,
@@ -5455,7 +5671,11 @@
         "psi": null,
         "od": 4.8,
         "wall": 0.29,
-        "id": 4.22
+        "id": 4.22,
+        "linings": {
+          "standard": 4.1,
+          "double": 3.97
+        }
       },
       {
         "size": 4,
@@ -5463,7 +5683,11 @@
         "psi": null,
         "od": 4.8,
         "wall": 0.32,
-        "id": 4.16
+        "id": 4.16,
+        "linings": {
+          "standard": 4.04,
+          "double": 3.91
+        }
       },
       {
         "size": 4,
@@ -5471,7 +5695,11 @@
         "psi": null,
         "od": 4.8,
         "wall": 0.35,
-        "id": 4.1
+        "id": 4.1,
+        "linings": {
+          "standard": 3.98,
+          "double": 3.85
+        }
       },
       {
         "size": 4,
@@ -5479,7 +5707,11 @@
         "psi": null,
         "od": 4.8,
         "wall": 0.38,
-        "id": 4.04
+        "id": 4.04,
+        "linings": {
+          "standard": 3.92,
+          "double": 3.79
+        }
       },
       {
         "size": 4,
@@ -5487,7 +5719,11 @@
         "psi": null,
         "od": 4.8,
         "wall": 0.41,
-        "id": 3.98
+        "id": 3.98,
+        "linings": {
+          "standard": 3.86,
+          "double": 3.73
+        }
       },
       {
         "size": 6,
@@ -5495,7 +5731,11 @@
         "psi": null,
         "od": 6.9,
         "wall": 0.25,
-        "id": 6.4
+        "id": 6.4,
+        "linings": {
+          "standard": 6.28,
+          "double": 6.15
+        }
       },
       {
         "size": 6,
@@ -5503,7 +5743,11 @@
         "psi": null,
         "od": 6.9,
         "wall": 0.28,
-        "id": 6.34
+        "id": 6.34,
+        "linings": {
+          "standard": 6.22,
+          "double": 6.09
+        }
       },
       {
         "size": 6,
@@ -5511,7 +5755,11 @@
         "psi": null,
         "od": 6.9,
         "wall": 0.31,
-        "id": 6.28
+        "id": 6.28,
+        "linings": {
+          "standard": 6.16,
+          "double": 6.03
+        }
       },
       {
         "size": 6,
@@ -5519,7 +5767,11 @@
         "psi": null,
         "od": 6.9,
         "wall": 0.34,
-        "id": 6.22
+        "id": 6.22,
+        "linings": {
+          "standard": 6.1,
+          "double": 5.97
+        }
       },
       {
         "size": 6,
@@ -5527,7 +5779,11 @@
         "psi": null,
         "od": 6.9,
         "wall": 0.37,
-        "id": 6.16
+        "id": 6.16,
+        "linings": {
+          "standard": 6.04,
+          "double": 5.91
+        }
       },
       {
         "size": 6,
@@ -5535,7 +5791,11 @@
         "psi": null,
         "od": 6.9,
         "wall": 0.4,
-        "id": 6.1
+        "id": 6.1,
+        "linings": {
+          "standard": 5.98,
+          "double": 5.85
+        }
       },
       {
         "size": 6,
@@ -5543,7 +5803,11 @@
         "psi": null,
         "od": 6.9,
         "wall": 0.43,
-        "id": 6.04
+        "id": 6.04,
+        "linings": {
+          "standard": 5.92,
+          "double": 5.79
+        }
       },
       {
         "size": 8,
@@ -5551,7 +5815,11 @@
         "psi": null,
         "od": 9.05,
         "wall": 0.27,
-        "id": 8.51
+        "id": 8.51,
+        "linings": {
+          "standard": 8.39,
+          "double": 8.26
+        }
       },
       {
         "size": 8,
@@ -5559,7 +5827,11 @@
         "psi": null,
         "od": 9.05,
         "wall": 0.3,
-        "id": 8.45
+        "id": 8.45,
+        "linings": {
+          "standard": 8.33,
+          "double": 8.2
+        }
       },
       {
         "size": 8,
@@ -5567,7 +5839,11 @@
         "psi": null,
         "od": 9.05,
         "wall": 0.33,
-        "id": 8.39
+        "id": 8.39,
+        "linings": {
+          "standard": 8.27,
+          "double": 8.14
+        }
       },
       {
         "size": 8,
@@ -5575,7 +5851,11 @@
         "psi": null,
         "od": 9.05,
         "wall": 0.36,
-        "id": 8.33
+        "id": 8.33,
+        "linings": {
+          "standard": 8.21,
+          "double": 8.08
+        }
       },
       {
         "size": 8,
@@ -5583,7 +5863,11 @@
         "psi": null,
         "od": 9.05,
         "wall": 0.39,
-        "id": 8.27
+        "id": 8.27,
+        "linings": {
+          "standard": 8.15,
+          "double": 8.02
+        }
       },
       {
         "size": 8,
@@ -5591,7 +5875,11 @@
         "psi": null,
         "od": 9.05,
         "wall": 0.42,
-        "id": 8.21
+        "id": 8.21,
+        "linings": {
+          "standard": 8.09,
+          "double": 7.96
+        }
       },
       {
         "size": 8,
@@ -5599,7 +5887,11 @@
         "psi": null,
         "od": 9.05,
         "wall": 0.45,
-        "id": 8.15
+        "id": 8.15,
+        "linings": {
+          "standard": 8.03,
+          "double": 7.9
+        }
       },
       {
         "size": 10,
@@ -5607,7 +5899,11 @@
         "psi": null,
         "od": 11.1,
         "wall": 0.29,
-        "id": 10.52
+        "id": 10.52,
+        "linings": {
+          "standard": 10.4,
+          "double": 10.27
+        }
       },
       {
         "size": 10,
@@ -5615,7 +5911,11 @@
         "psi": null,
         "od": 11.1,
         "wall": 0.32,
-        "id": 10.46
+        "id": 10.46,
+        "linings": {
+          "standard": 10.34,
+          "double": 10.21
+        }
       },
       {
         "size": 10,
@@ -5623,7 +5923,11 @@
         "psi": null,
         "od": 11.1,
         "wall": 0.35,
-        "id": 10.4
+        "id": 10.4,
+        "linings": {
+          "standard": 10.28,
+          "double": 10.15
+        }
       },
       {
         "size": 10,
@@ -5631,7 +5935,11 @@
         "psi": null,
         "od": 11.1,
         "wall": 0.38,
-        "id": 10.34
+        "id": 10.34,
+        "linings": {
+          "standard": 10.22,
+          "double": 10.09
+        }
       },
       {
         "size": 10,
@@ -5639,7 +5947,11 @@
         "psi": null,
         "od": 11.1,
         "wall": 0.41,
-        "id": 10.28
+        "id": 10.28,
+        "linings": {
+          "standard": 10.16,
+          "double": 10.03
+        }
       },
       {
         "size": 10,
@@ -5647,7 +5959,11 @@
         "psi": null,
         "od": 11.1,
         "wall": 0.44,
-        "id": 10.22
+        "id": 10.22,
+        "linings": {
+          "standard": 10.1,
+          "double": 9.97
+        }
       },
       {
         "size": 10,
@@ -5655,7 +5971,11 @@
         "psi": null,
         "od": 11.1,
         "wall": 0.47,
-        "id": 10.16
+        "id": 10.16,
+        "linings": {
+          "standard": 10.04,
+          "double": 9.91
+        }
       },
       {
         "size": 12,
@@ -5663,7 +5983,11 @@
         "psi": null,
         "od": 13.2,
         "wall": 0.31,
-        "id": 12.58
+        "id": 12.58,
+        "linings": {
+          "standard": 12.46,
+          "double": 12.33
+        }
       },
       {
         "size": 12,
@@ -5671,7 +5995,11 @@
         "psi": null,
         "od": 13.2,
         "wall": 0.34,
-        "id": 12.52
+        "id": 12.52,
+        "linings": {
+          "standard": 12.4,
+          "double": 12.27
+        }
       },
       {
         "size": 12,
@@ -5679,7 +6007,11 @@
         "psi": null,
         "od": 13.2,
         "wall": 0.37,
-        "id": 12.46
+        "id": 12.46,
+        "linings": {
+          "standard": 12.34,
+          "double": 12.21
+        }
       },
       {
         "size": 12,
@@ -5687,7 +6019,11 @@
         "psi": null,
         "od": 13.2,
         "wall": 0.4,
-        "id": 12.4
+        "id": 12.4,
+        "linings": {
+          "standard": 12.28,
+          "double": 12.15
+        }
       },
       {
         "size": 12,
@@ -5695,7 +6031,11 @@
         "psi": null,
         "od": 13.2,
         "wall": 0.43,
-        "id": 12.34
+        "id": 12.34,
+        "linings": {
+          "standard": 12.22,
+          "double": 12.09
+        }
       },
       {
         "size": 12,
@@ -5703,7 +6043,11 @@
         "psi": null,
         "od": 13.2,
         "wall": 0.46,
-        "id": 12.28
+        "id": 12.28,
+        "linings": {
+          "standard": 12.16,
+          "double": 12.03
+        }
       },
       {
         "size": 12,
@@ -5711,7 +6055,11 @@
         "psi": null,
         "od": 13.2,
         "wall": 0.49,
-        "id": 12.22
+        "id": 12.22,
+        "linings": {
+          "standard": 12.1,
+          "double": 11.97
+        }
       },
       {
         "size": 14,
@@ -5719,7 +6067,11 @@
         "psi": null,
         "od": 15.3,
         "wall": 0.33,
-        "id": 14.64
+        "id": 14.64,
+        "linings": {
+          "standard": 14.45,
+          "double": 14.27
+        }
       },
       {
         "size": 14,
@@ -5727,7 +6079,11 @@
         "psi": null,
         "od": 15.3,
         "wall": 0.36,
-        "id": 14.58
+        "id": 14.58,
+        "linings": {
+          "standard": 14.39,
+          "double": 14.21
+        }
       },
       {
         "size": 14,
@@ -5735,7 +6091,11 @@
         "psi": null,
         "od": 15.3,
         "wall": 0.39,
-        "id": 14.52
+        "id": 14.52,
+        "linings": {
+          "standard": 14.33,
+          "double": 14.15
+        }
       },
       {
         "size": 14,
@@ -5743,7 +6103,11 @@
         "psi": null,
         "od": 15.3,
         "wall": 0.42,
-        "id": 14.46
+        "id": 14.46,
+        "linings": {
+          "standard": 14.27,
+          "double": 14.09
+        }
       },
       {
         "size": 14,
@@ -5751,7 +6115,11 @@
         "psi": null,
         "od": 15.3,
         "wall": 0.45,
-        "id": 14.4
+        "id": 14.4,
+        "linings": {
+          "standard": 14.21,
+          "double": 14.03
+        }
       },
       {
         "size": 14,
@@ -5759,7 +6127,11 @@
         "psi": null,
         "od": 15.3,
         "wall": 0.48,
-        "id": 14.34
+        "id": 14.34,
+        "linings": {
+          "standard": 14.15,
+          "double": 13.97
+        }
       },
       {
         "size": 14,
@@ -5775,7 +6147,11 @@
         "psi": null,
         "od": 17.4,
         "wall": 0.34,
-        "id": 16.72
+        "id": 16.72,
+        "linings": {
+          "standard": 16.53,
+          "double": 16.35
+        }
       },
       {
         "size": 16,
@@ -5783,7 +6159,11 @@
         "psi": null,
         "od": 17.4,
         "wall": 0.37,
-        "id": 16.66
+        "id": 16.66,
+        "linings": {
+          "standard": 16.47,
+          "double": 16.29
+        }
       },
       {
         "size": 16,
@@ -5791,7 +6171,11 @@
         "psi": null,
         "od": 17.4,
         "wall": 0.4,
-        "id": 16.6
+        "id": 16.6,
+        "linings": {
+          "standard": 16.41,
+          "double": 16.23
+        }
       },
       {
         "size": 16,
@@ -5799,7 +6183,11 @@
         "psi": null,
         "od": 17.4,
         "wall": 0.43,
-        "id": 16.54
+        "id": 16.54,
+        "linings": {
+          "standard": 16.35,
+          "double": 16.17
+        }
       },
       {
         "size": 16,
@@ -5807,7 +6195,11 @@
         "psi": null,
         "od": 17.4,
         "wall": 0.46,
-        "id": 16.48
+        "id": 16.48,
+        "linings": {
+          "standard": 16.29,
+          "double": 16.11
+        }
       },
       {
         "size": 16,
@@ -5815,7 +6207,11 @@
         "psi": null,
         "od": 17.4,
         "wall": 0.49,
-        "id": 16.42
+        "id": 16.42,
+        "linings": {
+          "standard": 16.23,
+          "double": 16.05
+        }
       },
       {
         "size": 16,
@@ -5823,7 +6219,11 @@
         "psi": null,
         "od": 17.4,
         "wall": 0.52,
-        "id": 16.36
+        "id": 16.36,
+        "linings": {
+          "standard": 16.17,
+          "double": 15.99
+        }
       },
       {
         "size": 18,
@@ -5831,7 +6231,11 @@
         "psi": null,
         "od": 19.5,
         "wall": 0.35,
-        "id": 18.8
+        "id": 18.8,
+        "linings": {
+          "standard": 18.61,
+          "double": 18.43
+        }
       },
       {
         "size": 18,
@@ -5839,7 +6243,11 @@
         "psi": null,
         "od": 19.5,
         "wall": 0.38,
-        "id": 18.74
+        "id": 18.74,
+        "linings": {
+          "standard": 18.55,
+          "double": 18.37
+        }
       },
       {
         "size": 18,
@@ -5847,7 +6255,11 @@
         "psi": null,
         "od": 19.5,
         "wall": 0.41,
-        "id": 18.68
+        "id": 18.68,
+        "linings": {
+          "standard": 18.49,
+          "double": 18.31
+        }
       },
       {
         "size": 18,
@@ -5855,7 +6267,11 @@
         "psi": null,
         "od": 19.5,
         "wall": 0.44,
-        "id": 18.62
+        "id": 18.62,
+        "linings": {
+          "standard": 18.43,
+          "double": 18.25
+        }
       },
       {
         "size": 18,
@@ -5863,7 +6279,11 @@
         "psi": null,
         "od": 19.5,
         "wall": 0.47,
-        "id": 18.56
+        "id": 18.56,
+        "linings": {
+          "standard": 18.37,
+          "double": 18.19
+        }
       },
       {
         "size": 18,
@@ -5871,7 +6291,11 @@
         "psi": null,
         "od": 19.5,
         "wall": 0.5,
-        "id": 18.5
+        "id": 18.5,
+        "linings": {
+          "standard": 18.31,
+          "double": 18.13
+        }
       },
       {
         "size": 18,
@@ -5879,7 +6303,11 @@
         "psi": null,
         "od": 19.5,
         "wall": 0.53,
-        "id": 18.44
+        "id": 18.44,
+        "linings": {
+          "standard": 18.25,
+          "double": 18.07
+        }
       },
       {
         "size": 20,
@@ -5887,7 +6315,11 @@
         "psi": null,
         "od": 21.6,
         "wall": 0.36,
-        "id": 20.88
+        "id": 20.88,
+        "linings": {
+          "standard": 20.69,
+          "double": 20.51
+        }
       },
       {
         "size": 20,
@@ -5895,7 +6327,11 @@
         "psi": null,
         "od": 21.6,
         "wall": 0.39,
-        "id": 20.82
+        "id": 20.82,
+        "linings": {
+          "standard": 20.63,
+          "double": 20.45
+        }
       },
       {
         "size": 20,
@@ -5903,7 +6339,11 @@
         "psi": null,
         "od": 21.6,
         "wall": 0.42,
-        "id": 20.76
+        "id": 20.76,
+        "linings": {
+          "standard": 20.57,
+          "double": 20.39
+        }
       },
       {
         "size": 20,
@@ -5911,7 +6351,11 @@
         "psi": null,
         "od": 21.6,
         "wall": 0.45,
-        "id": 20.7
+        "id": 20.7,
+        "linings": {
+          "standard": 20.51,
+          "double": 20.33
+        }
       },
       {
         "size": 20,
@@ -5919,7 +6363,11 @@
         "psi": null,
         "od": 21.6,
         "wall": 0.48,
-        "id": 20.64
+        "id": 20.64,
+        "linings": {
+          "standard": 20.45,
+          "double": 20.27
+        }
       },
       {
         "size": 20,
@@ -5927,7 +6375,11 @@
         "psi": null,
         "od": 21.6,
         "wall": 0.51,
-        "id": 20.58
+        "id": 20.58,
+        "linings": {
+          "standard": 20.39,
+          "double": 20.21
+        }
       },
       {
         "size": 20,
@@ -5935,7 +6387,11 @@
         "psi": null,
         "od": 21.6,
         "wall": 0.54,
-        "id": 20.52
+        "id": 20.52,
+        "linings": {
+          "standard": 20.33,
+          "double": 20.15
+        }
       },
       {
         "size": 24,
@@ -5943,7 +6399,11 @@
         "psi": null,
         "od": 25.8,
         "wall": 0.38,
-        "id": 25.04
+        "id": 25.04,
+        "linings": {
+          "standard": 24.85,
+          "double": 24.67
+        }
       },
       {
         "size": 24,
@@ -5951,7 +6411,11 @@
         "psi": null,
         "od": 25.8,
         "wall": 0.41,
-        "id": 24.98
+        "id": 24.98,
+        "linings": {
+          "standard": 24.79,
+          "double": 24.61
+        }
       },
       {
         "size": 24,
@@ -5959,7 +6423,11 @@
         "psi": null,
         "od": 25.8,
         "wall": 0.44,
-        "id": 24.92
+        "id": 24.92,
+        "linings": {
+          "standard": 24.73,
+          "double": 24.55
+        }
       },
       {
         "size": 24,
@@ -5967,7 +6435,11 @@
         "psi": null,
         "od": 25.8,
         "wall": 0.47,
-        "id": 24.86
+        "id": 24.86,
+        "linings": {
+          "standard": 24.67,
+          "double": 24.49
+        }
       },
       {
         "size": 24,
@@ -5975,7 +6447,11 @@
         "psi": null,
         "od": 25.8,
         "wall": 0.5,
-        "id": 24.8
+        "id": 24.8,
+        "linings": {
+          "standard": 24.61,
+          "double": 24.43
+        }
       },
       {
         "size": 24,
@@ -5983,7 +6459,11 @@
         "psi": null,
         "od": 25.8,
         "wall": 0.53,
-        "id": 24.74
+        "id": 24.74,
+        "linings": {
+          "standard": 24.55,
+          "double": 24.37
+        }
       },
       {
         "size": 24,
@@ -5991,7 +6471,11 @@
         "psi": null,
         "od": 25.8,
         "wall": 0.56,
-        "id": 24.68
+        "id": 24.68,
+        "linings": {
+          "standard": 24.49,
+          "double": 24.31
+        }
       },
       {
         "size": 30,
@@ -5999,7 +6483,11 @@
         "psi": null,
         "od": 32,
         "wall": 0.39,
-        "id": 31.22
+        "id": 31.22,
+        "linings": {
+          "standard": 30.97,
+          "double": 30.72
+        }
       },
       {
         "size": 30,
@@ -6007,7 +6495,11 @@
         "psi": null,
         "od": 32,
         "wall": 0.43,
-        "id": 31.14
+        "id": 31.14,
+        "linings": {
+          "standard": 30.89,
+          "double": 30.64
+        }
       },
       {
         "size": 30,
@@ -6015,7 +6507,11 @@
         "psi": null,
         "od": 32,
         "wall": 0.47,
-        "id": 31.06
+        "id": 31.06,
+        "linings": {
+          "standard": 30.81,
+          "double": 30.56
+        }
       },
       {
         "size": 30,
@@ -6023,7 +6519,11 @@
         "psi": null,
         "od": 32,
         "wall": 0.51,
-        "id": 30.98
+        "id": 30.98,
+        "linings": {
+          "standard": 30.73,
+          "double": 30.48
+        }
       },
       {
         "size": 30,
@@ -6031,7 +6531,11 @@
         "psi": null,
         "od": 32,
         "wall": 0.55,
-        "id": 30.9
+        "id": 30.9,
+        "linings": {
+          "standard": 30.65,
+          "double": 30.4
+        }
       },
       {
         "size": 30,
@@ -6039,7 +6543,11 @@
         "psi": null,
         "od": 32,
         "wall": 0.59,
-        "id": 30.82
+        "id": 30.82,
+        "linings": {
+          "standard": 30.57,
+          "double": 30.32
+        }
       },
       {
         "size": 30,
@@ -6047,7 +6555,11 @@
         "psi": null,
         "od": 32,
         "wall": 0.63,
-        "id": 30.74
+        "id": 30.74,
+        "linings": {
+          "standard": 30.49,
+          "double": 30.24
+        }
       },
       {
         "size": 36,
@@ -6055,7 +6567,11 @@
         "psi": null,
         "od": 38.3,
         "wall": 0.43,
-        "id": 37.44
+        "id": 37.44,
+        "linings": {
+          "standard": 37.19,
+          "double": 36.94
+        }
       },
       {
         "size": 36,
@@ -6063,7 +6579,11 @@
         "psi": null,
         "od": 38.3,
         "wall": 0.48,
-        "id": 37.34
+        "id": 37.34,
+        "linings": {
+          "standard": 37.09,
+          "double": 36.84
+        }
       },
       {
         "size": 36,
@@ -6071,7 +6591,11 @@
         "psi": null,
         "od": 38.3,
         "wall": 0.53,
-        "id": 37.24
+        "id": 37.24,
+        "linings": {
+          "standard": 36.99,
+          "double": 36.74
+        }
       },
       {
         "size": 36,
@@ -6079,7 +6603,11 @@
         "psi": null,
         "od": 38.3,
         "wall": 0.58,
-        "id": 37.14
+        "id": 37.14,
+        "linings": {
+          "standard": 36.89,
+          "double": 36.64
+        }
       },
       {
         "size": 36,
@@ -6087,7 +6615,11 @@
         "psi": null,
         "od": 38.3,
         "wall": 0.63,
-        "id": 37.04
+        "id": 37.04,
+        "linings": {
+          "standard": 36.79,
+          "double": 36.54
+        }
       },
       {
         "size": 36,
@@ -6095,7 +6627,11 @@
         "psi": null,
         "od": 38.3,
         "wall": 0.68,
-        "id": 36.94
+        "id": 36.94,
+        "linings": {
+          "standard": 36.69,
+          "double": 36.44
+        }
       },
       {
         "size": 36,
@@ -6103,7 +6639,11 @@
         "psi": null,
         "od": 38.3,
         "wall": 0.73,
-        "id": 36.84
+        "id": 36.84,
+        "linings": {
+          "standard": 36.59,
+          "double": 36.34
+        }
       },
       {
         "size": 42,
@@ -6111,7 +6651,11 @@
         "psi": null,
         "od": 44.5,
         "wall": 0.47,
-        "id": 43.56
+        "id": 43.56,
+        "linings": {
+          "standard": 43.31,
+          "double": 43.06
+        }
       },
       {
         "size": 42,
@@ -6119,7 +6663,11 @@
         "psi": null,
         "od": 44.5,
         "wall": 0.53,
-        "id": 43.44
+        "id": 43.44,
+        "linings": {
+          "standard": 43.19,
+          "double": 42.94
+        }
       },
       {
         "size": 42,
@@ -6127,7 +6675,11 @@
         "psi": null,
         "od": 44.5,
         "wall": 0.59,
-        "id": 43.32
+        "id": 43.32,
+        "linings": {
+          "standard": 43.07,
+          "double": 42.82
+        }
       },
       {
         "size": 42,
@@ -6135,7 +6687,11 @@
         "psi": null,
         "od": 44.5,
         "wall": 0.65,
-        "id": 43.2
+        "id": 43.2,
+        "linings": {
+          "standard": 42.95,
+          "double": 42.7
+        }
       },
       {
         "size": 42,
@@ -6143,7 +6699,11 @@
         "psi": null,
         "od": 44.5,
         "wall": 0.71,
-        "id": 43.08
+        "id": 43.08,
+        "linings": {
+          "standard": 42.83,
+          "double": 42.58
+        }
       },
       {
         "size": 42,
@@ -6151,7 +6711,11 @@
         "psi": null,
         "od": 44.5,
         "wall": 0.77,
-        "id": 42.96
+        "id": 42.96,
+        "linings": {
+          "standard": 42.71,
+          "double": 42.46
+        }
       },
       {
         "size": 42,
@@ -6159,7 +6723,11 @@
         "psi": null,
         "od": 44.5,
         "wall": 0.83,
-        "id": 42.84
+        "id": 42.84,
+        "linings": {
+          "standard": 42.59,
+          "double": 42.34
+        }
       },
       {
         "size": 48,
@@ -6167,7 +6735,11 @@
         "psi": null,
         "od": 50.8,
         "wall": 0.51,
-        "id": 49.78
+        "id": 49.78,
+        "linings": {
+          "standard": 49.53,
+          "double": 49.28
+        }
       },
       {
         "size": 48,
@@ -6175,7 +6747,11 @@
         "psi": null,
         "od": 50.8,
         "wall": 0.58,
-        "id": 49.64
+        "id": 49.64,
+        "linings": {
+          "standard": 49.39,
+          "double": 49.14
+        }
       },
       {
         "size": 48,
@@ -6183,7 +6759,11 @@
         "psi": null,
         "od": 50.8,
         "wall": 0.65,
-        "id": 49.5
+        "id": 49.5,
+        "linings": {
+          "standard": 49.25,
+          "double": 49.0
+        }
       },
       {
         "size": 48,
@@ -6191,7 +6771,11 @@
         "psi": null,
         "od": 50.8,
         "wall": 0.72,
-        "id": 49.36
+        "id": 49.36,
+        "linings": {
+          "standard": 49.11,
+          "double": 48.86
+        }
       },
       {
         "size": 48,
@@ -6199,7 +6783,11 @@
         "psi": null,
         "od": 50.8,
         "wall": 0.79,
-        "id": 49.22
+        "id": 49.22,
+        "linings": {
+          "standard": 48.97,
+          "double": 48.72
+        }
       },
       {
         "size": 48,
@@ -6207,7 +6795,11 @@
         "psi": null,
         "od": 50.8,
         "wall": 0.86,
-        "id": 49.08
+        "id": 49.08,
+        "linings": {
+          "standard": 48.83,
+          "double": 48.58
+        }
       },
       {
         "size": 48,
@@ -6215,7 +6807,11 @@
         "psi": null,
         "od": 50.8,
         "wall": 0.93,
-        "id": 48.94
+        "id": 48.94,
+        "linings": {
+          "standard": 48.69,
+          "double": 48.44
+        }
       },
       {
         "size": 54,
@@ -6223,7 +6819,11 @@
         "psi": null,
         "od": 57.56,
         "wall": 0.57,
-        "id": 56.42
+        "id": 56.42,
+        "linings": {
+          "standard": 56.17,
+          "double": 55.92
+        }
       },
       {
         "size": 54,
@@ -6231,7 +6831,11 @@
         "psi": null,
         "od": 57.56,
         "wall": 0.65,
-        "id": 56.26
+        "id": 56.26,
+        "linings": {
+          "standard": 56.01,
+          "double": 55.76
+        }
       },
       {
         "size": 54,
@@ -6239,7 +6843,11 @@
         "psi": null,
         "od": 57.56,
         "wall": 0.73,
-        "id": 56.1
+        "id": 56.1,
+        "linings": {
+          "standard": 55.85,
+          "double": 55.6
+        }
       },
       {
         "size": 54,
@@ -6247,7 +6855,11 @@
         "psi": null,
         "od": 57.56,
         "wall": 0.81,
-        "id": 55.94
+        "id": 55.94,
+        "linings": {
+          "standard": 55.69,
+          "double": 55.44
+        }
       },
       {
         "size": 54,
@@ -6255,7 +6867,11 @@
         "psi": null,
         "od": 57.56,
         "wall": 0.89,
-        "id": 55.78
+        "id": 55.78,
+        "linings": {
+          "standard": 55.53,
+          "double": 55.28
+        }
       },
       {
         "size": 54,
@@ -6263,7 +6879,11 @@
         "psi": null,
         "od": 57.56,
         "wall": 0.97,
-        "id": 55.62
+        "id": 55.62,
+        "linings": {
+          "standard": 55.37,
+          "double": 55.12
+        }
       },
       {
         "size": 54,
@@ -6271,7 +6891,11 @@
         "psi": null,
         "od": 57.56,
         "wall": 1.05,
-        "id": 55.46
+        "id": 55.46,
+        "linings": {
+          "standard": 55.21,
+          "double": 54.96
+        }
       }
     ]
   }

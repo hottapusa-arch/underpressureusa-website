@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Water Loss Calculator | Under Pressure USA</title>
+<meta name="description" content="Calculate US gallons lost from average GPM and duration, or estimate leak flow from opening size and pressure difference.">
+<link rel="stylesheet" href="/style.css">
+<style>
+*{box-sizing:border-box}
+body.cutter-page{margin:0;background:#0a1016;color:#f1f5fa;font-family:Inter,system-ui,sans-serif;line-height:1.6}
+.cutter-page .site-header{position:relative;inset:auto;display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:1rem max(1.25rem,calc((100% - 1160px)/2));background:#090e14;backdrop-filter:none}
+.cutter-page .brand img{display:block;width:4.25rem;height:auto}
+.cutter-page .site-header nav{display:flex;flex-wrap:wrap;gap:1rem}
+.cutter-page a{color:#68baff;text-underline-offset:.2em}
+.cutter-page main{width:min(1100px,calc(100% - 2.5rem));margin:0 auto;padding:clamp(2rem,6vw,4.4rem) 0 4rem}
+.cutter-intro{max-width:760px;margin-bottom:2rem}
+.cutter-intro .eyebrow{color:#68baff}
+.cutter-page h1{font:400 clamp(2.65rem,7.5vw,6.2rem)/.98 Anton,Impact,sans-serif;text-transform:uppercase;letter-spacing:.01em;margin:.65rem 0 1.05rem;color:#f4f7fb}
+.cutter-page h2{font-size:clamp(1.3rem,2vw,1.65rem);line-height:1.25;margin:0 0 .85rem}
+.cutter-page p{margin:.55rem 0 1rem}
+.cutter-panels{display:grid;grid-template-columns:1.1fr 1fr;gap:1rem;align-items:start}
+.cutter-panel{padding:clamp(1rem,3vw,1.75rem);background:#111a24;border:1px solid #304052;border-radius:.75rem;min-width:0}
+.cutter-inputs{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin:1rem 0 1.25rem}
+.cutter-page label{display:block;color:#f1f5fa;font-size:.93rem;font-weight:700}
+.cutter-page input,.cutter-page select{width:100%;margin-top:.3rem;min-height:2.8rem;background:#09111b;color:#f1f5fa;border:1px solid #637488;border-radius:.35rem;padding:.5rem .65rem;font:inherit}
+.cutter-page select{max-width:12rem}
+#hydro-allowance-unit{max-width:none}
+.cutter-page small,.cutter-muted{color:#bccad8;font-size:.89rem}
+.cutter-actions{display:flex;flex-wrap:wrap;gap:.55rem}
+.cutter-page button{padding:.6rem .9rem;min-height:2.8rem;border:1px solid #637488;border-radius:.35rem;background:#152535;color:#f1f5fa;font:inherit;font-weight:700;cursor:pointer}
+.cutter-page button[type=submit]{background:#1388e6;border-color:#70bdff;color:#071624}
+.cutter-page :focus-visible{outline:3px solid #91ceff;outline-offset:3px}
+.cutter-error{color:#ffb3ab;font-weight:700;min-height:1.65rem}
+.cutter-results{margin:0}
+.cutter-results div{padding:.75rem 0;border-bottom:1px solid #304052}
+.cutter-results div:last-child{border:0}
+.cutter-results dt{font-weight:700}
+.cutter-results dd{margin:0;font-size:clamp(1.55rem,4vw,2.3rem);line-height:1.2;color:#8dceff;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+.cutter-notes{max-width:790px;margin:2rem 0 0}
+.cutter-notes summary{cursor:pointer;font-weight:700}
+.cutter-notes details{border-block-start:1px solid #304052;padding-top:.8rem;margin-top:1rem}
+.cutter-notes ul{padding-left:1.35rem}
+.cutter-notes code{overflow-wrap:anywhere}
+@media(max-width:760px){.cutter-panels{grid-template-columns:1fr}}
+@media(max-width:390px){.cutter-inputs{grid-template-columns:1fr}}
+.cutter-results [hidden]{display:none}
+</style>
+
+<script src="/assets/water-loss.js" defer></script>
+<link rel="stylesheet" href="/assets/calculator-result-share.css">
+<script src="/assets/calculator-result-share.js?v=20261207-web" defer></script>
+<link rel="stylesheet" href="/assets/field-tools-jobs.css?v=20261207-web">
+<script src="/assets/field-tools-jobs.js?v=20261207-web" defer></script>
+<link rel="canonical" href="https://underpressureusa.us/water-loss-calculator">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-RQNLJW3FHK"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-RQNLJW3FHK');
+</script>
+</head>
+<body data-tool-page class="cutter-page">
+<header class="site-header">
+  <a class="brand" href="/" aria-label="Under Pressure USA home"><img src="/assets/images/logo.png" alt="Under Pressure USA"></a>
+  <nav aria-label="Main navigation"><a href="/learn">Learn</a><a href="/shop">Shop</a></nav>
+</header>
+<main>
+  <header class="cutter-intro">
+    <h1>Water Loss</h1>
+    <p>Enter an average leak rate or estimate GPM from an opening. Add a duration to get total gallons lost.</p>
+    <p><a href="/field-tools">← All Field Tools</a></p>
+  </header>
+  <div class="cutter-panels">
+    <section class="cutter-panel" aria-labelledby="loss-inputs">
+      <h2 id="loss-inputs">Leak inputs</h2>
+      <form id="loss-form" autocomplete="off">
+        <label for="loss-mode">Flow input</label>
+        <select id="loss-mode"><option value="known">Enter known or estimated GPM</option><option value="round hole">Estimate from a round hole</option><option value="split">Estimate from a split</option></select>
+        <fieldset data-loss-mode="known"><legend>Average flow</legend>
+          <label for="loss-source">Rate source</label><select id="loss-source"><option value="known">Known rate</option><option value="estimated">Estimated rate</option></select>
+          <label for="loss-gpm">Leak rate (GPM)</label><input id="loss-gpm" type="number" min="0" step="any" inputmode="decimal" required>
+        </fieldset>
+        <fieldset data-loss-mode="round hole" hidden disabled><legend>Round opening</legend>
+          <label for="loss-diameter">Hole diameter (in.)</label><input id="loss-diameter" type="number" min="0" step="any" inputmode="decimal" required>
+        </fieldset>
+        <fieldset data-loss-mode="split" hidden disabled><legend>Approximate split</legend>
+          <div class="cutter-inputs">
+            <div><label for="loss-length">Length (in.)</label><input id="loss-length" type="number" min="0" step="any" inputmode="decimal" required></div>
+            <div><label for="loss-width">Average open width (in.)</label><input id="loss-width" type="number" min="0" step="any" inputmode="decimal" required></div>
+          </div>
+        </fieldset>
+        <div id="loss-pressure-group" hidden>
+          <label for="loss-pressure">Pressure difference during the leak (psi)</label>
+          <input id="loss-pressure" type="number" min="0" step="any" inputmode="decimal" required disabled>
+          <small>For discharge to open air, use the gauge pressure at the leak during flow. Account for backpressure if present.</small>
+        </div>
+        <div class="cutter-inputs">
+          <div><label for="loss-duration">Leak duration (optional)</label><input id="loss-duration" type="number" min="0" step="any" inputmode="decimal"></div>
+          <div><label for="loss-units">Time unit</label><select id="loss-units"><option value="minutes">Minutes</option><option value="hours" selected>Hours</option><option value="days">Days</option></select></div>
+        </div>
+        <div class="cutter-actions">
+          <button type="submit">Calculate</button>
+          <button type="button" id="loss-example">Load example</button>
+          <button type="reset">Clear</button>
+        </div>
+        <p id="loss-error" class="cutter-error" role="alert"></p>
+      </form>
+      <div class="calculator-job-note">
+        <label for="calculator-job-note">Job note <small>(optional)</small></label>
+        <textarea id="calculator-job-note" maxlength="400" rows="2" aria-describedby="calculator-job-note-help" placeholder="Example: Park Street, leak isolated at 3:15 PM"></textarea>
+        <small id="calculator-job-note-help">Include a location or detail the crew needs. This goes with your results when you share them.</small>
+      </div>
+      <noscript><p>Enable JavaScript to use the calculator.</p></noscript>
+    </section>
+    <section class="cutter-panel" aria-labelledby="loss-answer">
+      <h2 id="loss-answer">Water loss results</h2>
+      <div aria-live="polite" aria-atomic="true">
+        <p id="loss-prompt" class="cutter-muted">Enter the leak details and select Calculate.</p>
+        <dl id="loss-results" class="cutter-results" hidden>
+          <div data-primary-result hidden><dt id="loss-total-label">Total gallons lost</dt><dd id="loss-total"></dd></div>
+          <div data-primary-result><dt id="loss-rate-label">Leak rate</dt><dd id="loss-rate"></dd></div>
+        </dl>
+        <p id="loss-warning" hidden>Approximate orifice estimate. It assumes steady pressure and opening size. Irregular or obstructed breaks can flow differently.</p>
+      </div>
+      <div class="jobs-result-actions">
+      <details class="result-share jobs-save-panel" data-jobs-panel hidden>
+        <summary>Save to My Jobs</summary>
+        <form data-jobs-save hidden>
+          <label>Job <select name="job" required></select></label>
+          <fieldset data-jobs-quick hidden disabled>
+            <legend>New job</legend>
+            <label>Job name <input name="newJobName" maxlength="120"></label>
+            <label>Town <input name="newJobTown" maxlength="100"></label>
+            <label>Street <input name="newJobStreet" maxlength="160"></label>
+          </fieldset>
+          <button type="submit">Save calculation</button>
+          <p role="status"></p>
+        </form>
+      </details>
+      <details class="result-share" data-result-share="waterLoss" data-form-id="loss-form" data-result-id="loss-results" data-title="Water Loss Calculator" data-url="https://underpressureusa.us/water-loss-calculator" hidden>
+        <summary>Share Results</summary>
+        <div class="result-share-panel">
+          <label for="calculator-result-preview">Message preview</label>
+          <textarea id="calculator-result-preview" data-result-preview rows="9" readonly></textarea>
+          <div class="result-share-actions">
+            <button type="button" data-result-native hidden>Share…</button>
+            <button type="button" data-result-text>Text results</button>
+            <button type="button" data-result-email>Email results</button>
+            <button type="button" data-result-copy>Copy results</button>
+          </div>
+          <p class="result-share-status" data-result-status role="status"></p>
+        </div>
+      </details>
+      </div>
+    </section>
+  </div>
+  <section class="cutter-notes" aria-labelledby="loss-notes">
+    <h2 id="loss-notes">What the estimate assumes</h2>
+    <p>Total US gallons = average GPM × elapsed minutes. For an estimated leak rate, the model uses a discharge coefficient of 0.62 and the estimated open area. A long split or major break can change shape or pressure while flowing.</p>
+    <p><a href="https://www.usbr.gov/tsc/techreferences/mands/wmm/chap02_08.html">U.S. Bureau of Reclamation orifice flow reference</a></p>
+  </section>
+</main>
+</body>
+</html>

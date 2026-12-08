@@ -18,9 +18,26 @@ function gtag(){dataLayer.push(arguments);}
 gtag('js', new Date());
 gtag('config', 'G-RQNLJW3FHK');
 </script>
+<script src="/assets/cast-iron-od.js" defer></script>
 <script src="/assets/pipe-spec-finder-standards.js" defer></script>
 <link rel="stylesheet" href="/assets/field-tool-share.css">
 <script src="/assets/field-tool-share.js" defer></script>
+<style>
+/* Keep text large enough to avoid iPhone focus zoom. */
+#cast-od-form :is(input, select) {font-size:max(16px, 1rem)}
+#cast-od-form input {
+  display:block;
+  width:100%;
+  min-height:2.8rem;
+  margin-top:.25rem;
+  padding:.45rem;
+  border:1px solid #637488;
+  border-radius:.35rem;
+  background:#09111b;
+  color:#f1f5fa;
+  font-family:inherit;
+}
+</style>
 </head>
 <body class="field-tools-page">
 <header class="site-header">
@@ -60,6 +77,21 @@ gtag('config', 'G-RQNLJW3FHK');
 <noscript><p>Enable JavaScript to look up pipe specs.</p></noscript>
 <p class="pipe-status" id="pipe-status" role="status">Loading pipe dimensions and class tables…</p>
 <div id="pipe-results" class="tools-grid" aria-label="Pipe specification results"></div>
+<section class="tool-note" aria-labelledby="cast-od-title">
+  <h2 id="cast-od-title">Look up a measured pipe OD</h2>
+  <p>Compare historical pit-cast iron (Classes A–D, 3–24 in.) and other catalog pipe. An OD match alone cannot confirm material, wall, or allowable pressure.</p>
+  <form id="cast-od-form">
+    <div class="pipe-fields">
+      <label>Barrel OD (in.) <input name="od" type="number" min=".01" step="any" inputmode="decimal" required></label>
+      <label>Measured wall (optional, in.) <input name="wall" type="number" min=".01" step="any" inputmode="decimal"></label>
+      <label>Material <select name="scope"><option value="all">Compare possible materials</option><option value="cast">Known cast iron</option></select></label>
+    </div>
+    <p>Wall filters historical cast iron results only. Measure the barrel away from the bell.</p>
+    <button type="submit">Find OD matches</button>
+    <p role="status"></p>
+    <ul data-cast-matches></ul>
+  </form>
+</section>
 <section class="tool-note" aria-labelledby="pipe-notes">
   <h2 id="pipe-notes">What to verify at the job</h2>
   <p>Start with the printline. C900, D2241, and C906 can use different OD series. A nominal size or DR by itself can match several pipes. Ductile iron markings such as <strong>PC 350</strong> and <strong>thickness class 52</strong> identify different things.</p>

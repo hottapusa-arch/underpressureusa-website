@@ -10,8 +10,8 @@ const resultFields = {
     ],
     outputs: [
       ['Calculated bore', 'pipe-id-result'],
-      ['Travel from first tooth contact', 'tooth-travel-result'],
-      ['Travel from first pilot contact', 'pilot-travel-result', 'pilot'],
+      ['Cutter travel from first contact', 'tooth-travel-result'],
+      ['Pilot travel from first contact', 'pilot-travel-result', 'pilot'],
     ],
   },
   lineStop: {
@@ -45,6 +45,23 @@ const resultFields = {
       ['Static pressure change from A', 'pressure-change'],
       ['Estimated static pressure at B', 'pressure-b', 'pressure-a'],
     ],
+  },
+  waterLoss: {
+    inputs: [
+      ['Flow input', 'loss-mode'],
+      ['Entered rate source', 'loss-source'],
+      ['Entered average rate', 'loss-gpm', 'GPM'],
+      ['Hole diameter', 'loss-diameter', 'in.'],
+      ['Split length', 'loss-length', 'in.'],
+      ['Average open width', 'loss-width', 'in.'],
+      ['Pressure difference during leak', 'loss-pressure', 'psi'],
+      ['Duration', 'loss-duration', '@loss-units'],
+    ],
+    outputs: [
+      ['Calculated leak rate', 'loss-rate'],
+      ['Total based on entered inputs', 'loss-total'],
+    ],
+    warning: 'loss-warning',
   },
   hydrotest: {
     inputs: [
@@ -114,7 +131,7 @@ const resultFields = {
 const byId = id => document.getElementById(id);
 const inputText = id => {
   const input = byId(id);
-  return input.disabled ? '' : input.value.trim();
+  return input.matches(':disabled') ? '' : input.value.trim();
 };
 
 function resultMessage(config, title, url, note) {

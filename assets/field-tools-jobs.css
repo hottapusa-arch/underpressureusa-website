@@ -30,3 +30,11 @@
 .jobs-work-item{border:1px solid #425b74;border-radius:.4rem;padding:0 .65rem;margin:.45rem 0}
 .jobs-work-item > details{border-top:1px solid #304052;padding-left:.55rem}
 .jobs-work-item summary{overflow-wrap:anywhere}
+
+.jobs-photos {margin-block:1rem;border:1px solid #40576c;border-radius:.55rem;padding:.75rem}
+.jobs-photos summary {font-weight:800;cursor:pointer}
+.jobs-photo-grid {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,9rem),1fr));gap:.75rem}
+.jobs-photo-grid img {width:100%;max-width:16rem;height:8rem;object-fit:contain;background:#09111a}
+.jobs-photos a {display:inline-block;margin:.35rem;color:#9dd5ff}
+.jobs-photos label {display:block}
+.jobs-photos .jobs-actions input[type=file] {max-width:100%}

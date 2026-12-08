@@ -33,7 +33,7 @@
 .cutter-page .cutter-results > [data-primary-result] > dd:not([data-result-detail]) {
   margin-top:.2rem;
   color:#c3e8ff;
-  font-size:clamp(2.15rem,10vw,3.15rem);
+  font-size:clamp(2.45rem,10vw,3.55rem);
   font-variant-numeric:tabular-nums;
 }
 .cutter-page .cutter-results > [data-primary-result] > dd + dt {margin-top:.75rem}

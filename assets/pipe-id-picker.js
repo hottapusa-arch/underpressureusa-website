@@ -12,6 +12,19 @@ for (const picker of document.querySelectorAll('[data-pipe-id-picker]')) {
   const button = document.getElementById('apply-' + prefix + '-id');
   const status = field('lookup-status');
   let catalog = [];
+  let previousRow;
+  const liningLabel = document.createElement('label');
+  liningLabel.textContent = 'Pipe lining';
+  const lining = document.createElement('select');
+  liningLabel.append(lining);
+  liningLabel.hidden = true;
+  button.before(liningLabel);
+
+  function choice(row) {
+    if (liningLabel.hidden) return row?.id;
+    if (lining.value === 'unlined') return row.id;
+    return row.linings?.[lining.value];
+  }
 
   function options(select, placeholder, values, format) {
     const choices = [...new Set(values)].sort((a, b) => a - b);
@@ -30,14 +43,25 @@ for (const picker of document.querySelectorAll('[data-pipe-id-picker]')) {
   }
 
   function describeId(product, row) {
-    return `${product.idLabel}: ${row.id.toFixed(3)} in. · ${product.label}, ${row.size} in. nominal, ${product.kind} ${row.class}`;
+    const label = liningLabel.hidden ? product.idLabel : lining.selectedOptions[0].textContent;
+    return `${label}: ${choice(row).toFixed(3)} in. · ${product.label}, ${row.size} in. nominal, ${product.kind} ${row.class}`;
   }
 
   function refreshPreview() {
     const product = selectedProduct();
     const row = selectedRow(product);
-    button.disabled = !row;
-    status.textContent = row ? describeId(product, row) : 'Choose a pipe type, nominal size, and class.';
+    liningLabel.hidden = !row || !product.id.startsWith('ductile-');
+    if (row !== previousRow) {
+      previousRow = row;
+      lining.replaceChildren(new Option('Choose lining', ''),
+        ...[['Standard cement mortar', 'standard'], ['Double cement mortar', 'double']]
+          .filter(([, key]) => row?.linings?.[key] !== undefined).map(([label, key]) => new Option(label, key)),
+        new Option('Unlined', 'unlined'));
+    }
+    button.disabled = choice(row) === undefined;
+    status.textContent = !row ? 'Choose a pipe type, nominal size, and class.'
+      : button.disabled ? (row.linings ? 'Choose the actual lining.' : 'Choose unlined or enter the measured ID for lined pipe.')
+        : describeId(product, row);
   }
 
   function selectSize() {
@@ -71,11 +95,12 @@ for (const picker of document.querySelectorAll('[data-pipe-id-picker]')) {
   });
   size.addEventListener('change', selectSize);
   pipeClass.addEventListener('change', refreshPreview);
+  lining.addEventListener('change', refreshPreview);
   button.addEventListener('click', () => {
     const product = selectedProduct();
     const row = selectedRow(product);
-    if (!row) return;
-    insideDiameter.value = String(row.id);
+    if (choice(row) === undefined) return;
+    insideDiameter.value = String(choice(row));
     insideDiameter.dispatchEvent(new Event('input', { bubbles: true }));
     summary.textContent = `${describeId(product, row)}. Verify the actual bore, including any lining or buildup.`;
     summary.hidden = false;

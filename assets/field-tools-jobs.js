@@ -22,6 +22,8 @@
     elevation: 'Water Pressure',
     headLoss: 'Water Pressure',
     hydrotest: 'Hydrotest',
+    fieldConversions: 'Field Conversions',
+    pumpHorsepower: 'Pump Horsepower',
     tankVolume: 'Tank Volume',
     nonRevenueWater: 'Non-Revenue Water',
     waterLoss: 'Water Loss',

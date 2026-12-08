@@ -46,6 +46,14 @@ const resultFields = {
       ['Estimated static pressure at B', 'pressure-b', 'pressure-a'],
     ],
   },
+  fieldConversions: {
+    inputs: [["Value", "field-value"], ["Starting unit", "field-unit"]],
+    outputs: [["Gallons per minute", "field-gpm-result"], ["Million gallons per day", "field-mgd-result"], ["Cubic feet per second", "field-cfs-result"], ["US gallons", "field-gal-result"], ["Cubic feet", "field-cf-result"]],
+  },
+  pumpHorsepower: {
+    inputs: [["Flow rate", "field-flow", "GPM"], ["Total dynamic head", "field-head", "ft"], ["Pump efficiency", "field-efficiency", "%"]],
+    outputs: [["Estimated pump shaft horsepower", "field-shaft-result"], ["Water horsepower", "field-hydraulic-result"]],
+  },
   tankVolume: {
     inputs: [
       ['Tank shape', 'tank-shape'],

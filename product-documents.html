@@ -31,6 +31,30 @@ main{padding-top:max(24px,env(safe-area-inset-top,0px));padding-bottom:max(48px,
 .filters a[aria-current="page"]{background:#214d70;border-color:#91ccff}
 #manufacturer,#od-unit{width:100%;min-height:48px;border:1px solid #71869f;border-radius:8px;background:#0c151f;color:inherit;padding:10px 12px;margin:6px 0;font:inherit}
 .od-matches{display:grid;gap:8px;padding:0 18px 12px}[hidden]{display:none!important}
+
+/* Shared product-reference presentation */
+#result-count{font-size:clamp(1.3rem,5vw,1.8rem);font-weight:850;color:#f5f7fc;margin:20px 0 8px;line-height:1.25}
+#od-status{font-size:1rem;color:#c1d9ef}
+.filters a{flex:1 1 145px;justify-content:center;text-align:center;line-height:1.3}
+details.panel{overflow:hidden}
+details.panel summary{font-size:1.15rem;line-height:1.4}
+details.panel[open] summary{border-bottom:1px solid #405267;margin-bottom:12px}
+details.panel summary small{font-size:.94rem;line-height:1.4;margin-top:4px}
+.od-matches{padding:0 14px 14px}
+.od-matches a{display:flex;flex-direction:column;align-items:flex-start;gap:4px;background:#142c42;border:1px solid #527c9d;padding:12px;text-decoration:none;overflow-wrap:anywhere}
+.od-range{font-size:clamp(1.35rem,5.4vw,1.8rem);font-weight:850;color:#b5dfff;line-height:1.2}
+.od-code{font-size:1rem;font-weight:650;color:#e5edf6}
+.od-link-label{font-size:.85rem;color:#c1d9ef}
+.od-match-heading{margin:0 0 3px;color:#c1d9ef;font-size:.92rem}
+.sponsor-slot{margin:20px 0;border:1px solid #53677d;border-radius:14px;background:#14212d;padding:14px}
+.sponsor-slot>a{display:flex;gap:12px;align-items:center;background:transparent;padding:8px 0;text-decoration:none}
+.sponsor-slot img{width:76px;height:60px;object-fit:contain;background:white;border-radius:6px;padding:5px}
+.sponsor-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.12em;color:#bdcad7;font-weight:750}
+.sponsor-name{font-size:1.1rem;font-weight:800;color:#f5f7fc}
+.sponsor-copy{font-size:.9rem;color:#c1d9ef}
+.sponsor-cta{font-size:.9rem;color:#a0d3ff;text-decoration:underline}
+.links a{font-weight:650;overflow-wrap:anywhere}
+@media(max-width:360px){main{padding-left:12px;padding-right:12px}.filters a{flex-basis:100%}}
 </style>
 <link rel="canonical" href="https://underpressureusa.us/product-documents">
 <meta name="description" content="Find official water and sewer product documentation for tapping sleeves, valves, repair clamps and couplings.">
@@ -86,6 +110,7 @@ main{padding-top:max(24px,env(safe-area-inset-top,0px));padding-bottom:max(48px,
 <a href="?category=valves&amp;type=all">All Valves</a>
 </nav>
 <nav class="filters" id="related-line-stop" aria-label="Related line stop documents" hidden><a id="related-line-stop-link" href="?category=sleeves&amp;type=line-stop">Browse Line Stop Sleeves &amp; Fittings</a></nav>
+<aside class="sponsor-slot" id="category-sponsor" aria-label="Paid sponsorship" hidden></aside>
 <p class="muted" id="result-count" role="status" hidden></p>
 <details class="panel" data-od-ranges="[[8.36,8.75,&quot;910-4308-060836&quot;,&quot;https://www.petersenproducts.com/sleeve-hot-tap-8-x-6-150-lb-flanged&quot;],[15.73,16.22,&quot;910-4316-101573&quot;,&quot;https://www.petersenproducts.com/sleeve-hot-tap-14-16-x-10-150-lb-flanged&quot;],[24.82,25.52,&quot;910-4324-122482&quot;,&quot;https://www.petersenproducts.com/sleeve-hot-tap-24-x-12-150-lb-flanged&quot;]]" data-category="sleeves" data-types="full-body" data-manufacturer="Petersen Products" data-model="910-4 Series" data-search="Petersen Products 910-4 Series steel flanged hot tapping sleeve"><summary>Petersen Products 910-4 Series <small>Flanged tapping sleeves</small></summary><div class="od-matches" hidden></div><div class="links"><a href="https://www.petersenproducts.com/hot-tappers/hot-tap-sleeves-saddles-1/hot-tap-sleeves-910-4-series-2" target="_blank" rel="noopener" data-document-type="product_page">Manufacturer sleeve catalog</a></div></details>
 <p class="muted" id="empty" hidden>No matching indexed documents (unindexed products may still be available). Try another category or clear the OD field to browse the full directory.</p>
@@ -2229,6 +2254,26 @@ const subtypeLinks = Object.hasOwn(typeLabels, category) ? typeLabels[category] 
 const requestedType = params.get('type');
 const type = subtypeLinks && (requestedType === 'all' || Object.hasOwn(subtypeLinks, requestedType)) ? requestedType : '';
 const showCategoryProducts = Boolean(category && (!subtypeLinks || type));
+// Optional paid placements: one per category, or directory for landing page.
+// Each entry: {name, url, copy, logo (optional), campaignId}. Empty slot stays hidden.
+const paidSponsors = {};
+const sponsor = paidSponsors[category || 'directory'];
+if (sponsor && sponsor.name && sponsor.url) {
+  const slot = document.getElementById('category-sponsor');
+  try {
+    const url = new URL(sponsor.url);
+    if (url.protocol !== 'https:') throw new Error('HTTPS sponsor URL required');
+    const label = document.createElement('div'); label.className='sponsor-label'; label.textContent='Paid sponsorship';
+    const link = document.createElement('a'); link.href=url.href; link.target='_blank'; link.rel='noopener sponsored';
+    if (sponsor.logo) {const logo = document.createElement('img'); logo.src=sponsor.logo;logo.alt='';link.append(logo);}
+    const body = document.createElement('div');
+    for(const [className,value] of [['sponsor-name',sponsor.name],['sponsor-copy',sponsor.copy],['sponsor-cta','Visit sponsor ↗']]) {
+      if(value){const item=document.createElement('div');item.className=className;item.textContent=value;body.append(item);}
+    }
+    link.append(body);slot.append(label,link);slot.hidden=false;
+    link.addEventListener('click',()=>{if(typeof gtag==='function')gtag('event','product_sponsor_click',{sponsor_name:sponsor.name,sponsor_campaign:sponsor.campaignId||'',fitting_category:category||'directory'});});
+  } catch (_) { slot.hidden=true; }
+}
 
 if (category) {
   const heading = subtypeLinks && Object.hasOwn(subtypeLinks, type) ? subtypeLinks[type] : labels[category];
@@ -2293,6 +2338,7 @@ function renderResults() {
       matches.replaceChildren();
       if (!matches.hidden) {
         matchedRows += odRows.length;
+        const heading = document.createElement('p');heading.className='od-match-heading';heading.textContent='Published OD matches · verify application'; matches.append(heading);
         element.open = true;
         for (const [lo,hi,code,url] of odRows) {
           const a = document.createElement('a');
@@ -2300,7 +2346,10 @@ function renderResults() {
           a.target = '_blank';
           a.rel = 'noopener';
           a.dataset.documentType = 'catalog'; a.dataset.catalogCode = code;
-          a.textContent = code + ' · OD ' + lo.toFixed(2) + '–' + hi.toFixed(2) + ' in.';
+          const range = document.createElement('span');range.className='od-range';range.textContent=lo.toFixed(2)+'–'+hi.toFixed(2)+' in.';
+          const itemCode = document.createElement('span');itemCode.className='od-code';itemCode.textContent=code;
+          const label = document.createElement('span');label.className='od-link-label';label.textContent='View catalog source ↗';
+          a.append(range,itemCode,label);
           matches.append(a);
         }
       }

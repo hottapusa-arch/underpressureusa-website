@@ -69,6 +69,30 @@
       return;
     }
 
+    const timed = field('minutes').value !== '';
+    const hasInflow = field('inflow').value !== '';
+    const minutes = number('minutes');
+    if ((timed || hasInflow) && (!timed || !hasEnd || start <= end || !(minutes > 0))) {
+      field('error').textContent = 'For a pump drawdown test, enter a lower ending depth and elapsed minutes greater than zero.';
+      return;
+    }
+    for (const key of ['rate','pump']) {
+      field(key+'-result').parentElement.hidden = true;
+      field(key+'-result').textContent = '';
+    }
+    if (timed) {
+      const gpm = change * (metric ? 264.172052 : 1) / minutes;
+      const pump = hasInflow ? gpm + number('inflow') : null;
+      if (!Number.isFinite(gpm) || (hasInflow && (!Number.isFinite(pump) || number('inflow') < 0))) {
+        field('error').textContent = 'Check elapsed time and inflow.'; return;
+      }
+      show('rate', gpm, 'GPM');
+      field('rate-result').parentElement.hidden = false;
+      if (hasInflow) {
+        show('pump', pump, 'GPM');
+        field('pump-result').parentElement.hidden = false;
+      }
+    }
     show('start', startingVolume, unit);
     show('capacity', capacity, unit);
     field('end-result').parentElement.hidden = !hasEnd;
@@ -86,7 +110,7 @@
   });
 
   field('example').addEventListener('click', () => {
-    for (const [name, value] of Object.entries({shape:'rect', unit:'ft', length:10, width:8, height:6, start:5, end:3})) {
+    for (const [name, value] of Object.entries({shape:'rect', unit:'ft', length:10, width:8, height:6, start:5, end:3, minutes:'', inflow:''})) {
       field(name).value = value;
     }
     refresh();
@@ -94,3 +118,4 @@
   });
   refresh();
 })();
+

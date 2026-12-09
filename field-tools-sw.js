@@ -1,7 +1,7 @@
 'use strict';
 
 const CACHE_PREFIX = 'upusa-field-tools-';
-const CACHE_NAME = CACHE_PREFIX + 'v29';
+const CACHE_NAME = CACHE_PREFIX + 'v30';
 const pages = new Set([
   '/field-tools',
   '/product-documents',
@@ -102,3 +102,4 @@ self.addEventListener('fetch', event => {
       ?? new Response('Open Field Tools while online to download the offline tools.', { status: 503 });
   })());
 });
+

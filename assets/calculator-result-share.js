@@ -64,12 +64,16 @@ const resultFields = {
       ['Inside tank height', 'tank-height', '@tank-unit'],
       ['Starting water depth', 'tank-start', '@tank-unit'],
       ['Ending water depth', 'tank-end', '@tank-unit'],
+      ['Elapsed time', 'tank-minutes', 'min'],
+      ['Average inflow', 'tank-inflow', 'GPM'],
     ],
     outputs: [
       ['Starting water volume', 'tank-start-result'],
       ['Full tank capacity', 'tank-capacity-result'],
       ['Ending water volume', 'tank-end-result'],
       ['Volume change', 'tank-change-result'],
+      ['Net drawdown rate', 'tank-rate-result'],
+      ['Estimated pump discharge', 'tank-pump-result'],
     ],
   },
   nonRevenueWater: {
@@ -359,3 +363,4 @@ for (const panel of document.querySelectorAll('[data-result-share]')) {
   renderDock();
   refreshShare();
 }
+

@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Tank Volume Calculator | Under Pressure USA</title>
+<title>Tank Volume &amp; Wet Well Drawdown | Under Pressure USA</title>
 <meta name="description" content="Calculate water volume, full capacity, and drawdown or refill for rectangular and vertical round tanks.">
 <link rel="stylesheet" href="/style.css">
 <style>
@@ -57,11 +57,11 @@ body.cutter-page{margin:0;background:#0a1016;color:#f1f5fa;font-family:Inter,sys
 .tank-cutaway i{position:absolute;bottom:0;right:15%;height:var(--fill,55%);border-left:2px dashed #f1f5fa}
 </style>
 
-<script src="/assets/tank-volume.js" defer></script>
+<script src="/assets/tank-volume.js?v=2" defer></script>
 <link rel="stylesheet" href="/assets/calculator-result-share.css">
-<script src="/assets/calculator-result-share.js?v=tank-volume-1" defer></script>
+<script src="/assets/calculator-result-share.js?v=tank-volume-2" defer></script>
 <link rel="stylesheet" href="/assets/field-tools-jobs.css?v=20261207-web">
-<script src="/assets/field-tools-jobs.js?v=tank-volume-1" defer></script>
+<script src="/assets/field-tools-jobs.js?v=tank-volume-2" defer></script>
 <link rel="canonical" href="https://underpressureusa.us/tank-volume-calculator">
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-RQNLJW3FHK"></script>
 <script>
@@ -78,7 +78,7 @@ gtag('config', 'G-RQNLJW3FHK');
 </header>
 <main>
   <header class="cutter-intro">
-    <h1>Tank Volume</h1>
+    <h1>Tank Volume &amp; Wet Well Drawdown</h1>
     <p>Calculate water in a rectangular or vertical round tank, then compare two levels to see how much was added or drawn down.</p>
     <p><a href="/field-tools">← All Field Tools</a></p>
   </header>
@@ -104,6 +104,12 @@ gtag('config', 'G-RQNLJW3FHK');
           <div><label for="tank-end">Ending water depth (optional) <span data-tank-unit>(ft)</span></label><input id="tank-end" type="number" min="0" step="any" inputmode="decimal"></div>
         </div>
         <p class="cutter-muted">Leave ending depth blank for a single reading. Measure both depths from the same point.</p>
+        <h3>Wet well pump test (optional)</h3>
+        <div class="cutter-inputs">
+          <div><label for="tank-minutes">Elapsed minutes</label><input id="tank-minutes" type="number" min="0" step="any" inputmode="decimal" placeholder="2.5"></div>
+          <div><label for="tank-inflow">Average inflow (US GPM)</label><input id="tank-inflow" type="number" min="0" step="any" inputmode="decimal" placeholder="0 if confirmed"></div>
+        </div>
+        <p class="cutter-muted">Enter ending depth and elapsed time for net drawdown. Enter measured inflow (or zero if confirmed) for estimated pump discharge. Assumes constant cross-section and no other flow paths. Follow your site's approved test procedure; do not enter a wet well.</p>
         <div class="cutter-actions">
           <button type="submit">Calculate</button>
           <button type="button" id="tank-example">Load example</button>
@@ -119,10 +125,12 @@ gtag('config', 'G-RQNLJW3FHK');
       <noscript><p>Enable JavaScript to use the calculator.</p></noscript>
     </section>
     <section class="cutter-panel" aria-labelledby="tank-answer">
-      <h2 id="tank-answer">Tank volume results</h2>
+      <h2 id="tank-answer">Tank volume and drawdown results</h2>
       <div aria-live="polite" aria-atomic="true">
         <p id="tank-prompt" class="cutter-muted">Enter your tank measurements and select Calculate.</p>
         <dl id="tank-results" class="cutter-results" hidden>
+          <div hidden><dt>Estimated pump discharge</dt><dd id="tank-pump-result"></dd></div>
+          <div hidden><dt>Net drawdown rate</dt><dd id="tank-rate-result"></dd></div>
           <div data-primary-result><dt>Starting water volume</dt><dd id="tank-start-result"></dd></div>
           <div><dt>Full tank capacity</dt><dd id="tank-capacity-result"></dd></div>
           <div hidden><dt>Ending water volume</dt><dd id="tank-end-result"></dd></div>
@@ -144,7 +152,7 @@ gtag('config', 'G-RQNLJW3FHK');
           <p role="status"></p>
         </form>
       </details>
-      <details class="result-share" data-result-share="tankVolume" data-form-id="tank-form" data-result-id="tank-results" data-title="Tank Volume Calculator" data-url="https://underpressureusa.us/tank-volume-calculator" hidden>
+      <details class="result-share" data-result-share="tankVolume" data-form-id="tank-form" data-result-id="tank-results" data-title="Tank Volume &amp; Wet Well Drawdown" data-url="https://underpressureusa.us/tank-volume-calculator" hidden>
         <summary>Share Results</summary>
         <div class="result-share-panel">
           <label for="calculator-result-preview">Message preview</label>
@@ -169,3 +177,4 @@ gtag('config', 'G-RQNLJW3FHK');
 </main>
 </body>
 </html>
+

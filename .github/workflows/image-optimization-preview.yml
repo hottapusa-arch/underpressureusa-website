@@ -27,3 +27,30 @@ jobs:
           assert Path('assets/images/home-optimized/field-0468-mobile.webp').is_file()
           print('All 25 image references and mobile hero validated')
           PY
+      - name: Render homepage previews
+        run: |
+          npm install --no-save playwright
+          npx playwright install --with-deps chromium
+          python -m http.server 8000 > /tmp/upusa-server.log 2>&1 &
+          mkdir -p previews
+          node - <<'JS'
+          const {chromium}=require('playwright');
+          (async()=>{
+            const browser=await chromium.launch({headless:true});
+            for(const [name,width,height] of [['mobile',390,844],['desktop',1440,900]]){
+              const page=await browser.newPage({viewport:{width,height}});
+              await page.goto('http://localhost:8000/',{waitUntil:'networkidle'});
+              await page.evaluate(async()=>{for(const i of document.images)i.loading='eager';await Promise.all([...document.images].map(i=>i.decode().catch(()=>{})));});
+              const broken=await page.evaluate(()=>[...document.images].filter(i=>!i.naturalWidth).map(i=>i.src));
+              if(broken.length)throw Error(JSON.stringify(broken));
+              await page.screenshot({path:'previews/'+name+'.png',fullPage:true});
+              await page.close();
+            }
+            await browser.close();
+          })().catch(e=>{console.error(e);process.exit(1)});
+          JS
+      - uses: actions/upload-artifact@v4
+        with:
+          name: homepage-visual-preview
+          path: previews/
+          retention-days: 7

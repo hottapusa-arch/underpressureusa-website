@@ -26,7 +26,7 @@
         return response.json();
       }).then((records) => records.map((record) => {
         const title = words(record.title);
-        const aliases = record.aliases.map(phrase);
+        const aliases = (Array.isArray(record.aliases) ? record.aliases : []).map(phrase);
         return {
           ...record,
           titlePhrase: title.join(" "),

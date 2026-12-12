@@ -27,6 +27,15 @@ jobs:
               ('assets/images/complete-eight-guide-bundle.png', 900, 88),
               ('assets/images/valve-insert-close.jpg', 1000, 82),
           ]
+          import re
+          html = Path('index.html').read_text()
+          known = {x[0] for x in targets}
+          for name in re.findall(r'<img\\b[^>]*?\\bsrc=["\\\']([^"\\\']+)["\\\']', html, re.I):
+              name = name.lstrip('/')
+              if name.startswith('assets/images/') and name not in known and Path(name).is_file():
+                  targets.append((name, 640 if 'cover' in name else 800, 85 if 'cover' in name else 78))
+                  known.add(name)
+          targets.append(('assets/images/Field-photos/field-0468.webp', 800, 72))
           out = Path('image-preview')
           out.mkdir(exist_ok=True)
           report = []
@@ -37,9 +46,9 @@ jobs:
                   original_size = im.size
                   im.thumbnail((width, width * 2), Image.Resampling.LANCZOS)
                   im = im.convert('RGBA' if 'A' in im.getbands() or 'transparency' in im.info else 'RGB')
-                  dest = out / (src.stem + '.webp')
+                  dest = out / (src.stem + ('-mobile' if name.endswith('field-0468.webp') and width == 800 else '') + '.webp')
                   im.save(dest, 'WEBP', quality=quality, method=6)
-                  report.append(dict(source=name, original_bytes=src.stat().st_size, optimized_bytes=dest.stat().st_size, original_dimensions=original_size, optimized_dimensions=im.size))
+                  report.append(dict(output=dest.name, source=name, original_bytes=src.stat().st_size, optimized_bytes=dest.stat().st_size, original_dimensions=original_size, optimized_dimensions=im.size))
           result = json.dumps(report, indent=2)
           print(result)
           (out / 'report.json').write_text(result)

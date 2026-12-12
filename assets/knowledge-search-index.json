@@ -5896,5 +5896,81 @@
       "Underwriter fire pump",
       "factory mutual"
     ]
+  },
+  {
+    "url": "/how-ul-awwa-standards-began",
+    "title": "How UL and AWWA Got Their Start",
+    "description": "From an 1881 waterworks meeting to a Chicago electrical lab, trace the origins of AWWA standards and UL listing through a hydrant specification.",
+    "headings": "Three requirements for one hydrant Twenty-two people in St. Louis A Chicago fair and a piece of insulation What the paperwork tells you",
+    "body": "Open Kennedy Valve’s brochure for its 5¼-inch Guardian K81A and find the suggested specifications. The buyer asks for UL listing, FM approval and conformance to AWWA C502. Three requirements, all for the same piece of iron. Why would anyone need all three? Start with the people buying pipe. Water departments had to tell competing foundries what they expected to receive. Insurance underwriters had a different job. They wanted evidence about the performance of the equipment protecting the property they insured. On March 29, 1881, 22 utility managers, engineers and operators gathered at Washington University in St. Louis. That meeting founded the American Water Works Association. AWWA dates its first committee on product standardization to that same year. It took another 27 years to reach an important vote. On May 12, 1908, the association adopted C100, its first standard, covering cast iron water pipes and special castings. Think of a city asking several foundries to price the same order. A common written specification gave each bidder a starting point and gave the city a basis for comparing the offers. AWWA formed its Standards Council in 1920. Today the distinction between C502 for dry-barrel fire hydrants and C503 for wet-barrel hydrants shows just how specific that shared language has become. In 1893 electrical engineer William Henry Merrill Jr. was in Chicago assessing fire risks at the World’s Columbian Exposition. He proposed an electrical testing laboratory to insurance underwriters. In 1894 he founded the Underwriters Electrical Bureau. Its first test, on March 24, involved noncombustible insulation. Underwriters Laboratories incorporated in Illinois in 1901. Its first safety standard, published in 1903, covered tin-clad fire doors. In 1906 UL began a label service that tied individual products to investigations in the laboratory and on the production line. Now a buyer had a way to connect an item delivered to the job with work done elsewhere. UL also develops standards. The organization’s 2022 announcement explains the division of work among UL Standards &amp; Engagement, UL Research Institutes and UL Solutions, which provides testing, inspection and certification. That history helps explain why the letters UL can appear beside both a standard number and a product listing. Back at the hydrant, C502 identifies the requirements the buyer wants the dry-barrel design to meet. UL listing is a separate certification claim. FM approval comes from another organization. A line in a suggested specification states what the buyer wants. To establish what was supplied, match the model and configuration to the supporting records and the edition the contract calls for. The same distinction matters in a museum. A patent date tells you when an inventor secured a particular claim. A standard’s adoption date tells you when a document came into use. Neither one tells you whether the hydrant in front of you carried a listing.",
+    "aliases": [
+      "infrastructure history",
+      "Underwriters Laboratories",
+      "American Water Works Association",
+      "William Merrill",
+      "UL listing",
+      "C502"
+    ]
+  },
+  {
+    "url": "/daniel-kennedy-straightway-valve",
+    "title": "Daniel Kennedy and the Straightway Valve",
+    "description": "Follow Kennedy Valve from Gold Street to Elmira and see how a 1902 valve design let two disks adjust to their seats.",
+    "headings": "From Gold Street to the Hudson One screw and two seats Room to rock The name stayed on the business",
+    "body": "Kennedy Valve traces its start to 1877, when Daniel Kennedy made gate valves in a shop on Gold Street in Lower Manhattan. The need for more space took the business upriver to Coxsackie in 1890. The firm became Kennedy Valve Manufacturing Company. Between that move and the next one, a patent issued to Daniel Kennedy of Brooklyn gives us a close look at what a valve designer worried about. U.S. Patent 709,491, dated September 23, 1902, deals with the last bit of movement before a straightway valve shuts. The drawing shows two disks set back to back like a wedge. The screw brings them down between inclined seating surfaces. As the assembly goes lower, the disks bear outward against the seats on either side of the water passage. Now put a small chip against one seat. One disk makes contact early. If the whole assembly stays rigid, turning the screw harder can concentrate the load on a small patch. Kennedy wanted the faces to have enough freedom to adjust while the mechanism still carried the force of the screw. Kennedy acknowledged that other designs already allowed some rocking. Look inside his drawings for broad curved bearing surfaces between the working parts. They let a disk tip slightly in different directions while spreading the thrust over a surface. A chip could still spoil a seal. The design addressed how the load traveled through the valve when the faces did not line up perfectly. In 1907 Kennedy built a plant on 20 acres in Elmira, New York. A brass foundry followed in 1920. Grinnell bought Kennedy in 1962. ITT acquired Grinnell in 1969, and McWane bought Kennedy Valve from ITT in 1988. That history gives a collector a reason to photograph the town name as carefully as the maker’s name. An Elmira address places a document in a different chapter of the business from a Coxsackie address, even when both say Kennedy.",
+    "aliases": [
+      "infrastructure history",
+      "Daniel Kennedy",
+      "straightway valve"
+    ]
+  },
+  {
+    "url": "/chapman-valve-george-johnston-hydrant",
+    "title": "Chapman Valve and George Johnston’s Hydrant",
+    "description": "A 1909 Chapman patent describes how an internal screw could keep a closed hydrant valve seated after a street collision.",
+    "headings": "A catalog full of choices What held the valve down? Two places to carry thrust The condition that matters",
+    "body": "Chapman Valve Manufacturing Company’s 1888 catalog paired gate valves and fire hydrants with an engineering appendix. By 1899 its price book ran to 400 pages. The contents separated iron-body gate valves with Babbitt seats from valves with removable bronze seats. A buyer ordering a Chapman valve still had choices to make about what went inside the casting. A decade later, a patent assigned to Chapman shows why the arrangement inside a hydrant could matter to everyone on the block. George W. Johnston of Springfield, Massachusetts, assigned his design to Chapman Valve Manufacturing Company of Indian Orchard. He filed on July 22, 1908. The patent issued July 20, 1909. Johnston described collisions that broke hydrants above ground and released the valves below. Water could keep running until someone isolated the supply. He asked whether a valve that was already shut could stay shut if the top lost its ability to hold the spindle in place. Find the spindle marked 14 on the drawing. At the upper end, screw 16 works against plate 13. Lower down, Johnston drew another engagement between screw 23 and nut 25. With the valve closed, the lower threads could restrain upward movement even if the upper connection failed. The spindle could also travel a limited distance lengthwise. Johnston used that movement to indicate valve position. The same long piece running down the hydrant gave the operator information at the top and carried force to the mechanism below. Johnston made his starting condition explicit. The valve had to be closed when the accident occurred. His proposal addressed keeping it there. That distinction separates this invention from an automatic shutoff that would close an already flowing hydrant. It also explains why a photograph of a broken barrel alone cannot tell the whole story.",
+    "aliases": [
+      "infrastructure history",
+      "Chapman Valve",
+      "George Johnston"
+    ]
+  },
+  {
+    "url": "/rensselaer-valve-sectional-hydrant",
+    "title": "Rensselaer Valve’s Breakable Hydrant Connection",
+    "description": "Ellis Rowe and Eric Rutledge designed a replaceable joint for sectional hydrants at Rensselaer Valve Company in Cohoes.",
+    "headings": "The curb divided the problem A joint in two sections A small bridge under load What the joint could settle",
+    "body": "Below grade, the hydrant had to stay firmly connected to the water system. Above grade, the outlets had to stand where a hose crew could reach them. That left a tall lever sticking out of the ground alongside moving traffic. Ellis L. Rowe of Round Lake and Eric A. Rutledge of North Troy filed a patent application in September 1937. They assigned it to Rensselaer Valve Company of Cohoes, New York. When the patent issued on September 6, 1938, its title included the words “or the like.” The inventors saw the same problem in lamp posts. Rowe and Rutledge gave earlier designers credit for dividing a hydrant into sections and connecting them with a part that could break. Their own contribution becomes clearer in the small detail views beside the main drawing. Figure 3 shows a supporting shoe. Figure 4 shows a separate block that sits in it. In one version the shoe supported the ends of the block while leaving the middle clear. A threaded hole took the connecting bolt. Picture a short bridge resting on two abutments. A pull at midspan bends the bridge. In the patent, the bolt applied that pull to the block. The threaded opening also reduced the amount of material at the middle. The inventors expected the block to carry normal loads and fracture under an unusually heavy impact. A second arrangement used the flange itself to support the block. In both cases, the piece intended to give way could be replaced separately. The economic argument was straightforward. A small broken casting cost less to renew than a buried hydrant body. The patent explains how the upper and lower sections could separate. Whether water escaped would also depend on the operating linkage, the main valve and what else the collision damaged. Compare the older Chapman patent, which follows the force down the spindle. The two drawings answer different questions about the same accident.",
+    "aliases": [
+      "infrastructure history",
+      "Rensselaer Valve",
+      "Ellis Rowe",
+      "Eric Rutledge"
+    ]
+  },
+  {
+    "url": "/ludlow-valve-john-whitehouse-hydrant",
+    "title": "Ludlow Valve and the Hydrant Gate That Could Lift",
+    "description": "John H. Whitehouse of Troy patented a way to hold a hydrant gate against its seat after the operator finished closing it.",
+    "headings": "A gate at the bottom How a wedge changes direction One last movement Read the drawing from the bottom",
+    "body": "The name on the patent is John H. Whitehouse of Troy, New York. The rights went to Ludlow Valve Manufacturing Company, also listed in Troy. The document describes the company as a New Jersey corporation. Those two states on the same page make sense once you separate the company’s location from its legal incorporation. Whitehouse filed his application on April 20, 1909. When the patent issued on April 2, 1912, the drawings showed why closing a gate and keeping it closed could be two separate mechanical problems. Start with a sliding gate beside a vertical seat. Lowering the gate brings it across the opening. To seal, the face also needs a push sideways against the seat. A pair of sloping surfaces can turn motion along the stem into that sideways push. The same slope can transmit force back the other way. Whitehouse explained that pressure on the gate could create a continuing upward force on the wedge carried by the stem. If that wedge backed away, the gate could lose seating pressure. In his preferred arrangement a collar on the stem engaged a lug on the back of the gate. The timing was the interesting part. After the gate seated, the final movement that opened the small drip valve also brought the collar into engagement. The drip valve gave water left in the barrel a way out. Whitehouse put that final movement to a second use by securing the wedge. When the hydrant was opened again, the mechanism could relieve the seating force before lifting the gate clear. A long stem dominates the first drawing. Cover the top half with a sheet of paper and the important geometry stands out at the bottom. Look for the two slopes and then the collar. In this Ludlow design, the small parts explain why the gate could remain seated after the operator walked away.",
+    "aliases": [
+      "infrastructure history",
+      "Ludlow Valve",
+      "John Whitehouse"
+    ]
+  },
+  {
+    "url": "/eddy-valve-john-knickerbacker-hydrants",
+    "title": "Eddy Valve and Two Hydrant Patents on One Day",
+    "description": "John Knickerbacker used a small auxiliary valve to change the pressure across a larger hydrant valve for Eddy Valve Company.",
+    "headings": "Troy on the application, Waterford on the assignment Why start small? Two ways to coordinate the drain What a collector can establish",
+    "body": "John Knickerbacker of Troy filed two fire hydrant applications on June 14, 1909. Both named Eddy Valve Company of Waterford, New York, as assignee. On May 2, 1911, the Patent Office issued numbers 990,989 and 990,990. Lay the drawings together and start at the water main. Both deal with compression hydrants in which water pressure helps hold the main valve against its seat. That makes for a useful closing force. It also leaves the operator working against the water when opening begins. Suppose there is a pressure difference of 60 pounds per square inch across a valve. On a projected area of ten square inches, that difference produces 600 pounds of force. Across one square inch it produces only 60. Those are example numbers to show the principle. They are independent of the actual dimensions of an Eddy hydrant. Knickerbacker put a small auxiliary valve in the larger one. The small opening admitted water to the standpipe first. As pressure built above the main valve, the difference across it fell. That reduced the force holding it shut. The effect depended on the standpipe being able to build pressure. In patent 990,989 the main valve, auxiliary valve and drip valve share a common operating stem and nut. Look for the central opening in main valve 40 and the smaller valve 41 that closes it. In 990,990 the drawing gives the drip mechanism a separate rod, numbered 6. A lever links that rod to the motion at the top. The operator still has one control. Inside, the motion follows two paths. The two grants put a name, company and date on closely related ideas. They also give a researcher a way to tell the layouts apart in a parts book. To connect either drawing to a particular hydrant in the street, the next useful document would be a dated Eddy catalog or a matching sectional drawing for that model.",
+    "aliases": [
+      "infrastructure history",
+      "Eddy Valve",
+      "John Knickerbacker"
+    ]
   }
 ]

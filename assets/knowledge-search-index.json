@@ -5796,5 +5796,55 @@
       "FAFSA",
       "financial aid"
     ]
+  },
+  {
+    "url": "/ryan-parker-hudson-water-tunnels",
+    "title": "Ryan and Parker’s Stacked Hudson River Tunnels",
+    "description": "How a New York subway contractor put two water tunnels in one trench and crossed the remains of an old dock.",
+    "headings": "Two tunnels and no tracks The dock that got in the way Building a tunnel afloat Where the two flows separated",
+    "body": "Stand at the river end of West 58th Street in 1904 and you could watch coal coming in for the subway. A second delivery passed under the pier. Hudson River water traveled inland below Twelfth Avenue to cool the steam plant. Warm water came back through a separate passage directly overhead. The Interborough Rapid Transit Company credited Ryan and Parker with foundation work and the condensing water tunnels. In cross section the lower opening was an oval 10 feet across by 8½ feet high. The return above it looked like a horseshoe. Both concrete passages occupied the same open cut. On the landward end, crews cut rock. Toward the river they worked in fill and mud behind a temporary enclosure called a cofferdam. Then the line of sheet piling ran into an old timber crib, part of the earlier dock front. The contractor had to get through that timber to close the enclosure. A wooden pneumatic caisson, a working chamber that used compressed air to keep water out, cut through the obstruction and became part of the wall. The old dock had effectively dictated a piece of the new construction equipment. Farther out, rock lay too deep to support the concrete directly. Crews drove piles to rock and sawed their tops off underwater. They built the river end of the tunnel in a floating box 65 feet long and 48 feet wide. Water ballast settled the assembly onto the piles. That floating box and the compressed-air chamber did different jobs. Look for the word caisson on an old drawing and the next question is what it carried. Here one gave workers access through an obstacle. The other delivered a piece of the finished waterway. Under the pier, screens could be lifted for cleaning. Timber conduits carried the warmer discharge away from the intake. The passages fit neatly together underground, but at the river the designers wanted as much separation as they could get. Drawing heated water straight back in would have reduced its usefulness for cooling.",
+    "aliases": [
+      "infrastructure history",
+      "Ryan & Parker",
+      "Hudson River"
+    ]
+  },
+  {
+    "url": "/alberger-condenser-company-hudson-river",
+    "title": "Alberger Condenser Company and the Subway’s River Pumps",
+    "description": "Why New York’s subway engineers sized a circulating pump for 10 million gallons a day and planned for a changing tide.",
+    "headings": "Where the steam went A pressure difference worth money Size it for low tide One engine down",
+    "body": "A subway train drew electricity. In the original New York plant, a steam engine turned the generator that supplied it. After the steam had pushed a piston, the power house still had a job for the river. The IRT named Alberger Condenser Company as its condensing equipment supplier. The Historic American Engineering Record identifies two Alberger jet condensers serving each main steam engine. In a jet condenser, cool water comes into direct contact with exhaust steam. As the steam turns to liquid, its volume shrinks dramatically. Lower pressure at the exhaust end lets an engine extract more work from expanding steam. Maintaining that low pressure takes equipment. A circulating pump moved the cooling water. A separate vacuum pump removed air that would otherwise collect in the condenser. The condenser’s low pressure also helped lift river water. Think of the difference between the pressure on the exposed river surface and the pressure inside the chamber. That difference could do some of the work the circulating pump would otherwise have to do. At low tide the surface of the Hudson was farther below the inlet to the condenser. At startup the plant might also lack the vacuum that normally helped move the water. The IRT specified enough pumping ability to deliver full flow over the entire lift without that help. The company put normal capacity at 10 million gallons per day per circulating pump. That works out to about 6,940 gallons a minute. It quoted 120 million gallons per day for the full group. Those figures describe equipment capacity. They tell us neither the volume pumped on a particular Tuesday nor the amount billed by the city. The pumps stood on basement foundations with their steam cylinders up where the operating engineer could supervise them. Cross connections let pumps serve other engines. A photograph shows rows of machinery. A piping plan would tell you which parts could keep working when one of those machines came apart for repairs.",
+    "aliases": [
+      "infrastructure history",
+      "Alberger",
+      "jet condensers"
+    ]
+  },
+  {
+    "url": "/john-van-vleck-walworth-power-house-piping",
+    "title": "John Van Vleck and the Walworth Power House Piping",
+    "description": "Follow New York subway boiler water from a 12-inch street service through tanks, heaters and a network of sectional piping.",
+    "headings": "A power house in sections Who supplied what Three ways in from the street Pay for the heat once",
+    "body": "Imagine taking a boiler out for work while the evening rush is building. How much of the power house has to come down with it? John Van Vleck, the IRT’s mechanical and construction engineer, helped answer that question before the first train ran. The Historic American Engineering Record describes his plan for six functional sections in the completed plant. Valves could separate a group of boilers and engines from the main system. With the right piping between groups, the operating crew had choices about which equipment to run. The IRT’s 1904 subcontractor list gives Walworth Manufacturing Company responsibility for steam, water and drip piping. Henry R. Worthington appears separately for boiler feed pumps and Wheeler Condenser Company for feed water heaters. Each firm shows up at a different point in the journey of the same water. The plans called for three incoming water services. The largest, 12 inches in diameter, entered at the southeast corner. The water passed through devices the engineers called fish traps, then meters, then into basement reservoir tanks. A float valve controlled the incoming supply to each tank. From the tanks onward, much of the piping repeated from section to section. The street connections were the exception. The IRT specified cast iron for the feed piping with a change to extra-heavy brass pipe and heavy cast-iron fittings above the floor on the runs to the boilers. Hot drainage from the high-pressure steam traps warmed water in the tanks. The feed pumps sent it through heaters that used exhaust steam from pumps. From there the water could go straight to the boilers or pick up still more heat from flue gases in equipment called an economizer. Trace a drip line on an old plant drawing and it might look like a minor drain. Follow it all the way to the tank and you can see why an operator cared where it ended. Every degree of warmth recovered there meant less work for the fire below the boiler.",
+    "aliases": [
+      "infrastructure history",
+      "Walworth",
+      "John Van Vleck",
+      "Worthington"
+    ]
+  },
+  {
+    "url": "/irt-subway-sumps-air-lifts",
+    "title": "How New York’s First Subway Drained Its Low Spots",
+    "description": "Air lifts, ejectors and electric pumps helped the IRT solve different drainage problems beneath the streets of New York.",
+    "headings": "Start with two elevations Ten sumps and six more places to pump A pump that lifted water with bubbles Where the yard met the tunnel",
+    "body": "Draw the bottom of a subway tunnel. Now draw the nearest sewer a few feet higher. You can run a pipe between the two, but the water on the track floor has no reason to climb it. Where the levels worked in its favor, New York’s Interborough Rapid Transit Company could drain by gravity through a line with traps and valves. Elsewhere, the designers put a collection well called a sump beside the tunnel wherever space allowed. They set the bottom below track floor level. Gravity got water into the well. Machinery took over from there. The 1904 account lists ten numbered sumps and a separate list of six other pumping locations. That distinction matters. Sump No. 1 was at the bottom of the City Hall loop. Location No. 1 was a cable tunnel beneath the subway at 23rd Street and Fourth Avenue. At City Hall an electric pump with three plungers sat in a room about 40 feet from the pit. The cable tunnel got an automatic compressed-air ejector. Match the wrong list to the equipment schedule and you put the wrong machine under the street. The well at 46th Street and Broadway was hard to reach. Engineers chose an air lift. Air introduced below the water level made the mixture in the rising pipe lighter than the surrounding column of water. The heavier water pushed the mixture upward. The attraction was the short list of moving parts down in the well. The IRT singled out the float and valve that controlled the lift. Compressors elsewhere still had to supply the air. At the center of the Harlem River crossing the engineers specified a different machine, an air-driven reciprocating pump. At the Lenox Avenue portal, stormwater from the yard could follow the grade underground. The plan called for large submerged centrifugal pumps driven by air engines. At Bergen Avenue the designers chose similar pumps with electric motors because compressed air was unavailable there. The two portals make a useful pair. The water problem looked similar. The utility already available at each site changed the equipment order.",
+    "aliases": [
+      "infrastructure history",
+      "IRT",
+      "air lift",
+      "sump pump"
+    ]
   }
 ]

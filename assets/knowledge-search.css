@@ -177,3 +177,28 @@
 @media (max-width: 600px) {
   .ks-dialog { margin: 8px auto auto; }
 }
+
+/* Keep Knowledge Center navigation usable when the site menu collapses. */
+@media (max-width: 760px) {
+  .site-header nav.ks-nav {
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    overflow: visible;
+    gap: 4px 8px;
+  }
+  .site-header nav.ks-nav a[href="/learn"],
+  .site-header nav.ks-nav a[href="learn.html"],
+  article nav.career-nav a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    box-sizing: border-box;
+  }
+  article nav.career-nav a {
+    max-width: 100%;
+    overflow-wrap: anywhere;
+  }
+}
+@media (max-width: 480px) {
+  .site-header nav.ks-nav .nav-optional { display: none; }
+}

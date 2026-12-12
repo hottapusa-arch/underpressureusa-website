@@ -347,6 +347,7 @@ body.partner-page .partner-hero p {
 }
 
 .field-guide {
+  scroll-margin-top: 112px;
   position: relative;
   overflow: hidden;
   background:

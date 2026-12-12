@@ -5972,5 +5972,83 @@
       "Eddy Valve",
       "John Knickerbacker"
     ]
+  },
+  {
+    "url": "/fm-approvals-john-freeman-fire-water",
+    "title": "John Freeman and the Origins of FM Approvals",
+    "description": "How a mill owner’s insurance dispute and John Freeman’s hydraulic tests led to the FM Approval Guide used by fire protection buyers.",
+    "headings": "A mill owner wanted a better rate The laboratory came fifty years later The first guide had a surprising title From a sample to a production run",
+    "body": "Rhode Island textile mill owner Zachariah Allen spent money to reduce the chance of a fire at his mill. Then he asked his insurer to lower the premium. The answer was no. In 1835 Allen and other mill owners took the problem into their own hands through mutual insurance. The owners shared an interest in keeping losses down. A better water supply at one mill could save the rest of the group money. That gave them a reason to ask for evidence about the equipment going into each building. FM Approvals traces its laboratory work to John R. Freeman’s experiments in fire protection hydraulics in 1886. In 1892 he tested how large the pipes in a sprinkler system had to be to get enough water to each sprinkler. Picture a main feeding several branches. The first stretch carries the combined demand of everything downstream. Farther along, some of that water has already left through the branches. The flow in the two stretches can be quite different, even if a drawing shows both as a single line of the same width. Pipe diameter affects how much pressure that moving water loses to friction. A pump catalog could tell a mill owner something about the supply. Freeman’s question required following the water through the building. In 1897 the organization published Approved Electrical Fittings. FM traces its modern Approval Guide to that publication. An electrical fitting and a sprinkler pipe might seem like unlikely neighbors in a directory. To the people sharing a fire loss, the first could help prevent ignition and the second could help control a fire. Today FM Approvals describes a process that includes comparing drawings or specifications with a product, testing, an initial audit and, after successful review, a listing. Surveillance audits of manufacturing facilities follow. For a waterworks buyer, that last step matters. The unit on the delivery truck may have been built years after the sample went to the lab. When a submittal calls for FM approval, the useful record is the listing that covers the particular product and its intended service.",
+    "aliases": [
+      "infrastructure history",
+      "FM Approvals",
+      "Factory Mutual",
+      "John R Freeman"
+    ]
+  },
+  {
+    "url": "/nfpa-private-fire-service-mains",
+    "title": "How NFPA Standards Reached the Private Fire Main",
+    "description": "Trace the National Fire Protection Association’s sprinkler roots through NFPA 13 and NFPA 24 to the buried pipe feeding private hydrants.",
+    "headings": "A sprinkler installer crosses town Follow the supply outside Two numbers on one set of drawings What an old yard plan can tell you",
+    "body": "In the 1890s a contractor could finish a sprinkler job in one Massachusetts town and face a different set of rules on the next job. Fire insurers had their own ideas about how the systems protecting the mills they insured should be laid out. In 1895 representatives of insurance companies and a pipe manufacturer came together in Massachusetts as the Committee on Automatic Sprinkler Protection. Their work on a common installation standard led to the formation of the National Fire Protection Association in 1896. The early sprinkler rules grew into what we know today as NFPA 13. Imagine a textile mill with a sprinkler system over the machinery. Trace the supply backward from the overhead branch lines to a riser, then down to the buried line in the yard. At a tee, another line runs to a private hydrant beside the loading dock. An inspector looking only at the ceiling could miss the piece of pipe that both forms of fire protection depend on. A problem upstream of that tee can affect the hydrant and the building together. NFPA 13 addresses the installation of sprinkler systems. NFPA 24 addresses the installation of private fire service mains and the equipment associated with them, including supplies to private hydrants and water-based fire protection systems. On a site plan the buried run can be the link between those two sets of requirements. A fence is a poor guide to the exact division of responsibility. The water utility’s service agreement, approved plans and locally adopted rules help establish who owns which portion of the line and where the applicable requirements meet. Find a dated plan and mark the water supply, each branch and the buildings those branches served. Now compare it with a later addition. Did the new warehouse get its own supply, or did it inherit a connection laid for a much smaller mill? The original drawing can reveal that shared history. To judge the installation against the rules of its day, look for the edition named in the contract and the adoption records for that jurisdiction. The 2022 editions linked below illustrate the division of subject matter.",
+    "aliases": [
+      "infrastructure history",
+      "NFPA 24",
+      "private fire main",
+      "NFPA 13"
+    ]
+  },
+  {
+    "url": "/ansi-first-standard-pipe-threads",
+    "title": "ANSI’s First Standard Was About Pipe Threads",
+    "description": "Why the American Engineering Standards Committee chose pipe threads for its first approval and how ANSI came to coordinate national standards.",
+    "headings": "A replacement part from another shop The pipe industry already had standards One executive and a budget of $7,500 Read past the first four letters",
+    "body": "A water department has a bin of fittings from one supplier and a shipment of pipe from another. The purchase orders show the same nominal size. Will the threads engage the way the buyer expects? The answer depends on details that are hard to judge across a counter. The spacing between threads matters. So does the profile of each thread and whether the diameter changes along the threaded length. Two shops need to work from compatible dimensions and have a way to check the work. In 1887 the American Society of Mechanical Engineers issued a standard covering pipe diameter, overall dimensions and threaded ends. Three decades later, several engineering societies were publishing technical requirements. A purchaser could reasonably ask which documents had broad agreement beyond the group that wrote them. In 1916 the American Institute of Electrical Engineers invited four organizations representing mechanical engineering, civil engineering, mining and metallurgy, and materials testing to work on that problem. The five groups brought federal departments into the effort. The American Engineering Standards Committee formed in 1918. ANSI identifies one executive on staff that first year, Clifford B. LePage, on loan from ASME. The founding groups provided $7,500 for the year. In 1919 the committee approved its first standard. The subject was pipe threads. The date marks an approval by the new national body. Pipe makers had already spent decades working on the dimensions. The organization adopted the name American National Standards Institute in 1969. Today an American National Standard goes through a process subject to ANSI oversight. Interested parties have an opportunity to participate and raise objections. A technical organization can develop the document that goes through that process. That is why ANSI can share a cover with the name of another organization. For the fitting on the counter, the full designation and edition point back to the technical requirements. A request for an “ANSI fitting” still leaves the supplier with questions about the connection the customer actually needs.",
+    "aliases": [
+      "infrastructure history",
+      "ANSI",
+      "AESC",
+      "pipe threads"
+    ]
+  },
+  {
+    "url": "/asme-boiler-trials-pipe-flanges",
+    "title": "From ASME Boiler Trials to Pipe Flange Ratings",
+    "description": "How ASME moved from comparing boiler tests to standardizing pipe dimensions, and why a flange class needs a material and temperature.",
+    "headings": "Agree on the trial first From the test floor to the pipe shop What Class 150 leaves out A photograph can start the search",
+    "body": "The American Society of Mechanical Engineers formed in 1880. Its first standard, issued four years later, addressed the conduct of steam boiler trials. Picture two competing boiler builders submitting figures for how much water their machines could turn to steam on a given amount of fuel. If one test started with hotter feed water, that boiler had less heating to do. An owner needed to know how the trial was conducted before comparing the results. A common test procedure gave the buyer a better question to ask than which number was larger. In 1887 ASME issued a standard covering pipe diameter, overall dimensions and threaded ends. Here the challenge changed. A fitting made in one shop had to meet pipe made in another. The work of agreeing on what to measure was much the same. Boiler construction followed its own course. ASME formed a Boiler Code Committee in 1911 and published its Boiler and Pressure Vessel Code in 1915. The earlier code for running a trial and the later construction code answered different questions for the plant owner. ASME dates the B16 committee’s piping work to 1922. Today B16.5 covers pipe flanges and flanged fittings, including dimensions, tolerances, materials, marking and pressure-temperature ratings. Take the designation Class 150. A class is a label used to find the applicable rating. Reading it as a universal limit of 150 pounds per square inch throws away two things the rating tables need, the material group and the service temperature. A clear photograph of a flange might preserve a manufacturer’s mark, size and class. A drawing might establish the drilling pattern. Even a perfect match between bolt holes leaves the pressure question open. The material record, applicable standard and actual service conditions complete a different part of the investigation. B16.5 also has size and material limits. On a municipal water main, establish which flange standard the project actually specified before using a table intended for another family of fittings.",
+    "aliases": [
+      "infrastructure history",
+      "ASME",
+      "B16.5",
+      "flange class"
+    ]
+  },
+  {
+    "url": "/astm-rail-tests-pvc-sewer-pipe",
+    "title": "From Rail Tests to ASTM Sewer Pipe Specifications",
+    "description": "How the materials testing movement reached the sewer trench and why ASTM D3034 and D2321 appear on the same PVC pipe job.",
+    "headings": "The buyer and the steel mill Read the pipe marking The second document starts at the trench Two records worth keeping",
+    "body": "Railroads buying steel rails in the late 1800s had a problem familiar to anyone investigating a broken pipe. A failure out in the field raised questions that went all the way back to the mill. What went into the material? What did the manufacturer measure before shipping it? Could the buyer repeat that test? Railroad chemist Charles Benjamin Dudley was among the organizers of the American materials testing movement in 1898. Work on steel rails helped shape the organization that became ASTM International. By 1916 the American Society for Testing and Materials was one of the engineering groups invited to coordinate standards at the national level. Fast forward to a delivery of PVC gravity sewer pipe. The inspector sees ASTM D3034 on the barrel. That designation points to a particular product specification for Type PSM PVC sewer pipe and fittings. The 2024 edition covers material, dimensions, workmanship, resistance to flattening and impact, pipe stiffness, extrusion quality, joining systems and marking. Those are questions a buyer can ask about the pipe itself. A crew can record the marking before the pipe goes into the trench. Section 1.2 of D3034 points readers to ASTM D2321. This practice deals with placing thermoplastic pipe underground for sewers and other gravity-flow uses. It brings a new material into the discussion, the soil around the pipe. Imagine identical lengths from the same production run. One has uniform support along its sides. The other crosses a pocket where the surrounding material gives way more easily. As load reaches a flexible pipe, the support available from the soil influences how far the pipe changes shape. A factory stiffness result alone cannot predict that difference. A receiving report can preserve the pipe designation, size and lot information. An installation record can describe trench conditions and the material placed around the pipe. If a camera survey years later shows a change in shape, the two records open different lines of inquiry. D2321 itself leaves project performance criteria such as maximum service deflection to others. Look to the project documents for the acceptance limit before drawing a conclusion from the survey.",
+    "aliases": [
+      "infrastructure history",
+      "ASTM D3034",
+      "D2321",
+      "Dudley"
+    ]
+  },
+  {
+    "url": "/nsf-drinking-water-components-standard-61",
+    "title": "How NSF Brought Public Health to the Water Main",
+    "description": "From a Michigan public health school to NSF Standard 61, follow the question of what gaskets, linings and meters can add to drinking water.",
+    "headings": "A public health school in Michigan Follow the water through a joint Three different questions about one valve What a pressure test leaves open",
+    "body": "In 1944 Walter Snyder, Henry Vaughan and Nathan Sinai established the National Sanitation Foundation at the University of Michigan School of Public Health. Their aim was to use research to improve sanitation. The organization we know as NSF came to drinking water through that public health work. In the 1970s NSF began a program for drinking water treatment units. Scientist Nina McLelland took the helm in 1980. NSF credits her with helping develop drinking water standards that extended the organization’s reach far beyond Michigan. Imagine a drop of water traveling from the main into a building. Along the way it passes a pipe lining, a gasket at a joint, a valve and the inside of a meter. Each may meet a mechanical specification. Each also puts a surface in contact with the water. NSF Standard 61 addresses chemical contaminants and impurities that products and materials can impart to drinking water. Its scope includes protective coatings, joining materials such as gaskets and lubricants, and mechanical devices such as meters. Even a small item on the purchase order can belong in the review. Can the body carry the intended pressure? What substances could its wetted materials contribute to the water? How much lead is present in those materials? A submittal can contain separate evidence for each question. For covered pipes, fittings and fixtures, the federal Safe Drinking Water Act’s lead-free definition uses a weighted average of no more than 0.25 percent lead across wetted surfaces. EPA describes a separate 0.2 percent limit for solder and flux. The percentages describe material content. They are not a measurement of lead in a glass of water. A pressure test can reveal a leaking joint. It cannot tell an inspector what chemicals a lining may contribute to drinking water. Standard 61, in turn, leaves mechanical performance outside its scope. On a replacement job, the useful comparison starts with the exact products on the material list. Include the lining, gasket and joining products along with the pipe. A record covering one component by itself leaves the others to be accounted for.",
+    "aliases": [
+      "infrastructure history",
+      "NSF Standard 61",
+      "NSF ANSI CAN 61",
+      "Nina McLelland"
+    ]
   }
 ]

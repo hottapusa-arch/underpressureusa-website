@@ -1,0 +1,39 @@
+.students, .kids-article {overflow-wrap:anywhere}
+.students .study {display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:2rem}
+.study a,.paper,.cost button {padding:.75rem 1rem;border-radius:8px;background:#07578a;color:white!important;font:bold 1rem/1.35 sans-serif;border:1px solid #55bcf5;cursor:pointer}
+.study a[aria-current],.study a:hover,.paper:hover,.cost button:hover {background:#bceaff;color:#063453!important}
+.students .path,.cost fieldset {margin:1.4rem 0;padding:1.2rem;border:1px solid #6087a3;border-radius:12px;min-width:0}
+.students .path small {font-weight:bold;letter-spacing:.07em;text-transform:uppercase}
+.students .path h3 {margin:.5rem 0;font-size:1.35rem}
+.students .path p:last-child {margin-bottom:0}
+.cost .row {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.45rem 1rem;margin-bottom:1em}
+.cost strong {grid-column:1/-1}
+.cost input {box-sizing:border-box;width:100%;display:block;padding:.7em;border-radius:5px;border:1px solid #6184a1;background:white;color:#09283e;font-size:1rem}
+.cost output {display:block;font-weight:bold;margin:1em 0}
+.class-map {display:block;width:100%;height:auto}
+.kids-article details,.teacher {background:#def3ff;color:#073659;border-radius:12px;padding:1em;margin:1em 0}
+.kids-article summary {cursor:pointer;font-weight:800}
+.kids-article table {width:100%;border-collapse:collapse}
+.kids-article :is(th,td) {padding:.5em;border:1px solid #5180a0;text-align:left}
+.kids-article li {margin-bottom:.6em;line-height:1.5}
+@media(max-width:600px){
+ .students .topic-hero h1,.kids-page .kids-article h1 {font-size:clamp(1.65rem,7vw,2.4rem)}
+ .cost fieldset {padding:.65rem}
+}
+@media print {
+ header,footer,nav,button,.rv-bar,details,.topic-back,.kids-article img {display:none!important}
+ body,main,main *:not(svg,svg *) {background:white!important;color:black!important;box-shadow:none!important;text-shadow:none!important;min-height:0!important}
+ body,main,.topic-main,.topic-hero,.container,.kids-article {margin:0!important;padding:0!important;width:auto!important;max-width:none!important}
+ main :is(p,li,a,label,td,th,small,strong,legend,input,output) {font-size:11pt!important;line-height:1.35!important}
+ main h1 {font-size:21pt!important}
+ main :is(h2,h3) {font-size:15pt!important;break-after:avoid}
+ .path,.cost,table,.teacher,.class-map {break-inside:avoid}
+ .class-map {max-width:4in;margin:auto}
+ .students article a[href^="https"]::after {content:" (" attr(href) ")";font-size:9pt;overflow-wrap:anywhere}
+}
+@media print {
+ .study,.kids-article>a:first-child,.kids-article .teacher~*,.students .path:has(a[href^="/high-school-"]),.students .path:has(a[href="/trade-school-scholarships"]) {display:none!important}
+ .kids-article :is(h1,h2,p),.students .path {margin:.45em 0!important}
+ .kids-article .teacher,.students .path {padding:.55em!important}
+ .kids-article .class-map {max-width:3.5in}
+}

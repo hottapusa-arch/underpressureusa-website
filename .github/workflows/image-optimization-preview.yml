@@ -1,0 +1,51 @@
+name: Homepage image optimization preview
+on:
+  push:
+    branches: ['audit/image-optimization']
+    paths: ['.github/workflows/image-optimization-preview.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  preview:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install Pillow==11.3.0
+      - name: Generate preview copies and report
+        run: |
+          python - <<'PY'
+          from PIL import Image, ImageOps
+          from pathlib import Path
+          import json
+          targets = [
+              ('assets/images/Field-photos/field-0468.webp', 1600, 80),
+              ('assets/images/logo.png', 640, 88),
+              ('assets/images/complete-eight-guide-bundle.png', 900, 88),
+              ('assets/images/valve-insert-close.jpg', 1000, 82),
+          ]
+          out = Path('image-preview')
+          out.mkdir(exist_ok=True)
+          report = []
+          for name, width, quality in targets:
+              src = Path(name)
+              with Image.open(src) as original:
+                  im = ImageOps.exif_transpose(original)
+                  original_size = im.size
+                  im.thumbnail((width, width * 2), Image.Resampling.LANCZOS)
+                  im = im.convert('RGBA' if 'A' in im.getbands() or 'transparency' in im.info else 'RGB')
+                  dest = out / (src.stem + '.webp')
+                  im.save(dest, 'WEBP', quality=quality, method=6)
+                  report.append(dict(source=name, original_bytes=src.stat().st_size, optimized_bytes=dest.stat().st_size, original_dimensions=original_size, optimized_dimensions=im.size))
+          result = json.dumps(report, indent=2)
+          print(result)
+          (out / 'report.json').write_text(result)
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: homepage-image-preview
+          path: image-preview/
+          retention-days: 7

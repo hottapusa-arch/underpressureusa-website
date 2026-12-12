@@ -27,14 +27,29 @@ jobs:
               ('assets/images/complete-eight-guide-bundle.png', 900, 88),
               ('assets/images/valve-insert-close.jpg', 1000, 82),
           ]
-          import re
-          html = Path('index.html').read_text()
+          from html.parser import HTMLParser
+          class Images(HTMLParser):
+              def __init__(self):
+                  super().__init__()
+                  self.sources = []
+              def handle_starttag(self, tag, attrs):
+                  if tag == 'img':
+                      src = dict(attrs).get('src')
+                      if src:
+                          self.sources.append(src)
+          parser = Images()
+          parser.feed(Path('index.html').read_text())
           known = {x[0] for x in targets}
-          for name in re.findall(r'<img\\b[^>]*?\\bsrc=["\\\']([^"\\\']+)["\\\']', html, re.I):
+          for name in parser.sources:
               name = name.lstrip('/')
-              if name.startswith('assets/images/') and name not in known and Path(name).is_file():
+              if name.startswith('assets/images/') and name not in known:
+                  if not Path(name).is_file():
+                      print('Missing image:', name)
+                      continue
                   targets.append((name, 640 if 'cover' in name else 800, 85 if 'cover' in name else 78))
                   known.add(name)
+          print('Discovered image sources:', len(set(parser.sources)))
+          assert len(targets) > 4, 'No additional images discovered'
           targets.append(('assets/images/Field-photos/field-0468.webp', 800, 72))
           out = Path('image-preview')
           out.mkdir(exist_ok=True)

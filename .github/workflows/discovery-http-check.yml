@@ -10,7 +10,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - run: |
-          for path in / /llms.txt /.well-known/ard.json /upusa-audit-nonexistent-20261212; do
+          sleep 45
+          for path in / /llms.txt /.well-known/ard.json /upusa-audit-nonexistent-20261212 /hot-tapping-water-mains /line-stops /valve-inserts /field-tools /learn.html '/api/latest?series=underground'; do
             echo "Checking $path"
             curl -sS -L --max-time 30 -D /tmp/headers -o /tmp/body -w 'HTTP %{http_code} Content-Type %{content_type} Final URL %{url_effective}\n' "https://underpressureusa.us$path"
             grep -Ei '^(server|content-type|location|cf-ray|x-vercel-id|x-nf-request-id):' /tmp/headers || true

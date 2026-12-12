@@ -58,7 +58,7 @@ body.home-page .hero{min-height: min(760px,90svh);padding-top:90px}body.home-pag
 </style>
 <link rel="stylesheet" href="/assets/knowledge-search.css" data-knowledge-search>
 <script defer src="/assets/knowledge-search.js"></script>
-<style>@media(max-width:768px){.home-page .hero-bg{background-image:url("/assets/images/home-optimized/field-0468-mobile.webp") !important}}</style></head>
+<style>@media(max-width:768px){.home-page .hero-bg{background-image:url("/assets/images/home-optimized/field-0468-mobile.webp") !important}}</style><link rel="preload" as="image" href="/assets/images/home-optimized/field-0468-mobile.webp" media="(max-width:768px)" fetchpriority="high"><link rel="preload" as="image" href="/assets/images/Field-photos/field-0468.webp" media="(min-width:769px)" fetchpriority="high"><style>.home-page .video-frame{position:relative}.up-video-preview{position:absolute;inset:0;width:100%;height:100%;border:0;background:#111 center/cover no-repeat;color:white;cursor:pointer;display:grid;place-items:center}.up-video-preview span{background:#b91c1c;color:white;border-radius:12px;padding:14px 22px;font-size:22px}.up-video-preview:focus-visible{outline:3px solid white;outline-offset:-4px}</style></head>
 <body class="home-page">
 <header class="site-header">
 <a aria-label="Under Pressure USA home" class="brand" href="#top">
@@ -109,7 +109,7 @@ body.home-page .hero{min-height: min(760px,90svh);padding-top:90px}body.home-pag
 </div>
 <div class="video-card">
 <div class="video-frame">
-<iframe allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen="" id="underground-latest" loading="lazy" src="https://www.youtube.com/embed/videoseries?list=PL5j6gGdMnrLs-dy5sS7Sgp4zOMpq3X8HW" title="Latest Under Pressure Underground episode"></iframe>
+<button type="button" class="up-video-preview" id="underground-latest" data-video-src="https://www.youtube.com/embed/videoseries?list=PL5j6gGdMnrLs-dy5sS7Sgp4zOMpq3X8HW" aria-label="Play Latest Under Pressure Underground episode" style="background-image:linear-gradient(#0005,#0005),url('/assets/images/home-optimized/field-0468.webp')"><span aria-hidden="true">▶ Play</span></button>
 </div>
 <div class="video-copy">
 <p class="video-kicker">Documentary series</p>
@@ -178,7 +178,7 @@ body.home-page .hero{min-height: min(760px,90svh);padding-top:90px}body.home-pag
 </div>
 <div class="video-card">
 <div class="video-frame">
-<iframe allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen="" id="why-latest" loading="lazy" src="https://www.youtube.com/embed/videoseries?list=PLCq0-UCOI_bk" title="Latest The Why Behind the Work episode"></iframe>
+<button type="button" class="up-video-preview" id="why-latest" data-video-src="https://www.youtube.com/embed/videoseries?list=PLCq0-UCOI_bk" aria-label="Play Latest The Why Behind the Work episode" style="background-image:linear-gradient(#0005,#0005),url('/assets/images/home-optimized/valve-insert-close.webp')"><span aria-hidden="true">▶ Play</span></button>
 </div>
 <div class="video-copy">
 <p class="video-kicker">Training Series</p>
@@ -298,7 +298,10 @@ body.home-page .hero{min-height: min(760px,90svh);padding-top:90px}body.home-pag
         const iframe = document.getElementById(iframeId);
         const title = document.getElementById(titleId);
         const link = document.getElementById(linkId);
-        iframe.src = `https://www.youtube.com/embed/${video.videoId}`;
+        if (iframe.tagName === 'BUTTON' && /^[A-Za-z0-9_-]{11}$/.test(video.videoId)) {
+          iframe.dataset.videoSrc = 'https://www.youtube.com/embed/' + video.videoId;
+          iframe.style.backgroundImage = 'url("https://i.ytimg.com/vi/' + video.videoId + '/hqdefault.jpg")';
+        }
         if (video.title) title.textContent = video.title;
         link.href = `https://www.youtube.com/watch?v=${video.videoId}`;
         link.textContent = 'Watch Latest Episode on YouTube →';
@@ -307,6 +310,18 @@ body.home-page .hero{min-height: min(760px,90svh);padding-top:90px}body.home-pag
       }
     }
 
+    document.querySelectorAll('.up-video-preview').forEach(button => {
+      button.addEventListener('click', () => {
+        const frame = document.createElement('iframe');
+        frame.id = button.id;
+        frame.title = button.getAttribute('aria-label');
+        frame.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
+        frame.allowFullscreen = true;
+        frame.src = button.dataset.videoSrc + (button.dataset.videoSrc.includes('?') ? '&' : '?') + 'autoplay=1';
+        button.replaceWith(frame);
+        frame.focus();
+      });
+    });
     loadLatestVideo('underground', 'underground-latest', 'underground-title', 'underground-link');
     loadLatestVideo('why', 'why-latest', 'why-title', 'why-link');
   </script>

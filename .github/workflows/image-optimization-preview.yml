@@ -1,104 +1,29 @@
-name: Homepage image optimization preview
+name: Validate optimized homepage
 on:
   push:
     branches: ['audit/image-optimization']
-    paths: ['.github/workflows/image-optimization-preview.yml']
-  workflow_dispatch:
 permissions:
-  contents: write
+  contents: read
 jobs:
-  preview:
+  validate:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
-        with:
-          python-version: '3.12'
-      - run: python -m pip install Pillow==11.3.0
-      - name: Generate preview copies and report
-        run: |
+      - run: |
           python - <<'PY'
-          from PIL import Image, ImageOps
-          from pathlib import Path
-          import json
-          targets = [
-              ('assets/images/Field-photos/field-0468.webp', 1600, 80),
-              ('assets/images/logo.png', 640, 88),
-              ('assets/images/complete-eight-guide-bundle.png', 900, 88),
-              ('assets/images/valve-insert-close.jpg', 1000, 82),
-          ]
           from html.parser import HTMLParser
+          from pathlib import Path
           class Images(HTMLParser):
-              def __init__(self):
-                  super().__init__()
-                  self.sources = []
+              sources = []
               def handle_starttag(self, tag, attrs):
                   if tag == 'img':
-                      src = dict(attrs).get('src')
-                      if src:
-                          self.sources.append(src)
-          parser = Images()
-          parser.feed(Path('index.html').read_text())
-          known = {x[0] for x in targets}
-          for name in parser.sources:
-              name = name.lstrip('/')
-              if name.startswith('assets/images/') and name not in known:
-                  if not Path(name).is_file():
-                      print('Missing image:', name)
-                      continue
-                  targets.append((name, 640 if 'cover' in name else 800, 85 if 'cover' in name else 78))
-                  known.add(name)
-          print('Discovered image sources:', len(set(parser.sources)))
-          assert len(targets) > 4, 'No additional images discovered'
-          targets.append(('assets/images/Field-photos/field-0468.webp', 800, 72))
-          out = Path('image-preview')
-          out.mkdir(exist_ok=True)
-          report = []
-          for name, width, quality in targets:
-              src = Path(name)
-              with Image.open(src) as original:
-                  im = ImageOps.exif_transpose(original)
-                  original_size = im.size
-                  im.thumbnail((width, width * 2), Image.Resampling.LANCZOS)
-                  im = im.convert('RGBA' if 'A' in im.getbands() or 'transparency' in im.info else 'RGB')
-                  dest = out / (src.stem + ('-mobile' if name.endswith('field-0468.webp') and width == 800 else '') + '.webp')
-                  im.save(dest, 'WEBP', quality=quality, method=6)
-                  report.append(dict(output=dest.name, source=name, original_bytes=src.stat().st_size, optimized_bytes=dest.stat().st_size, original_dimensions=original_size, optimized_dimensions=im.size))
-          result = json.dumps(report, indent=2)
-          print(result)
-          (out / 'report.json').write_text(result)
+                      self.sources.append(dict(attrs).get('src',''))
+          p = Images()
+          p.feed(Path('index.html').read_text())
+          assert len(p.sources) == 25
+          for src in set(p.sources):
+              assert src.startswith('/assets/images/home-optimized/'), src
+              assert Path(src.lstrip('/')).is_file(), src
+          assert Path('assets/images/home-optimized/field-0468-mobile.webp').is_file()
+          print('All 25 image references and mobile hero validated')
           PY
-      - name: Prepare branch-only homepage
-        if: github.ref == 'refs/heads/audit/image-optimization'
-        run: |
-          python - <<'PY'
-          import json, shutil, re
-          from pathlib import Path
-          out = Path('assets/images/home-optimized')
-          out.mkdir(exist_ok=True)
-          html = Path('index.html')
-          content = html.read_text()
-          for row in json.loads(Path('image-preview/report.json').read_text()):
-              name = row['output']
-              if row['optimized_bytes'] >= row['original_bytes']:
-                  continue
-              shutil.copyfile(Path('image-preview') / name, out / name)
-              if name == 'field-0468-mobile.webp':
-                  continue
-              if name == 'field-0468.webp':
-                  continue
-              source = row['source']
-              content = re.sub(r'(\\bsrc=["\'])/?' + re.escape(source) + r'(["\'])', lambda m: m[1] + '/' + str(out / name) + m[2], content)
-          content = content.replace('</head>', '<style>@media(max-width:768px){.home-page .hero-bg{background-image:url("/assets/images/home-optimized/field-0468-mobile.webp") !important}}</style></head>', 1)
-          html.write_text(content)
-          PY
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add index.html assets/images/home-optimized
-          git diff --cached --quiet || git commit -m "Prepare optimized homepage preview"
-          git push origin HEAD:refs/heads/audit/image-optimization
-      - uses: actions/upload-artifact@v4
-        with:
-          name: homepage-image-preview
-          path: image-preview/
-          retention-days: 7

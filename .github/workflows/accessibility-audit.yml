@@ -10,9 +10,10 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - run: npm install playwright axe-core
+      - run: sleep 30
       - run: npx playwright install --with-deps chromium
       - run: |
           node <<'JS'
           const {chromium}=require('playwright');
-          (async()=>{const browser=await chromium.launch({headless:true});for(const viewport of [{width:390,height:844},{width:1440,height:900}]){const page=await browser.newPage({viewport});await page.goto('https://underpressureusa.us/',{waitUntil:'networkidle',timeout:60000});await page.addScriptTag({path:require.resolve('axe-core')});const result=await page.evaluate(()=>axe.run());console.log(JSON.stringify({viewport,violations:result.violations.map(v=>({id:v.id,impact:v.impact,description:v.description,nodes:v.nodes.map(n=>({target:n.target,summary:n.failureSummary,html:n.html}))}))},null,2));await page.close()}await browser.close()})().catch(e=>{console.error(e);process.exit(1)});
+          (async()=>{const browser=await chromium.launch({headless:true});for(const viewport of [{width:390,height:844},{width:1440,height:900}]){const page=await browser.newPage({viewport});await page.goto('https://underpressureusa.us/',{waitUntil:'networkidle',timeout:60000});await page.addScriptTag({path:require.resolve('axe-core')});const result=await page.evaluate(()=>axe.run());console.log(JSON.stringify({viewport,violations:result.violations.map(v=>({id:v.id,impact:v.impact,description:v.description,nodes:v.nodes.map(n=>({target:n.target,summary:n.failureSummary,html:n.html}))}))},null,2));if(result.violations.length)process.exitCode=1;await page.close()}await browser.close()})().catch(e=>{console.error(e);process.exit(1)});
           JS

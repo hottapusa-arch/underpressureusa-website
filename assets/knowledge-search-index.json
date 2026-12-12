@@ -5846,5 +5846,55 @@
       "air lift",
       "sump pump"
     ]
+  },
+  {
+    "url": "/blake-knowles-deane-international-steam-pump",
+    "title": "Blake, Knowles and Deane Join International Steam Pump",
+    "description": "How three Massachusetts pump makers entered the 1899 combination that eventually carried the Worthington name.",
+    "headings": "A brickyard and a textile mill Eighteen years between buying and moving Charles Deane took a different route What survived the combination",
+    "body": "George F. Blake supervised a brickyard in Medford, Massachusetts. Lucius J. Knowles ran a warp mill in Warren. Both men built pumps. Their names would eventually appear together on machinery from a third town. Worthington’s centennial history dates the Knowles single direct-acting pump to 1858 and Blake’s pump to about 1862. In 1864 Blake opened a Boston factory with an unusual product mix for anyone who knows him only from a steam pump nameplate. The shop also built water meters and brick machines. The Blake company bought the Knowles works in 1879. Each continued doing business under its own name. Ownership changed again in 1890 when an English syndicate bought the business. Blake retired. Only in 1897 did the Knowles machinery and a workforce of roughly 400 move to Cambridge. That consolidation gave the operation the Blake and Knowles Steam Pump Works name. A historian dating an installation by the year of the first purchase could miss nearly two decades of separate identities. At Ludlow Mills, Charles P. Deane built his first pump in 1867. His contribution was a steam valve mechanism for a single direct-acting pump. He and his father moved their shop to Springfield in 1870 and then to Holyoke in 1875. Paper and textile mills there offered a ready market for power machinery. The Deane Steam Pump Company incorporated in 1879, the same year Blake bought Knowles. International Steam Pump Company incorporated in March 1899. M. J. Fields traced its control of businesses including Henry R. Worthington, Blake and Knowles, Deane, Laidlaw-Dunn-Gordon and Snow. The names that customers knew outlasted the deal. Worthington still put its own name across its 1900 catalog. In August 1914 the company announced it would miss a bond interest payment. Receivers took charge on August 26. On April 25, 1916, the announcement came that Worthington Pump and Machinery Corporation had succeeded to the business. That sequence gives a museum researcher three separate dates to look for in a local archive. When did the city order its engine? When did the shop ship it? Who sent the replacement parts ten years later? Three different letterheads could belong to the same installation.",
+    "aliases": [
+      "infrastructure history",
+      "George Blake",
+      "Lucius Knowles",
+      "Charles Deane",
+      "Snow Steam Pump"
+    ]
+  },
+  {
+    "url": "/henry-worthington-duplex-steam-pump",
+    "title": "Henry Worthington and the Duplex Steam Pump",
+    "description": "Inside Henry R. Worthington’s 1859 pumping engine patent, where each piston controlled the steam valves on the other side.",
+    "headings": "Follow the arm across the machine Engine A starts engine B Two sets of valves, two jobs Reading a cutaway",
+    "body": "Look at the cylinder on one end of a direct-acting steam pump and you can follow the rod straight to the water end. Steam pushes a piston. The rod carries that motion to the part that moves water. Now ask what tells the piston to come back. In a machine with a rotating crank, the position of a shaft can tell the valve gear where the piston is in its travel. Henry R. Worthington was working on a pump that could do its job without turning a shaft. His answer involved the machine beside it. In U.S. Patent 24,838, issued July 19, 1859, the Brooklyn inventor labeled the two engines A and B. Motion on A operated the steam and exhaust valves for B. Motion on B returned the favor. Picture the last part of a stroke. A has moved the valve that admits steam to B. As B picks up the work, A can finish traveling and sit still. A has to wait for B to move its valve before starting back. That exchange is what makes this particular pair a duplex pump. On the steam side, a slide valve directs the driving force. On the water side, check valves respond to differences in pressure. A water valve that has been open during delivery needs time to settle onto its seat as flow through it falls. Worthington’s 1900 catalog pointed to the pause as a reason the water valves could close quietly. With the other side still moving water, the machine could give one piston a rest without asking the entire delivery line to stop with it. Actual pressure fluctuations still depended on the piping and the operating conditions. The two cuts on the catalog plate can fool you. They show alternative designs for one half of a machine. Look for the slide valve marked E and the swinging arm marked F. To understand where the command comes from, imagine the missing companion cylinder alongside the one on the page.",
+    "aliases": [
+      "infrastructure history",
+      "Henry R Worthington",
+      "duplex pump"
+    ]
+  },
+  {
+    "url": "/worthington-foot-valve-suction-strainer",
+    "title": "Worthington’s Foot Valves and Suction Strainers",
+    "description": "Compare two Worthington catalogs to see why a removable basket and a short spool of pipe mattered to a pump crew.",
+    "headings": "Two jobs at the water end Move the basket to the crew A different problem at the pump Why an empty space belongs on the drawing",
+    "body": "A pump drawing can put a foot valve and a strainer so close together that they look like a single piece. Ask what happens when the pump stops and you can tell their jobs apart. A foot valve is a check valve at the submerged inlet. Where the pump sits above the water, a tight valve helps keep the suction line full when flow stops. A strainer keeps larger debris out. A clean screen cannot hold a column of water, and a valve that seals beautifully can still have a screen packed with leaves. In 1883 Worthington called out a disadvantage of putting the strainer at the distant end of the supply pipe. Once it collected enough material to interfere with flow, someone had to reach it. The facing pages of the catalog show how the company separated the two functions. Its side-pipe fitting carried a basket marked E. The supply came in at H and the pump connected at G. A cover above the basket gave the crew a way to lift it out at the pump. The foot valve could stay down at the source. Seventeen years later, General Catalogue No. 29 illustrated a strainer box for a horizontal suction line. Inside the casting, brass grates slid into vertical grooves. The removable cover gave access to those plates. Some installations could take the box directly on the pump flange. Worthington recommended a short piece of pipe between the two so the box would leave room to remove the water cylinder heads. Putting the strainer within easy reach could otherwise put the next repair just out of reach. The spool piece added length to a pump room already crowded with pipe. Its value showed up when the machinery had to come apart. On a plan view, try drawing the route a cylinder head would travel as it came away from the pump. That space tells you as much about the layout as the bolt holes do.",
+    "aliases": [
+      "infrastructure history",
+      "foot valve",
+      "basket strainer"
+    ]
+  },
+  {
+    "url": "/worthington-underwriter-fire-pump",
+    "title": "Why Insurers Specified the Underwriter Fire Pump",
+    "description": "How factory mutual insurers influenced the steam fire pumps that supplied industrial fire protection piping.",
+    "headings": "What came with the pump? An insurer gets a say in the shop A pressure number needs a label What to look for in a mill archive",
+    "body": "Imagine opening a crate at a mill and finding the steam pump you ordered. The pump is there. The hose valves are still on somebody’s purchasing list. For a mill depending on its own fire water supply, the difference between a delivered machine and a working installation mattered. That hypothetical delivery helps explain a buying rule reproduced in Worthington’s 1900 catalog. The Associated Factory Mutual Insurance Companies had specifications for a duplex steam fire pump and the equipment that came with it. They called the package the Underwriter pattern. The resolution printed by Worthington recommended recognition of the complete pattern, attachments included. Departures on future installations would require special circumstances and agreement with an insurance executive. That put a purchasing decision in front of the factory owner well before a crew made the first pipe joint. The company sold other fire pumps too. Turn back a couple of pages and the ordinary fire pump has its own illustration. The word Underwriter on the next plate told the buyer which set of requirements the manufacturer said it had followed. Worthington described an expected pressure of 100 pounds per square inch and reported subjecting the pump to 300 pounds per square inch in testing. Both figures appeared in the same paragraph. A researcher copying only the larger one would triple the pressure the catalog said to expect in service. Neither number gives the pressure at a hose connection across a mill yard. That would also depend on the water source, elevation, flow and losses along the piping. The catalog gives us a manufacturer’s account of a pump test. A mill’s own flow records would tell the next part of the story. Start with the equipment schedule and the insurer’s survey. Look for the pump designation, the fittings included with the order and the route of the fire main. A photograph may settle which machine stood in the room. The paperwork can explain who insisted on putting it there.",
+    "aliases": [
+      "infrastructure history",
+      "Underwriter fire pump",
+      "factory mutual"
+    ]
   }
 ]

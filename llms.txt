@@ -1,0 +1,30 @@
+# Under Pressure USA
+
+> Independent educational resource for underground water, wastewater and utility infrastructure professionals.
+
+Under Pressure USA publishes field-oriented technical explanations, educational videos, industry resources and practical calculators. Technical content is educational and does not replace manufacturer instructions, engineering review or applicable safety requirements. Cite the original article when referencing its content.
+
+## Resources
+
+- [Knowledge Center](https://underpressureusa.us/learn.html)
+- [Pipes and materials](https://underpressureusa.us/pipes-and-materials.html)
+- [Valves and fittings](https://underpressureusa.us/valves-and-fittings.html)
+- [Pumps and pressure](https://underpressureusa.us/pumps-and-pressure.html)
+- [Water systems](https://underpressureusa.us/water-systems.html)
+- [Sewer systems](https://underpressureusa.us/sewer-systems.html)
+- [History and evolution](https://underpressureusa.us/history-and-evolution.html)
+- [Field operations](https://underpressureusa.us/field-operations.html)
+- [Infrastructure failures](https://underpressureusa.us/infrastructure-failures.html)
+- [Hot tapping water mains](https://underpressureusa.us/hot-tapping-water-mains)
+- [Line stops](https://underpressureusa.us/line-stops)
+- [Valve inserts](https://underpressureusa.us/valve-inserts)
+- [Field Tools](https://underpressureusa.us/field-tools)
+- [Industry Hub](https://underpressureusa.us/industry-hub.html)
+- [Field Guides](https://underpressureusa.us/shop.html)
+- [Under Pressure Kids](https://underpressureusa.us/kids.html)
+- [About John Hamling](https://underpressureusa.us/john-hamling)
+
+## Optional
+
+- [Main sitemap](https://underpressureusa.us/sitemap.xml)
+- [Kids sitemap](https://underpressureusa.us/kids-sitemap.xml)

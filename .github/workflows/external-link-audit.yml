@@ -1,0 +1,49 @@
+name: External link audit
+on:
+  push:
+    branches: ['audit/external-links']
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          from html.parser import HTMLParser
+          from urllib.parse import urlsplit, urldefrag
+          from urllib.request import Request, urlopen
+          from urllib.error import HTTPError
+          from concurrent.futures import ThreadPoolExecutor
+          import json
+          links={}
+          class Parser(HTMLParser):
+              def handle_starttag(self,tag,attrs):
+                  if tag!='a': return
+                  url=dict(attrs).get('href') or ''
+                  if url.startswith('//'): url='https:'+url
+                  if not url.startswith(('https://','http://')): return
+                  if urlsplit(url).hostname in ('underpressureusa.us','www.underpressureusa.us'): return
+                  links.setdefault(urldefrag(url)[0],set()).add(str(path))
+          for path in Path('.').rglob('*.html'):
+              Parser().feed(path.read_text(errors='replace'))
+          def check(item):
+              url,pages=item
+              try:
+                  with urlopen(Request(url,headers={'User-Agent':'UPUSA-Link-Audit/1.0'},method='GET'),timeout=15) as r:
+                      status=r.status; final=r.url
+              except HTTPError as e: status=e.code; final=e.url
+              except Exception as e: status=str(e); final=url
+              return dict(url=url,status=status,final=final,pages=sorted(pages))
+          with ThreadPoolExecutor(max_workers=4) as pool: results=list(pool.map(check,sorted(links.items())))
+          print('Unique external links:',len(results))
+          for r in results:
+              if r['status']!=200 or r['url']!=r['final']: print(json.dumps(r))
+          Path('external-link-results.json').write_text(json.dumps(results,indent=2))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: external-link-results
+          path: external-link-results.json

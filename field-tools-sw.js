@@ -1,7 +1,7 @@
 'use strict';
 
 const CACHE_PREFIX = 'upusa-field-tools-';
-const CACHE_NAME = CACHE_PREFIX + 'v30';
+const CACHE_NAME = CACHE_PREFIX + 'v31';
 const pages = new Set([
   '/field-tools',
   '/product-documents',
@@ -58,6 +58,11 @@ const assets = new Set([
   '/assets/pipe-id-and-barrel-od.js',
   '/assets/head-loss-and-end-pressure.js',
   '/assets/hydrotest-make-up-water.js',
+  '/assets/tank-volume.js?v=2',
+  '/assets/calculator-result-share.js?v=tank-volume-2',
+  '/assets/field-tools-jobs.js?v=tank-volume-2',
+  '/assets/calculator-result-share.js?v=conversions-pump-1',
+  '/assets/field-tools-jobs.js?v=conversions-pump-1',
   '/field-tools.webmanifest',
 ]);
 

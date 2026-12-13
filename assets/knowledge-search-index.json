@@ -6564,5 +6564,68 @@
       "hydro excavation history",
       "VACMASTERS"
     ]
+  },
+  {
+    "url": "/william-ulrich-sewer-camera-boat",
+    "title": "William Ulrich and the Camera Boat That Floated Through Sewers",
+    "description": "A 1959 patent shows how William Ulrich put film, a flash and a way to keep the lens clear aboard a boat small enough to photograph a sewer.",
+    "headings": "A roll of film under the street How far between flashes? The flash did two jobs Keep the glass clear",
+    "body": "The next time you pause a sewer video to study a joint, imagine having to decide where to take the pictures before you could see any of them. That was the problem facing William D. Ulrich of Mar Vista, California. He filed his application for a pipeline photographing apparatus on May 20, 1957. Look closely at the drawing. The camera rides on the sewage flowing through the pipe. Up at street level the cable passes over a pulley. The distance between one picture and the next depended on what happened at that reel. Ulrich credited an earlier application he filed with Albert J. Baggs in 1955. Their arrangement sent a signal back to the surface each time the camera operated. The control at the reel then let out a set length of cable so the boat could move on. That gave the inspector a series of views at intervals. It also left a question familiar to anyone reviewing still pictures of a long run. What happened in the space between frames? In the design patented October 27, 1959, Ulrich described a camera that could work without a shutter. Inside a dark pipe the brief burst of light illuminated the wall and determined how long the film received light. After the flash, the mechanism advanced the film. Ulrich devoted part of his specification to condensation. He proposed a supply of gas such as nitrogen aboard the boat and electrical heat at the lens. Think about finding a fogged lens after recovering a whole roll of film. Every exposure downstream of that first cloudy frame could be lost. Almost three decades later, a CUES patent for sending television cameras into sewer laterals still listed Ulrich’s boat among its references.",
+    "aliases": [
+      "infrastructure history",
+      "William Ulrich",
+      "sewer camera boat"
+    ]
+  },
+  {
+    "url": "/helmut-hunger-ibak-sewer-cameras",
+    "title": "Helmut Hunger, IBAK and a Camera That Could Look Sideways",
+    "description": "From Helmut Hunger’s engineering office in Kiel to Erich Gulck’s wide-angle sewer camera, follow the challenge of seeing the wall in a narrow pipe.",
+    "headings": "Four letters from Kiel Leave the front lens in place A small window on a wide picture From the wall to the inspection record",
+    "body": "The name IBAK preserves the name of an engineering office. Helmut Hunger founded Ingenieur Büro Atlas Kiel in 1945 in Kiel, Germany. The company’s own timeline records a color television camera presentation in 1980. Color gave inspectors another clue about what they were seeing. Getting the suspect patch of pipe wall into the picture still presented a mechanical problem. A long camera body can travel straight through a narrow pipe with very little space left to swing sideways. Erich Gulck of Kiel filed a U.S. patent application in January 1986 for a television camera that changed the direction of its view. The grant, issued to IBAK on April 28, 1987, specifically discussed the lack of turning room in small sewers. At the front of the housing, Gulck specified a fixed lens covering an angle of at least 180 degrees. Behind it the available picture was several times larger than the light-sensitive target inside the camera tube. Lay a piece of cardboard with a small window cut in it over a large photograph. Move the window from the center to one edge. You can study different parts of the scene while the photograph stays put. In Gulck’s camera a motorized mounting could swivel the camera insert in two planes. That movement selected which part of the wide image the tube picked up. The outside housing could stay lined up with the pipe. IBAK also dates the introduction of its sewer analysis software to 1987. Those two developments make a useful pair. Once an operator could pick out one small section of a joint, somebody reviewing the run later needed a way to find that observation again.",
+    "aliases": [
+      "infrastructure history",
+      "Helmut Hunger",
+      "Erich Gulck",
+      "IBAK"
+    ]
+  },
+  {
+    "url": "/cues-martin-guthrie-lateral-camera",
+    "title": "How CUES Sent a Second Camera Up a Sewer Lateral",
+    "description": "James Martin and Kenneth Guthrie designed a towed launcher so an operator in the street could inspect a service connection from inside the sewer main.",
+    "headings": "A good view of the wrong pipe Find the intersection from below A camera inside the launcher Follow the idea into the next drawing",
+    "body": "A camera traveling along a sewer main can show where a house connection enters. It might catch a root hanging out of the opening. The farther the problem lies around the bend, the less a view from the main can tell you. CUES, the Orlando equipment company, dates its work in the industry to 1964. In September 1985 James R. Martin of California and Kenneth R. Guthrie of Florida filed an application that gave the mainline camera a second assignment. It would help another camera make the turn. The patent shows a main television camera on a sled traveling with a cylindrical launcher. A tow cable moved the assembly along the main. The main camera let the operator see the entrance to the lateral and judge where the launcher sat in relation to it. Getting the distance right solved only half the problem. Picture two service connections the same distance from a manhole, one high on the left wall and one low on the right. The launcher also had to rotate to bring its opening around to the right position. A smaller camera waited inside the cylinder. A hollow flexible push rod carried it through the opening into the branch and brought it back. The inventors described switching video signals at the launcher. The operator could watch the approach from one viewpoint and the trip up the lateral from another. The U.S. patent issued March 24, 1987. It later appeared in the references of Edward Manestar’s self-propelled Aries system. Compare the tow cable in the CUES drawing with the tractor treads on the Aries machine. Both operators still needed that first camera to line up the second one.",
+    "aliases": [
+      "infrastructure history",
+      "James Martin",
+      "Kenneth Guthrie",
+      "CUES lateral"
+    ]
+  },
+  {
+    "url": "/mark-olsson-video-push-cable",
+    "title": "Mark Olsson and the Cable Behind the Sewer Camera",
+    "description": "Inside a 1998 Deepsea Power and Light patent, five wires and ten filler rods reveal how a video cable could push a camera around a bend.",
+    "headings": "The operator supplies the drive Count the circles The picture still has to get home One more part to get around the bend",
+    "body": "On a push camera, the person feeding cable at the cleanout is also providing the force that moves the camera. Every foot of cable between the operator and the lens has to carry that push. The same length has to come back around the reel when the job is over. On February 29, 1996, Mark S. Olsson of San Diego filed a U.S. application for a video push-cable. The design gives us a chance to look at a part of the inspection system that hardly ever makes it into the picture. Start at the center of Figure 2. The big circle is a resilient rod. Olsson described a composite made with glass fibers and resin. That core gave the operator something to push against. Around it are fifteen smaller circles. Only five represent insulated wires. The other ten are filler rods. Together they form a layer wound in a spiral around the core. The cross section looks a little like the end of a bundle of straight sticks. Follow any one of those smaller circles down the cable and it turns around the center. A conductive shield sat between layers of plastic film. Outside that came a braid to take pulling loads and a protective jacket. Olsson designed the cable for roughly 75 ohms of characteristic impedance, a match for the video equipment he described, right down to the black-and-white monitor. The patent issued to Deepsea Power & Light on September 15, 1998. A 2005 patent by Eric Chapman, Michael Turgeon and Olsson tackled the area just behind the camera. Their removable finned guide fitted around a coil spring. Even after the cable could make the turn, the head still had to lead the way.",
+    "aliases": [
+      "infrastructure history",
+      "Mark Olsson",
+      "push cable"
+    ]
+  },
+  {
+    "url": "/aries-edward-manestar-sewer-crawler",
+    "title": "Aries Industries and Edward Manestar’s Sewer Crawler",
+    "description": "From single frames of 8 mm film to a tracked lateral launcher, follow the Wisconsin company’s roots and the machinery inside a two-camera inspection system.",
+    "headings": "One frame at a time A tractor in the bottom of the pipe Stop the tractor and keep going Why the drawing says 2006",
+    "body": "Aries Industries traces its roots to experiments with an 8 mm movie camera in the mid-1960s. Taking photographs one frame at a time led to a Midwest sewer inspection service called Photo Inspection Corporation, or PIC. Municipalities and contractors could see the inside of their lines on film. PIC was eventually sold. By the 1980s smaller video cameras and the ability to record their output had renewed the founders’ interest. This time they concentrated on building inspection equipment. Aries dates its founding in Waukesha, Wisconsin, to 1985. In April 1998, Edward Manestar of Waukesha filed an application for a machine that could travel down the sewer main and send a camera into a lateral. Follow the long tread at the bottom of Figure 1. A motor turned drive wheels that moved the tractor along the pipe. Manestar also described a clutch that let the treads roll freely in either direction with the tractor motor in neutral. A machine that took itself down the line still had to come back out. The main camera gave the operator a view of the lateral opening and the smaller camera waiting to enter it. Motors rotated and tilted a launch chute to line the two up. A separate drive then fed the push rod cable into the branch. Look below the tractor at Figure 4. That round section is the cable. The core had to carry the push into the lateral while the wiring carried the picture out. The original U.S. patent issued November 30, 1999. The drawing here comes from the March 7, 2006, reissue. On that later document the earlier grant number is tucked under the inventor’s name. It puts this tracked inspection design back in the closing years of the 1990s.",
+    "aliases": [
+      "infrastructure history",
+      "Edward Manestar",
+      "Aries crawler",
+      "Photo Inspection Corporation"
+    ]
   }
 ]

@@ -6689,5 +6689,68 @@
       "Echologics",
       "Mueller"
     ]
+  },
+  {
+    "url": "/larry-cline-hawkins-mueller-bypass",
+    "title": "Three Decatur Inventors and the 1939 Mueller Bypass",
+    "description": "Timothy Larry, Earl Cline and Orville Hawkins drew two ways to keep customers in service during a main or branch repair in the 1930s.",
+    "headings": "The customer on the other side Follow the upper line Now move the repair to the intersection An idea that stayed in the record",
+    "body": "A crew has a bad length of pipe between two groups of customers. They can shut off the flow through the damaged section. How do they keep the customers beyond it supplied while that pipe is out of service? Three men from Decatur, Illinois, put that problem on paper on September 14, 1936. Their names were Timothy Allan Larry, Earl E. Cline and Orville J. Hawkins. The heading of their patent identifies Cline and Hawkins as assigning their interests to Mueller Co. The patent office issued their grant on September 5, 1939. In Figure 1 a second length of pipe bridges two points on the original main. The two tall assemblies at the ends get your attention first. For the customer waiting on water, the important part is the horizontal line between them. That temporary route carried flow around the section under repair. The inventors wanted to keep service going through the changeover in both directions, including when the crew put the repaired main back to work. Figure 2 changes the question. This time the connection from a main into a branch needs attention. If both ends of the bypass stayed on the main, the crew could still leave everybody on the branch without service. The second drawing takes the temporary route out to the branch itself. The title on the grant is simply “Apparatus for Fluid Control.” You could miss it searching for line stopping equipment. More than forty years later, the references in William B. Smith’s pipeline plug and bypass patent pointed back to this Decatur drawing. The next generation was still counting the connections it took to get around a repair.",
+    "aliases": [
+      "infrastructure history",
+      "Timothy Larry",
+      "Earl Cline",
+      "Orville Hawkins"
+    ]
+  },
+  {
+    "url": "/poulallion-storm-completion-plug",
+    "title": "Paul Poulallion, Albert Storm and the Plug Above the Main",
+    "description": "A 1962 French design illustrates how engineers locked a plug into a branch fitting so the temporary valve could come off the line.",
+    "headings": "Which opening is closed? An idea from France Trying to line up a hidden groove A drawing worth reading twice",
+    "body": "Run your eye from left to right through the horizontal pipe in Figure 1. The passage is open. Now follow the branch straight up. That’s where Paul Poulallion and Albert Storm wanted their plug to stay. The distinction matters on a line stop job. A stopping head temporarily blocks flow along the main. A completion plug closes the opening used to reach it. The crew can have the main back in service and still have a sizable piece of equipment to recover above the fitting. Poulallion and Storm claimed priority from a French filing dated May 16, 1961. Their U.S. patent issued on Christmas Day 1962 and names the Paris company SOPEG as assignee. The specification describes the value of recovering a valve once a closure was in place. In an earlier arrangement described by the inventors, fingers moved inward from the fitting to engage a groove in the plug. Picture trying to line up that groove with the fingers from the far end of a rod. The operator had to judge an alignment hidden inside the fitting. In the version shown here, the plug carried a ring of movable catches called cams. They could project outward into a wider groove in the fitting. A sealing ring handled the fluid seal. The catches gave the plug a mechanical hold against pressure. The side view shows where the plug sits. The circular view below it shows how the catches share the circumference. Taken together they explain why a drawing of a pressure closure needs to answer two separate questions. What keeps the fluid in, and what keeps the plug in place?",
+    "aliases": [
+      "infrastructure history",
+      "Paul Poulallion",
+      "Albert Storm",
+      "SOPEG"
+    ]
+  },
+  {
+    "url": "/william-smith-pipeline-plug-bypass",
+    "title": "William B. Smith and the Four-Tap Bypass Problem",
+    "description": "In 1982 an Ohio inventor combined a pipeline plug and a bypass connection in one housing at each end of a repair. His drawing explains why the count mattered.",
+    "headings": "Four spots on the same pipe An Ohio shop with a different layout Where could the cutter go? Count the work behind each connection",
+    "body": "In his April 1981 application, William B. Smith of Berea, Ohio, described a familiar layout. Two outside taps gave the flow a way around a repair. Between those taps, two more openings gave the crew access for the plugs that isolated the work. Four connections meant four places to prepare the pipe and four installations to test. Smith asked readers to consider what that meant under the sea. Even getting back to the next spot on the same line could take considerable effort. The patent issued October 26, 1982, to The Pipe Line Development Company of Cleveland. Smith’s drawing still shows two ends to the bypass and a section of main between them. The saving came from giving each end assembly two jobs. One part of the equipment held back flow from the section under repair. A passage in that same unit connected the live side of the pipeline with the temporary route. Combining the equipment raised a complication. A cutter needed room to work inside the housing. If bypass flow depended on keeping that chamber open to the line, what would happen when the crew needed to get the tooling back out? Smith’s design separated the bypass passage from the work chamber. Flow could continue around the job while the cutting equipment came out of the chamber. That separation is easier to see in the sectional view than in the two units sketched at the top. Smith’s patent cites the 1939 Decatur bypass apparatus. The two drawings have much in common from a distance. Zoom in on one end of Smith’s bypass and you can see what he wanted to save on a difficult job. Every connection eliminated also removed a site that needed preparation and testing.",
+    "aliases": [
+      "infrastructure history",
+      "William B Smith",
+      "four tap bypass"
+    ]
+  },
+  {
+    "url": "/elmer-rogers-hot-tapping-sleeve",
+    "title": "Elmer Rogers and the Other Half of a Hot-Tapping Sleeve",
+    "description": "Elmer V. Rogers Jr. gave the two halves of a 1996 tapping sleeve different jobs. One carried the branch seal. The other gripped the main.",
+    "headings": "A fitting with two problems Where the gasket went Turn the drawing over What the outside can’t tell you",
+    "body": "A new branch has to hold pressure around the opening in the main. Now picture a force trying to slide the pipe lengthwise through the sleeve. How much does a tight seal around the opening tell you about the fitting’s ability to resist that movement? Elmer V. Rogers Jr. of North Olmsted, Ohio, drew attention to that question in June 1995. His application described demanding jobs that included a line stop on one side of the connection and a size-on-size tap, where the branch and main have about the same inside diameter. Rogers reviewed earlier arrangements that used seals around the entire pipe on either side of the outlet. He also described sleeves with a gasket around the branch alone. Grooves and retaining rings could add work in the shop and in the field. In the design patented September 10, 1996, sheet packing surrounded the branch opening. It occupied the space between the upper half of the sleeve and the outside of the main. The opposite half had a different surface. Rogers described spraying metal onto the inside of the lower shell. The small hard particles gave that half a grip on the main to resist lengthwise movement. One company name connects this design with William B. Smith’s 1982 bypass equipment. The Pipe Line Development Company held both patents. The earlier grant lists Cleveland. The sleeve grant lists Westlake, Ohio. Look again at Figure 1. You can count the fasteners and see where the branch comes out. You can’t see the gripping layer. That’s a good reason to find the sectional drawing and the manufacturer’s data before assigning any restraint capacity to a sleeve in the field.",
+    "aliases": [
+      "infrastructure history",
+      "Elmer Rogers",
+      "hot tapping sleeve"
+    ]
+  },
+  {
+    "url": "/hydra-stop-murphy-smith-line-stopping",
+    "title": "Hydra-Stop and the Seal at the Top of the Cut",
+    "description": "Kevin Murphy, Michael Murphy and Garland Smith tackled a line stopping problem where the curved wall of a water main meets a freshly cut opening.",
+    "headings": "When the valves are too far apart Look at twelve o’clock A flat element and two forks A familiar name on another drawing",
+    "body": "A water department can have two working valves and still have a shutdown problem. If those valves are several blocks apart, a repair at one end of the block can take a lot of customers out of service. Hydra-Stop dates its water control work to 1981. In a later patent, Kevin P. Murphy, Michael Murphy and Garland Y. Smith described the distance between existing points of isolation as a practical reason to put a temporary stop closer to the repair. The inventors filed their U.S. application in April 1999. The drawing puts the stopping equipment above the main. Down at the bottom of the pipe, the seal encounters the curved inside wall. At the top it encounters the opening that let the stopper into the main. Imagine looking through a short piece of pipe from the end. Now picture a second cylinder crossing it from above. The edge where the two cylinders meet changes height as it runs around the opening. That edge is part of the sealing problem. The team described a deformable flat sealing element supported by a carrier with two bendable forks. Resilient sleeves covered the outer cylindrical surfaces of the forks. The flat element and the covered forks worked together against the pipe interior and the cut surface of the access opening. The grant issued November 2, 2004, to Hydra-Stop, Inc., of Alsip, Illinois. Its title was “Conduit Flow Controller.” Kevin P. Murphy’s name appears again on a 2014 grant assigned to Advanced Valve Technologies. That patent covers valve insertion and line stopping. A temporary stop can narrow a shutdown for one repair. An inserted valve can give the water department a closer isolation point the next time it comes down that street.",
+    "aliases": [
+      "infrastructure history",
+      "Garland Smith",
+      "Kevin Murphy",
+      "Hydra Stop"
+    ]
   }
 ]

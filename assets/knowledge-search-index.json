@@ -6814,5 +6814,65 @@
       "Paul Manasas",
       "Hersey meter"
     ]
+  },
+  {
+    "url": "/usc-cross-connection-control-history",
+    "title": "How Harbor Water Aboard a Ship Led to a USC Test Lab",
+    "description": "A 1943 discovery aboard a supply ship helped launch the USC Foundation and a lasting program of backflow research, field evaluation and training.",
+    "headings": "The connection at the waterfront Agreeing on what to test A second life for a pumping station Out on a working service",
+    "body": "In 1943 investigators traced the harbor water to a connection between the city water supply and harbor water. The University of Southern California’s account leaves the ship unnamed. It does identify what came out of the investigation. A group approached the university about putting independent researchers to work on cross-connections. One member, who asked to remain anonymous, supplied money for a laboratory and staff. In 1944 the university trustees established the Foundation for Cross-Connection Control Research. A cross-connection gives water from a questionable source a path into the drinking water system. A pressure difference can send it down that path. Before a city could ask manufacturers for protection, engineers needed common terms for the equipment and a way to judge its performance. The Foundation began writing definitions and specifications. In 1960 it published its Manual of Cross-Connection Control, Recommended Practice. Open the May 1967 issue of the Foundation’s bulletin, Cross Talk, and you’ll find a Los Angeles address, 3022 Riverside Drive. The Foundation was rebuilding its laboratory there. The Southern California Water Utilities Association had presented USC President Norman Topping with a $10,000 check that March. The new lab opened in 1968 in a former Los Angeles Department of Water and Power pumping station. Two years later the Foundation held its first course for backflow assembly testers. The Foundation’s approval process takes a design beyond the test bench. Its staff also evaluate assemblies installed in the field. A laboratory can repeat a pressure condition on demand. A working service adds the starts, stops and changing demand of the people who use the water every day.",
+    "aliases": [
+      "infrastructure history",
+      "USC Foundation",
+      "cross connection history"
+    ]
+  },
+  {
+    "url": "/donald-griswold-backflow-prevention",
+    "title": "Donald Griswold and the Space Between Two Check Valves",
+    "description": "Two patents twenty years apart show how Donald Griswold and three California colleagues approached backflow protection, pressure loss and service access.",
+    "headings": "A leaking check was part of the question Read the next drawing from above A difference worth measuring Leave room for the mechanic",
+    "body": "Donald G. Griswold of Alhambra, California, filed a backflow prevention application on May 21, 1945. His examples included factories, hotels, shipyards and docks. Each could have piping on the customer’s side connected to water that had no business returning to the public main. The patent issued December 9, 1952. One of Griswold’s stated goals was to protect the supply even if the check nearest the customer developed a leak. He also considered what could happen when pressure fell on the supply side. By June 1961 Griswold was working on another design with Miles M. Chard, Fred K. Wyckoff and William S. Grau. The patent office granted their application in March 1965. Look at the pair of round covers in the plan view. Then find the smaller line running around the outside of the body. The designers wanted the first check to produce a larger pressure drop than the second. A relief valve responded to the difference between the inlet pressure and the pressure in the space between the checks. If that difference got too small, the relief valve could open. That gave the space between the checks a job. Its pressure told the relief mechanism something about the condition of the assembly while the line was in service. The team also wanted the open checks to offer little resistance to forward flow and the working parts to be accessible without pulling the entire unit out of the line. Those covers take on a different meaning when you picture a mechanic standing over a large assembly with a pipe flange bolted to each end.",
+    "aliases": [
+      "infrastructure history",
+      "Donald Griswold",
+      "Miles Chard"
+    ]
+  },
+  {
+    "url": "/rand-ackroyd-watts-backflow-preventer",
+    "title": "Rand Ackroyd and the Air Passage in a Watts Backflow Preventer",
+    "description": "A Colorado inquiry brought Watts into backflow prevention. Rand Ackroyd’s 1980 patent explains why draining water sometimes needs a separate way for air to enter.",
+    "headings": "From Lawrence to the water service When a check didn’t quite close Two openings at different heights Where does the water land?",
+    "body": "Joseph E. Watts opened a machine shop in Lawrence, Massachusetts, in 1874. The company dates its entry into the backflow market to the 1970s, when Colorado state sanitation inspectors approached Watts about protecting water supplies. On May 30, 1978, Rand H. Ackroyd of nearby Methuen filed a U.S. patent application for a backflow preventer. The grant came through December 30, 1980, in the name of Watts Regulator Company of Lawrence. Ackroyd described a check valve with debris caught at the seat. The opening might be small, but it could leave a path back toward the supply. Draining the water on the service side of that check became particularly important. Earlier designs he reviewed included the 1965 Griswold patent. Ackroyd focused on a detail those relief arrangements had in common. Air coming in and water going out could have to share a single passage. In the sectional drawing, trace the lower passage to the body. Then find the second port above it. As the water level fell below the upper opening, air could enter there while water continued out through the lower one. The bottle at the sink gives you an idea of the exchange. Ackroyd’s actual device used valves to control those passages. His aim was to let the water drain faster when relief was needed. The patent follows water to the edge of the device. For the person designing the room, that’s where another question begins. How much water could come out, and where would it go? In 1991 USC published results from several one-inch assemblies that brought that question down to floor level.",
+    "aliases": [
+      "infrastructure history",
+      "Rand Ackroyd",
+      "Watts Regulator"
+    ]
+  },
+  {
+    "url": "/febco-825y-usc-relief-valve-study",
+    "title": "FEBCO and the Water That Had to Go Somewhere",
+    "description": "The FEBCO 825Y appears in a 1991 USC study that asked how much water a one-inch reduced pressure assembly could put on the floor.",
+    "headings": "FEBCO on a list from 1967 How big a discharge? Look at the units on the left What the chart was for",
+    "body": "The August 1967 issue of Cross Talk found the USC Foundation waiting on a building permit for its laboratory. Alongside that news was a list acknowledging manufacturers who had contributed money or equipment. Among them were FEBCO, Inc., Ford Meter Box and Cla-Val. More than two decades later, the FEBCO name turned up in the same publication under a graph. This time the engineers were looking at water coming out of a relief valve on a one-inch Model 825Y. In January 1991 the Foundation reported that drain fittings commonly provided for occasional discharge could handle only small amounts of water. Designers wanted some idea of what might happen when a reduced pressure principle assembly, often called an RP, had to relieve much more. The laboratory studied two conditions. One represented a ruptured relief valve diaphragm. The other represented a second check stuck wide open with pressure applied from downstream. The second condition produced the higher discharge rates. Page three puts pressure in pounds per square inch along the bottom and discharge in gallons per minute up the side. The 825Y appears alongside five other designs. Even at the lowest pressure plotted, the curves show flows in the tens of gallons per minute. Think about a hypothetical discharge of 30 gallons per minute. In the ten minutes it takes someone to find the source, 300 gallons have arrived at the drain. That’s a lot of water for a room with a low doorway and electrical equipment on the floor. USC cautioned readers against ranking the assemblies by those curves. The engineers wanted installers to have a better idea of the drainage problem. Today the old chart is a useful reminder to get current discharge data for the actual model and size on the job.",
+    "aliases": [
+      "infrastructure history",
+      "FEBCO 825Y",
+      "relief discharge"
+    ]
+  },
+  {
+    "url": "/wilkins-575-pitot-tube-history",
+    "title": "Wilkins and the Little Tube Inside the Model 575",
+    "description": "A 1991 field note explains how a pitot tube helped keep the relief valve closed during normal forward flow in four sizes of the Wilkins 575.",
+    "headings": "A field note from 1991 Pressure in moving water A dip in the curve The size belongs in the story",
+    "body": "Zurn dates its acquisition of Wilkins to 1972. The company’s history also records the growth of Wilkins Regulator Company’s manufacturing operation in Paso Robles, California. One of the most revealing accounts of a Wilkins design came from the people who heard about it from the field. In January 1991 the USC Foundation devoted part of its bulletin to a detail inside the Wilkins 575 reduced pressure principle assembly. The article identified four sizes, 2½, 3, 4 and 6 inches. The part in question was a pitot tube just ahead of the first check. Imagine a small tube with its open end facing into a moving stream. Water coming to rest at the mouth of the tube creates a higher pressure there than a tap in the sidewall would sense. The difference comes from the motion of the water. Wilkins used that pressure signal on the supply side of the differential relief valve. As flow picked up, the distinction between the two ways of sensing pressure became important. USC reported that at medium to high flows the head loss characteristic of those assemblies dipped close to the point where the relief valve would open. The pitot tube provided enough extra pressure on the closing side to help keep the valve shut during forward flow. Field personnel had encountered puzzling discharge on assemblies with the tube damaged or missing. Standing outside the body, a tester couldn’t see the difference. That same issue includes a discharge graph with a one-inch Wilkins 575 in the legend. The pitot tube article concerns the four larger sizes. A model number alone would have made it easy to mix up two very different observations. Keep the size and the date beside the name when reading old service records.",
+    "aliases": [
+      "infrastructure history",
+      "Wilkins 575",
+      "pitot tube"
+    ]
   }
 ]

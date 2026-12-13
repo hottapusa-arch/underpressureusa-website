@@ -6874,5 +6874,62 @@
       "Wilkins 575",
       "pitot tube"
     ]
+  },
+  {
+    "url": "/cla-val-james-reese",
+    "title": "Cla-Val and the Valve That Had to Slow Down",
+    "description": "How James Reese tackled hunting in pilot-operated water valves and why his stabilizer had to let the main valve move fast, too.",
+    "headings": "A small line with a big job When a valve hunts Why a small hole only gets you so far Two dates in the record",
+    "body": "Look at a pilot-operated pressure reducing valve and follow the small tubing up to the cover. A little water moving through that tubing can determine how fast a whole main full of water changes speed. Cla-Val traces its history to 1936 and its hydraulically actuated globe valve to the late 1930s. In 1954 the company established its headquarters in Costa Mesa, California. By the time James R. Reese went to work on the speed problem, the basic arrangement was well established. Say demand picks up a little. Downstream pressure dips. The pilot responds and the main valve opens. If it travels too far, pressure climbs past the target and the pilot calls for the valve to close. Overshoot in both directions and the valve can keep chasing its setting. Crews call that hunting. Restrict the water entering and leaving the diaphragm chamber and you can slow those movements down. Now open a hydrant. That same restriction can hold up a correction the system needs in a hurry. Reese put a stabilizer between the ejector and the cover chamber. Small changes got a restricted passage in either direction. A large, sudden change could open up more room for water to move. The original application dates to November 1969. A related filing produced U.S. Patent 3,669,143 on June 13, 1972. Years later, Cla-Val inventor Clyde Seltzer pointed back to the Reese drawing to describe a main valve the company had manufactured for years. Follow the little line above that familiar body and you’ll find the part Reese was working on.",
+    "aliases": [
+      "infrastructure history",
+      "James Reese",
+      "Cla-Val"
+    ]
+  },
+  {
+    "url": "/singer-valve-backup-diaphragm",
+    "title": "Singer Valve and the Standby Diaphragm",
+    "description": "Kari Oksanen and Grant LaBar gave a backup actuator a way to sit out the everyday wear inside a pressure reducing valve.",
+    "headings": "Thousands of small corrections Which way will it go? Leave the spare parked What the nameplate tells you",
+    "body": "A pressure reducing valve can spend the whole day moving without ever making a full stroke. Breakfast demand builds, a plant starts up, a tank finishes filling. Every correction works the flexible material inside the actuator. Singer dates its pilot-operated diaphragm valves to 1957. More than three decades later, two inventors in British Columbia took a close look at what would happen when that material finally gave out. Water pressure in the cover chamber helps push the valve toward its seat. A damaged diaphragm can let that control water escape. In the failure case Kari J. Oksanen and Grant V. LaBar studied, the valve could open up and expose the low side to excessive pressure. A second diaphragm sounds like a straightforward answer. Attach both to the same moving assembly and you may have two pieces of rubber with very similar service histories. The Singer design let the working actuator travel while a reserve member stayed put. With the primary diaphragm intact, the reserve could sit through all those routine adjustments. If the primary lost its ability to hold the pressure difference, the backup could move into action and apply closing force. The specification explores both diaphragm and piston arrangements. The important detail in the drawing is where the two moving parts can meet after traveling separately. Oksanen of Vancouver and LaBar of Surrey filed on May 4, 1993. The U.S. patent went to Singer Valve Inc. on September 20, 1994. To identify what’s inside a particular Singer valve, match the model to its sectional drawing. The company name alone won’t tell you whether there’s a spare under that cover.",
+    "aliases": [
+      "infrastructure history",
+      "Kari Oksanen",
+      "Grant LaBar"
+    ]
+  },
+  {
+    "url": "/bermad-weingarten-valve",
+    "title": "BERMAD From Irrigation to City Water",
+    "description": "How an irrigation workshop combined a meter and a valve, and how Zvi Weingarten guided a diaphragm back to its seat.",
+    "headings": "A farmer’s problem California in 1977 What keeps the middle straight? Reading the record",
+    "body": "Run a line for an hour today and an hour tomorrow. If the flow rate changes, the field gets two different amounts of water. A meter will tell you how much went by. Somebody still has to be there to close the valve. BERMAD’s account of its first decade, beginning in 1965, describes a metal workshop where those two jobs came together. The Automatic Metering Valve measured the delivery and shut it off when the selected quantity had passed. The company opened its first overseas subsidiary in California in 1977 to serve American irrigation customers. Its work eventually spread into municipal water systems. A city may need steady pressure through a morning rush instead of a measured delivery to a field. Both jobs depend on a closure that comes back to the right spot. Picture a flexible sheet clamped around its outside edge. Push up in the middle. The sheet gives you movement, but what keeps the middle from tipping as it comes back down? Zvi Weingarten of Kibbutz Evron gave the center of his diaphragm a guide. In section, the guide looks like two straight sides. Viewed from above it’s cylindrical. It slides along a matching surface inside the valve while the flexible portion allows the center to travel. Weingarten filed his U.S. application on January 21, 1994. The patent issued to BERMAD on January 24, 1995. The drawing documents a later chapter in the company’s engineering. You can study the guide and the seat here, but to trace the original metering idea you have to go back nearly thirty years to that workshop.",
+    "aliases": [
+      "infrastructure history",
+      "Zvi Weingarten"
+    ]
+  },
+  {
+    "url": "/robert-folk-pressure-management",
+    "title": "Robert Folk and the Night Shift at the PRV",
+    "description": "Inside a 2014 Cla-Val patent that varied downstream pressure hydraulically as demand changed across a water district.",
+    "headings": "One setting, two different nights The price of a busy morning A signal off the main valve Where to put the second gauge",
+    "body": "Imagine a gauge on the outlet of a pressure reducing valve reading 60 psi. A second gauge a mile away at the same elevation reads 48 psi during heavy use. Later, with very little water moving, that second gauge might read 59. The operator hasn’t touched the valve. Those are example readings. The difference comes from the energy it takes to move water through the main and fittings. As flow falls, friction losses drop and more of the station pressure reaches the far end. Set the outlet high enough to serve that last house at peak demand and the district can carry extra pressure for hours overnight. A leak in the district can pass more water under that higher pressure. A clock could change the setting, but a clock can’t tell when a big customer starts an extra shift. Robert Folk of Costa Mesa used the travel of the main valve to change the opening of a small variable orifice. The pilot circuit also had a fixed restriction. Water routed through those openings supplied pressures to separate chambers of the control pilot. As the main valve opened farther, the hydraulic signal changed. The arrangement let the system move toward a higher outlet setting under heavier demand and back toward a lower setting as demand eased. The operator could establish the limits. Folk filed in September 2011. Cla-Val received the patent on April 15, 2014. The circuit senses conditions at the valve. It can’t read the gauge at that last house. That’s why pressure records from out in the district matter when deciding how low the night setting can go.",
+    "aliases": [
+      "infrastructure history",
+      "Robert Folk"
+    ]
+  },
+  {
+    "url": "/folk-becker-cavitation-seat",
+    "title": "The Cla-Val Seat That Split the Flow",
+    "description": "Robert Folk and David Becker took on cavitation damage by changing the path water followed through a pressure reducing valve.",
+    "headings": "Between the gauges Start with the old seat Several ways in An Anaheim and Laguna Beach connection",
+    "body": "A crew can have good pressure on both sides of a reducing valve and still find pits in the metal inside. The lowest pressure in the whole trip can occur in the short distance between those two gauge taps. Water speeds up as it squeezes through a narrow opening at the seat. Local static pressure drops. If absolute pressure falls to the vapor pressure of the water, vapor cavities can form. As pressure recovers downstream, those cavities collapse. Repeated collapse close to a surface can eat away at it. Open the patent drawings and compare Figures 1 and 2. The first shows the earlier arrangement. Find the stem in the middle and follow it down to where the valve closes. Now keep your eye on that spot as you switch drawings. Robert Folk and David Becker kept a standard stem assembly in the design. The big change is in the stationary piece the moving assembly closes against. The new seat gives water several entrances. Some of the water has to make turns along the way. The passages bring streams together, spending energy inside the seat as the water changes direction and meets other moving water. That gave the designers another way to distribute the pressure loss that the station had to accomplish. The aim was to limit the conditions that cause damaging cavitation. The November 2012 application names Becker of Anaheim and Folk of Laguna Beach. The patent issued to Cla-Val on April 21, 2015. A gravel sound is a useful clue, but sound alone can’t establish the cause. The operating pressures, flow, trim design and location of the damage give the crew a much better story.",
+    "aliases": [
+      "infrastructure history",
+      "David Becker"
+    ]
   }
 ]

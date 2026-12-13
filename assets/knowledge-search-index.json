@@ -6752,5 +6752,67 @@
       "Kevin Murphy",
       "Hydra Stop"
     ]
+  },
+  {
+    "url": "/neptune-trident-water-meter-1898",
+    "title": "How to Read an 1898 Neptune Trident Water Meter",
+    "description": "Neptune’s original Trident catalog shows what a water department paid for a meter, how a reader followed the pointers and where gallons entered the arithmetic.",
+    "headings": "An order for the water department Find the arrow around the dial Where the gallons came from What would go on the bill?",
+    "body": "Neptune traces its beginnings to 1892. Six years later, its New York office at 253 Broadway issued a price list for the Trident water meter. Trident was the name on the instrument. Neptune Meter Company was the name on the order. The May 1898 list quoted water departments eight dollars for a five-eighths-inch meter and twelve dollars for a three-quarter-inch meter. Inside strainers came with the order. Below the price table, Neptune offered something you might not expect on a water meter order today. A three-inch fish trap cost another ten dollars. On page 17 the words “cubic” and “feet” sit on opposite sides of the face. Start at the little dial marked units. Follow the curved arrow around the register from the lower values toward the higher ones. Look closely at the order of the numbers on neighboring dials. They don’t all count in the same direction. Neptune gave readers a way to check their work. The five pointers together showed 96,872 cubic feet. The catalog used a rounded 7.5 U.S. gallons per cubic foot. Multiply the reading by that figure and you get the printed answer of 726,540 gallons. A modern conversion using about 7.48052 gallons per cubic foot comes out lower. The difference is in the arithmetic used for conversion. The pointers haven’t moved. A register shows a running total. Suppose the previous reading was 96,772 cubic feet. The customer used 100 cubic feet during that interval, or one hundred-cubic-foot billing unit. A reader could get the conversion exactly right and still produce a spectacularly wrong bill by overlooking the previous reading.",
+    "aliases": [
+      "infrastructure history",
+      "Neptune Trident",
+      "1898 meter"
+    ]
+  },
+  {
+    "url": "/badger-meter-krause-strobel-seruga-test-bench",
+    "title": "The Badger Meter Test Bench That Printed Its Results",
+    "description": "Marvin Krause, Donald Strobel and Edward Seruga put three flow rates, tank level sensors and a printer to work checking water meters in the 1970s.",
+    "headings": "A question for the meter shop Follow the water past the meter What 98 percent means A paper trail for each meter",
+    "body": "A short burst of water filling a laundry tub and a long slow trickle into a toilet tank can add up to the same volume. A meter’s response can be different at those two rates. That’s one reason a shop might want several results for the same serial number. On November 1, 1973, three Wisconsin inventors filed an application for a system to make those comparisons. Marvin W. Krause and Donald H. Strobel lived in Cedarburg. Edward A. Seruga lived in Milwaukee, home of the company named on the grant, Badger Meter. In the March 1976 patent drawing, the plumbing takes up most of the page. Start at the storage tank and follow the supply through the pump and pressure tank to the test stands. The important measurement for the shop happens after the water leaves the meters. There were three collection tanks for the different flow rates. Level sensors told the controls when the water reached the marks that defined a measured volume. The system could compare what the meters registered over that interval with what actually collected. Take a simple example. The tank gains 100 gallons while the meter advances 98 gallons. That’s 98 percent registration at that particular rate of flow. It tells you where to put one point on a performance chart. It leaves the other two points open. The Badger design included a printer. The shop could keep a separate comparison at high, intermediate and low flow for each meter tested. That piece of paper could answer a far more useful question than whether the register turned. At what rate did it start to fall behind?",
+    "aliases": [
+      "infrastructure history",
+      "Marvin Krause",
+      "Donald Strobel",
+      "meter bench"
+    ]
+  },
+  {
+    "url": "/david-spaulding-badger-telephone-meter",
+    "title": "David Spaulding and the Meter Reader on the Telephone Line",
+    "description": "A 1977 Badger Meter patent borrowed power from a telephone line and sent register readings back to a central station as changing tones.",
+    "headings": "The last trip to the basement A request from the other end What the office heard Who placed the call?",
+    "body": "By the time a water meter has counted a month’s worth of use, most of the measuring work is done. The utility still needs somebody to get the number from the register into the billing office. A locked basement can turn that short trip into a second visit. David M. Spaulding of Marin County, California, filed an automatic meter reading application on January 3, 1975. He wanted equipment that could work with existing meters, computers and telephone lines. The patent covered meter counters generally, including the same kind of information a water utility collects. In Spaulding’s system the central station initiated the exchange. A coupler drew power from the telephone line when the request arrived. The equipment copied the meter counter readings in sequence into separate registers. Think of those copies as the figures a reader would have written on a route sheet. The equipment could now work on sending the figures while the original meter continued doing its job. An encoder turned the data into a series of changes between two frequencies. Spaulding described tones of 2,100 and 2,400 hertz. The receiving equipment could tell one state from the other by which tone came down the line. The message repeated until the central station told the device to stop. Badger Meter received the patent on January 18, 1977. A second Badger patent issued in September 1989 puts an automatic dialer at the customer end. Battery-powered readers could place calls to a collection system serving multiple telephone lines. Follow the first signal in each drawing and you can see a change in who had to start the conversation.",
+    "aliases": [
+      "infrastructure history",
+      "David Spaulding",
+      "telephone meter"
+    ]
+  },
+  {
+    "url": "/bradham-seruga-badger-compound-meter",
+    "title": "How Badger Meter Handled the Handoff Between Two Meters",
+    "description": "Allen Bradham and Edward Seruga used a brief change in pressure to bring a larger measuring element into service as demand increased.",
+    "headings": "Two meters on one service Two Milwaukee inventors A brief push from the small side Why the handoff mattered",
+    "body": "A large meter can pass the morning rush with room to spare. At the other end of its range a tiny flow may barely move the measuring element. A small meter can pick up that trickle but would put a serious restriction in the way of a building full of guests. A compound meter gives the water two paths, each with its own measuring element. The tricky part comes when demand outgrows the smaller path. What gets the big meter moving? Allen C. Bradham III and Edward A. Seruga filed their answer on December 1, 1976. Seruga’s name had appeared earlier that year on a Badger Meter patent for testing meters at three flow rates. Here he and Bradham were concerned with what happened between the extremes. At low demand the main valve stayed closed and the water passed through the small meter. As demand climbed, a valve on the small side moved nearly shut. The resulting pressure impulse pushed open the valve in the large passage. Here’s the part that can surprise somebody looking at the housing. Once the large passage opened and the impulse subsided, the small valve could open again. Both meters could register flow at the same time. The inventors wanted enough flow through the big meter when it came on line to get it promptly into a range where it measured well. Their patent issued July 18, 1978. In a shop demonstration, the revealing moment would be the climb from a trickle toward the morning rush. Watch both registers through that transition. The smaller one still has work to do.",
+    "aliases": [
+      "infrastructure history",
+      "Allen Bradham",
+      "Edward Seruga",
+      "compound meter"
+    ]
+  },
+  {
+    "url": "/paul-manasas-hersey-meter-closure",
+    "title": "A. Paul Manasas and the Bottom of a Hersey Water Meter",
+    "description": "A 1981 Hersey Products patent shows how changing the shape of a thread could reduce the outward load on a molded water meter casing.",
+    "headings": "A lid on the bottom Two loads on one wall Change the face that carries the load The name on the grant",
+    "body": "In March 1980, A. Paul Manasas of Inman, South Carolina, filed a U.S. patent application with a two-word title, “Meter Closure.” The case and the bottom closure in his example were both molded polycarbonate. The detail he wanted to change was buried inside the joint between them. Look at Figure 1 and find the bottom corner of the meter. Figure 2 takes that small patch of the casing and makes it large enough to see which faces of the threads touch under pressure. Inside the meter, pressurized water pushes outward on the sidewall. It also pushes down on the bottom closure. The threads have to transfer that second load back into the case. In the conventional arrangement Manasas described, the sloping contact surfaces acted like little wedges. The harder the water pressed down on the closure, the more the joint tended to spread the casing. The wall was already carrying an outward load from the water itself. Manasas turned the load-bearing surfaces inward. The closure still carried the downward force, but the sideways component at the joint now pulled the lower wall inward. That opposed some of the outward loading. The patent described a potential saving in wall thickness and an increase in thread contact. Those were design advantages Manasas identified for the particular shape he drew. The patent issued December 29, 1981, to Hersey Products, Inc., of Dedham, Massachusetts. You could spend an entire career reading the tops of meters and never see that section through the bottom. It’s a good drawing to keep beside a cutaway when somebody asks how a plastic case holds pressure.",
+    "aliases": [
+      "infrastructure history",
+      "Paul Manasas",
+      "Hersey meter"
+    ]
   }
 ]

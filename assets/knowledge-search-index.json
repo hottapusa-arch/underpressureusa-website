@@ -7045,5 +7045,65 @@
       "infrastructure history",
       "Horst Rahn"
     ]
+  },
+  {
+    "url": "/humphry-davy-cathodic-protection",
+    "title": "Humphry Davy and the Copper That Stayed Bright",
+    "description": "How an 1824 experiment with copper, seawater and a small piece of zinc helps explain sacrificial anodes on buried pipe.",
+    "headings": "A small piece of metal The copper had two jobs Follow the connection underground What the experiment left us",
+    "body": "In his account of Humphry Davy’s experiments, physician John Ayrton Paris describes a piece of zinc about the size of a pea. Even the point of a small iron nail would do. Put the metal in electrical contact with a much larger sheet of copper in seawater and the copper resisted attack. In January 1824 Davy reported his findings to the British government. The question on the table was how to keep the copper sheathing on wooden ships from wasting away. Copper protected the timber underneath it. As the copper surface reacted with seawater, it also discouraged marine growth. Slow that reaction down far enough and you could change what stuck to the hull. Paris describes deposits forming on protected surfaces. Weeds took hold and marine life collected there. A sheet that kept its metal could still make a poor bottom for a ship that needed to move through the water. Picture a buried steel line connected by a wire to a magnesium anode. The magnesium gives up electrons as it corrodes. Electrons travel through the metallic connection to the steel. Ions moving through moist soil complete the circuit. That’s the basis of galvanic cathodic protection. The metal pair has changed since Davy’s trial. So has the environment. A piece of zinc in seawater tells you very little about the size or life of an anode in dry ground. Davy called the pieces protectors. The modern term sacrificial anode tells you which part of the pair you expect to consume. The rest of this history follows the people who took on the connections, coatings and measurements that make protection practical underground.",
+    "aliases": [
+      "infrastructure history",
+      "Humphry Davy",
+      "galvanic protection"
+    ]
+  },
+  {
+    "url": "/seager-harco-pipe-survey",
+    "title": "William Seager’s Measuring Wire at Harco",
+    "description": "A 1979 Harco patent gave the wire on a pipe-to-soil survey a second job. It kept track of where the readings came from.",
+    "headings": "Between the test stations What the meter compared A counter on the wire A distance with a qualifier",
+    "body": "A buried steel line might have a convenient electrical connection at a test station. Walk a hundred feet along the right of way and you’re still standing over the pipe, but the connection is back where you started. William H. Seager of Edmonton wanted crews to take pipe-to-soil readings at short intervals along that walk. His July 1977 filing describes a way to carry the electrical connection along and keep track of distance with the same piece of wire. One side of a high resistance meter connected to the pipe through the wire. The other connected to a reference electrode in contact with the soil. Seager described the copper and copper sulfate cell familiar to corrosion crews. Moving the cell along the route gave the crew a series of readings. The location of the cell mattered because conditions in the ground and the voltage drop through the soil could change along the line. Look at the rollers in the patent drawings. As the operator moved away from the connection, lightweight wire paid out through guides. The wire turned a roller. Gears carried that motion to a footage counter. Harco Corporation of Medina, Ohio, received the patent on April 24, 1979. The clever part was making a conductor flexible enough to carry in quantity and useful as a measuring line. The counter measured wire paid out. A detour around a ditch or a loop of slack could add footage. And a change in potential alone couldn’t tell you how much steel remained. The survey gave the crew a place to investigate.",
+    "aliases": [
+      "infrastructure history",
+      "William Seager",
+      "close interval survey"
+    ]
+  },
+  {
+    "url": "/harco-graphite-anode-connection",
+    "title": "Harco’s Hidden Connection Inside a Graphite Anode",
+    "description": "James Bushman, James Dimond and John Hennessy devised a threaded cable connection inside an extruded anode in Ohio.",
+    "headings": "A wire disappears into a cylinder Where graphite fits Cut the thread inside One small part of the circuit",
+    "body": "Look at the long, narrow shape in Figure 1. The slight bend is intentional in the drawing. The inventors exaggerated the curvature an extruded anode could pick up in manufacturing. Now picture trying to make a dependable electrical connection well inside that bore. James B. Bushman, James R. Dimond and John Hennessy worked on that problem for Harco Corporation. Their application went in on April 14, 1980. All three men were based in Ohio. A buried pipeline can receive protective current from a direct current power supply. In a typical impressed current system, the positive side feeds an anode bed. Current passes through the ground to the pipe and returns through the metallic circuit to the negative side. Graphite was one material used for those anodes. The power supply drives the current. That’s a different job from a piece of magnesium that provides the driving voltage through its own reaction with the environment. The Harco team fastened a connector to the lead wire. The connector carried a self-tapping thread that could cut into the wall of the bore as the parts turned relative to one another. That put the electrical contact between the ends of the anode. The connector stayed in place. Sealant filled the space around it. In the sectional drawing, follow the wire past the end of the cylinder to see where the contact actually takes place. The patent issued July 21, 1981. Its subject was a manufacturing detail with a consequence out in the ground. Lose electrical continuity at that connection and current can no longer reach that anode through its lead.",
+    "aliases": [
+      "infrastructure history",
+      "James Bushman",
+      "James Dimond"
+    ]
+  },
+  {
+    "url": "/kendall-kellner-pipewrap",
+    "title": "Jordan Kellner and the Primer Under the Pipe Wrap",
+    "description": "A 1990 Kendall Company patent tackled cathodic disbondment where an underground pipeline coating met exposed steel.",
+    "headings": "Start at the nick What happens under the edge A chemist’s approach to the first coat Two different measurements",
+    "body": "Imagine a wrapped steel line with a small spot of bare metal exposed to wet soil. Coating crews call a break in the protective film a holiday. On a cathodically protected line, that opening is one place protective current can reach the steel. The wrap keeps much of the surface away from the soil. That reduces the area demanding current. At the edge of a holiday, though, the coating and the electrochemistry have to live together in a very small space. At exposed steel, reactions such as oxygen reduction can produce hydroxide ions. The local environment becomes more alkaline. Depending on the coating and conditions, adhesion can suffer and the separation can spread back from the opening. That loss of bond under cathodic conditions is called cathodic disbondment. In November 1988 Jordan D. Kellner of Wayland, Massachusetts, filed an application for a protective pipewrap system. The Kendall Company of Boston received U.S. Patent 4,933,235 on June 12, 1990. Kellner focused on the rubber-based adhesive primer against the pipe. He proposed adding a reagent to interfere with the reactions that produce hydroxide. The patent describes several approaches to slowing the loss of adhesion. Measure the opening in the wrap and you know the size of the visible defect. Measure how far the surrounding film has lost its grip and you’ve answered a second question. That difference is why a test of coating adhesion around a deliberate holiday can tell a manufacturer something a glance at the outer wrap never will.",
+    "aliases": [
+      "infrastructure history",
+      "Jordan Kellner",
+      "cathodic disbondment"
+    ]
+  },
+  {
+    "url": "/corrpro-sacrificial-anode-concrete",
+    "title": "Corrpro’s Sacrificial Anode on the Face of Concrete",
+    "description": "Kunio Watanabe and Shozo Takeya studied aluminum alloys that could protect reinforcing steel from the outside of a concrete structure.",
+    "headings": "The steel behind the surface An anode you could spread out Close the circuit The alloy was part of the invention",
+    "body": "Look at the wall of a concrete utility vault. The material you see from the outside is also the cover over the reinforcing steel. Normally, the alkaline environment inside that concrete helps the steel maintain a protective surface film. Chlorides reaching the steel can break down that protection. For a structure exposed to salt, corrosion can start well before there’s a rust stain on the face. As corrosion products build up, they can crack the concrete cover. Kunio Watanabe of Tokyo and Shozo Takeya of Ohmiya described putting a sacrificial alloy on the surface of reinforced concrete. Their U.S. application dates to February 1995. The patent issued to Corrpro Companies of Medina, Ohio, on January 6, 2004. One approach started with alloy drawn into wire. Thermal spraying deposited the metal across the concrete face. The inventors also described sheets and strips. The surface metal needed an electrical connection to the reinforcing steel. Electrons could then travel from the sacrificial metal through that connection to the reinforcement. The moisture and dissolved ions in the concrete provided the other part of the circuit. A wide layer of metal might look like a barrier coating in a photograph. Follow the lead to the reinforcement and you can see why the electrical connection belongs in the picture. The inventors explored aluminum-based alloys containing zinc and indium, with variations that included other elements. A plain aluminum sheet doesn’t establish that you have their system. The patent is a record of specific materials and arrangements for reinforced concrete. A vault is one way to picture the problem, not a documented installation.",
+    "aliases": [
+      "infrastructure history",
+      "Kunio Watanabe",
+      "Shozo Takeya"
+    ]
   }
 ]

@@ -6989,5 +6989,61 @@
       "Waterspheroid",
       "CB&I"
     ]
+  },
+  {
+    "url": "/us-pipe-bevel-winder",
+    "title": "How U.S. Pipe Wound Wire Around a Bevel",
+    "description": "Paul Kao and Homer Lamborn used a cam, a roller and a turntable to space prestressing wire on concrete pipe with an angled end.",
+    "headings": "Follow one turn Why the spacing mattered Two motions at once The view down the barrel",
+    "body": "Stand a paper towel tube on the table and picture a length of string wound around it like a barber pole. Each trip around, the string climbs the same distance. Now cut the top of the tube at an angle. A level row of wraps that reaches the low edge leaves a wedge of bare tube on the high side. Paul W. Kao of Covina and Homer C. Lamborn of Glendora, California, faced that geometry with tensioned steel wire and prestressed concrete pipe. The wire squeezes the concrete core around its circumference. When the line goes into service, internal water pressure pushes outward. The amount of wire in a given length of barrel is part of the structural design. A crew couldn’t just bunch up the last few turns wherever they happened to fit. Their machine stood the pipe on a turntable. A lead screw moved the grooved wheel that fed wire to the turning pipe. A second motion came from a roller that shifted the path of the wire as the pipe went around. A cam turned in time with the pipe. Through an electrohydraulic control, the machine could vary the roller movement so successive wraps stayed evenly spaced along each side. The spacing on the long side was wider. The application dates to September 1971. United States Pipe and Foundry Company received the patent on June 22, 1976. Look at Figure 2 in the full drawing set and trace the wire at opposite sides of the same revolution. Both sides get to the finish together.",
+    "aliases": [
+      "infrastructure history",
+      "Paul Kao",
+      "Homer Lamborn"
+    ]
+  },
+  {
+    "url": "/pont-a-mousson-iron-casting",
+    "title": "Pont-à-Mousson and the Stationary Pipe Mold",
+    "description": "Yves Gourmel and Michel Pierrel devised a way to circulate molten ductile iron inside a stationary vertical casting die.",
+    "headings": "The view from above Read the drawing from the top down Why aim the stream sideways? A distinction worth keeping",
+    "body": "Look down on Figure 2 in the drawing. Imagine water coming into a round wash tub through a hose pointed along the side. The stream follows the wall and gets the water already in the tub moving around the center. In the French town of Pont-à-Mousson, Yves Gourmel and Michel Pierrel worked out how to put that motion to use with molten iron. Their United States patent went to Pont-à-Mousson S.A. on September 1, 1987. A reservoir held molten spheroidal graphite iron, the material water crews know as ductile iron. A cooled tubular die formed part of the reservoir. The die established the outside shape of the pipe. Rollers lifted a starter piece that gripped the first solidified iron. The pipe rose in steps as the supply system maintained the level of molten iron. That’s how a continuous casting process can have a withdrawal mechanism that moves intermittently. The casting continues across those individual strokes. The inventors wanted a steady supply around the full circumference of the die. Moving a pouring point around in a circle still allows the iron to fall straight down. A stream entering along the tangent gives the bath a push around the circle. The patent also describes ways to sustain circulation using a magnet, paddles or inert gas. Those were alternative ways of tackling the same problem. The die stayed still. The inventors specifically wanted circulation below centrifuging speed and a process without an internal core. That detail separates this proposal from the familiar horizontal spinning mold. A patent drawing alone can’t tell you which process produced a particular main in the street.",
+    "aliases": [
+      "infrastructure history",
+      "Yves Gourmel"
+    ]
+  },
+  {
+    "url": "/hydrotile-concrete-pipe-machine",
+    "title": "Hydrotile’s Concrete Pipe Machine in Nashua, Iowa",
+    "description": "William Mitchell and Navarro Fosse used motor load to coordinate concrete delivery, packing and lift speed in a 1990 Hydrotile machine.",
+    "headings": "An Iowa machine shop problem Roll it first The clue came from the motor Two adjustments from one signal",
+    "body": "Feed concrete into a vertical pipe mold and start the forming head climbing. If the head gets ahead of the supply, there’s less material for the rollers to work into the wall. If the feed gets ahead of the rollers, the machine has to work harder. William J. Mitchell of Charles City and Navarro T. Fosse of Nashua brought two methods of making concrete pipe together. Their design earned Hydrotile Machinery Company of Nashua, Iowa, a U.S. patent on September 18, 1990. The packerhead was the assembly working the fresh mix outward against the mold. Mitchell and Fosse used sections turning in opposite directions. The rollers did the initial packing as the assembly climbed. A vibrating core followed up inside the pipe. It consolidated the concrete the rollers had just placed. The inventors wanted the production speed of a packerhead along with the additional consolidation a vibrating core could deliver. One of the most interesting parts of this machine sat outside the mold. An electric motor drove a hydraulic pump. As the rollers worked harder, the load on that drive changed. A power transducer turned the motor load into an electrical signal for the controller. The controller could change the rate of concrete delivery and the speed at which the forming assembly rose. The goal was consistent density from bottom to top. That signal described how hard the machine was working. A finished pipe still needed its own quality checks. You couldn’t read concrete strength off the motor leads.",
+    "aliases": [
+      "infrastructure history",
+      "Hydrotile"
+    ]
+  },
+  {
+    "url": "/mannesmann-seamless-tube-mill",
+    "title": "Why Mannesmann Made a Round Tube Oval",
+    "description": "Three Mannesmann inventors reshaped a hollow steel blank just before the first rolling stand to control clearance around the mandrel.",
+    "headings": "Start with a hole Room to get started A squeeze before the squeeze Where this fits in mill history",
+    "body": "By the time this story starts, somebody has already made a hole through the steel. The piece entering the mill is a thick hollow blank. Inside it goes a long tool called a mandrel. Grooved rolls work the outside while the mandrel supports the inside. A series of roll stands reduces the cross section of metal and stretches the blank into a longer tube. The question for three engineers at Mannesmann was how much work the very first stand could take on. Make the opening in the blank generous and there’s room to get the mandrel in. That leaves a gap. Where the rolls press inward, some movement goes into taking up that gap before the wall gets squeezed between roll and mandrel. Alfred Lampe, Gheorghe Arnatu and Hermann J. Frentzen saw a chance to change the clearance just where the rolls needed it. Their proposal put shaping rolls immediately ahead of the first working stand. Picture a round ring pressed into a slight oval. Two opposite sides move closer to the tool inside. At this stage the object was to change the shape while preserving wall thickness. The first working groove could then do more stretching, easing the work farther along the mill. Figures 2 and 3 in the patent compare the effect of different starting gaps. Mannesmann filed in April 1990 and received the U.S. patent on October 20, 1992. This particular improvement belongs between piercing the blank and rolling down the wall. It’s a useful place to pause a mill film and ask exactly when the steel starts getting thinner.",
+    "aliases": [
+      "infrastructure history",
+      "Alfred Lampe"
+    ]
+  },
+  {
+    "url": "/corma-rahn-corrugated-pipe",
+    "title": "Horst Rahn and Corma’s Vertical Corrugator",
+    "description": "How gravity influenced a Corma design for forming large corrugated plastic tubes with traveling pairs of mold jaws.",
+    "headings": "Look inside a corrugation Turn the forming section upright How the mold kept up One wall or more",
+    "body": "Take a piece of corrugated drain pipe and follow one ridge around the barrel. It’s easy to see that shape once the plastic is cool. At the moment the ridge is made, the material is still soft enough to sag. Horst Rahn of Hassfurt, Germany, described the difficulty of forming tubes roughly one to two meters across. On a horizontal machine, the material at the top has to move up into the mold. Gravity gives the material at the bottom a hand. Rahn’s design sent plastic from an extruder into a head pointing down. Pairs of mold jaws sat one above another. With the tube traveling downward, gravity acted along its length. Every point around a given ring was now at the same elevation. A pressure difference brought the plastic into the grooves. The patent describes lowering pressure outside the plastic, raising it inside or using both approaches. Think of two hands closing around a tube. They move down with it, separate, then return for another bite. The machine repeated that movement with multiple pairs of jaws. That gave the line a succession of short moving molds to form a long product. Corma Inc. received U.S. Patent 6,576,180 on June 10, 2003. Rahn also discussed multilayer construction, including a smooth inner skin. That’s why a look at the cut end of a sample can teach you more than a look at its ribs. The outside profile alone won’t identify the wall construction or the machine that made it.",
+    "aliases": [
+      "infrastructure history",
+      "Horst Rahn"
+    ]
   }
 ]

@@ -6381,5 +6381,66 @@
       "Roy Streatfield",
       "British Gas"
     ]
+  },
+  {
+    "url": "/tom-humphreys-pipehorn-history",
+    "title": "Tom Humphreys and the Sound of the Pipehorn",
+    "description": "An Alabama gas engineer put pitch to work tracing cast iron. Hear what changed as the receiver approached a buried line in his 1968 patent.",
+    "headings": "A cast iron problem in Alabama What the operator heard Two frequencies on the same job From a patent to a product line",
+    "body": "Pipehorn traces its beginnings to Tom Humphreys, an Alabama Gas Company engineer trying to locate cast iron pipe. His patent gives us a Birmingham address, the full name Thomas G. Humphreys, Jr., and two dates worth keeping straight. He filed on February 11, 1966. The patent came through on December 24, 1968. Take a look at the man in Figure 1. You can tell quite a bit about the instrument from the way he’s standing. The sensing end is down by the ground. The operator can keep walking upright. Humphreys described a receiver that picked up a radio signal radiated by a concealed conductor. Inside the receiver, the strength of that signal controlled the frequency of an audible tone. Think of two knobs on an old radio. One changes the volume. Now imagine the other could change the pitch of a singer’s voice. Humphreys wanted the second effect. His design kept the loudness roughly steady while the note dropped as the receiver approached the line. The frequency of the signal on the pipe and the pitch coming out of the instrument served different purposes. The operator could hear the pitch change with each sweep even while the transmitted frequency stayed put. That distinction can get lost when somebody describes an old locator as a high-frequency machine. Pipehorn credits an early working relationship between Humphreys and Utility Tool Company with the development of additional products. A separate piece of the history turns up in Austin, Texas. A 1978 patent for finding buried access points lists Humphreys among its references. Those inventors wanted to hear a change at one particular spot along a line.",
+    "aliases": [
+      "infrastructure history",
+      "Tom Humphreys",
+      "Pipehorn"
+    ]
+  },
+  {
+    "url": "/apc-buried-electronic-markers",
+    "title": "How A.P.C. Industries Marked a Buried Splice",
+    "description": "Armond Cosman and Gary Knippelmier used a change in a locator’s signal to distinguish a buried access point from the rest of the cable.",
+    "headings": "Finding the line was only half the job Leave something for the next crew Listen in the quiet spot A clue in the references",
+    "body": "A pencil line across a street map can tell you where a cable runs. Put your finger anywhere on that line and ask a different question. Where did the crew leave the end of a stub for the next connection? In August 1977, Armond D. Cosman of Liberty Hill and Gary H. Knippelmier of Round Rock filed a U.S. patent application addressing that problem. Their list of places worth finding again included pull boxes, cable splices, branches and repair sleeves. The Texas inventors proposed burying a small tuned circuit beside the conductor at each point of interest. A coil and capacitor formed a resonant circuit. Energy from the field around the energized conductor allowed the marker to produce a local field of its own. The crew could leave it underground without a battery change on the calendar. Picture a receiver moving from one side of the cable to the other. In the arrangement shown in the patent, the response rose, dipped over the line and rose again. Locators call the low point a null. At the marker, the operator picked up a peak where the dip usually occurred. The same sweep that followed the cable could now flag a change along its route. The marker still needed a record explaining what somebody had buried it beside. The grant issued October 10, 1978, to A. P. C. Industries, Inc., of Austin. Its references include Tom Humphreys’ 1968 tracing patent. Read the two side by side and watch the question change from “Where does this pipe go?” to “Where do we need to get back into it?”",
+    "aliases": [
+      "infrastructure history",
+      "Armond Cosman",
+      "Gary Knippelmier",
+      "electronic marker"
+    ]
+  },
+  {
+    "url": "/erick-schonstedt-magnetic-locator",
+    "title": "Erick Schonstedt and the Trouble With a Bent Sensor Tube",
+    "description": "Why Erick Schonstedt supported a titanium tube in liquid to keep two magnetic sensors aligned in a 1985 locator design.",
+    "headings": "Looking for iron under the fill Make two readings cancel Gravity gets a vote What the wand could tell you",
+    "body": "A crew looking for a covered cast iron valve box has a different job from a crew following a signal down a tracer wire. A magnetic locator can pick up a local disturbance in the surrounding magnetic field. A buried chunk of iron can supply that disturbance all by itself. Erick O. Schonstedt’s 1985 patent opens with a puzzle. How do you carry two sensitive magnetic detectors through the Earth’s field and get them to stay quiet until there’s a local difference worth hearing about? Schonstedt described two matched sensors spaced apart along a nonmagnetic support. Their outputs opposed each other. In a uniform field, with both sensors aimed exactly the same way, the two readings should cancel. Bring one end closer to a piece of iron and the readings can differ. That difference is what makes a magnetic gradiometer useful. Now hold a long tube out sideways. Even a tiny amount of sag can leave the two ends pointing in slightly different directions. The sensors can then read different components of the same uniform field. Swing the instrument and the error can change along with the angle. Schonstedt’s drawing shows a titanium tube supported in a bath of liquid. Buoyancy helped carry the weight along the tube, reducing the bending that could throw the sensors out of alignment. The September 3, 1985, grant lists Schonstedt Instrument Company of Reston, Virginia. Its cutaway explains how much mechanical work went into a magnetic measurement. Out on the job, a strong response still leaves a question for the crew. Is that the missing valve box, a piece of scrap iron or the edge of a nearby casting?",
+    "aliases": [
+      "infrastructure history",
+      "Erick Schonstedt",
+      "gradiometer"
+    ]
+  },
+  {
+    "url": "/john-rippingale-parallel-utilities",
+    "title": "John Rippingale and the Problem of Two Buried Lines",
+    "description": "Two nearby conductors can distort a locate. Explore the dual-antenna transmitter John Rippingale designed for Schonstedt Instrument Company.",
+    "headings": "A second line joins the circuit Start at the receiver Give each line a recognizable signal Two graphs worth comparing",
+    "body": "Lay two conductive utilities side by side and try to put a tracing signal on just one by induction. Some of that energy can reach the neighboring line. The receiver above ground now has two fields to contend with. A nice repeatable sweep can still leave the crew wondering which line they followed. John B. Rippingale of Leesburg, Virginia, spent part of the 1980s working on ways to sort out competing fields for Schonstedt Instrument Company. Two patents show how he approached the problem from opposite ends of the equipment. In a patent issued in January 1987, Rippingale placed a compensating sensor midway between two primary sensors. He wanted a measurement of the unwanted field that he could use to correct the readings. By May of that year he had filed another application. This one took aim at the transmitter. What if the receiver could tell the two currents apart? Rippingale described a pair of transmitting antennas. One option used two different carrier frequencies. Think of two musical notes just slightly out of tune. Together they produce a pulsing beat. Separate either one from the other and the beat goes away. The electronics could use that same effect to produce an output dependent on both signals. The shape of the response across the lines gave the operator a way to judge where to position the transmitter. The second patent issued April 4, 1989. Open the drawings to Figures 6 and 8. Look at the humps on either side of the target. One becomes badly distorted when the transmitter is out of position. That’s a useful piece of history for anyone who’s ever walked back down the street to move the box and try the locate again.",
+    "aliases": [
+      "infrastructure history",
+      "John Rippingale",
+      "parallel lines"
+    ]
+  },
+  {
+    "url": "/radiodetection-john-royle-depth",
+    "title": "Why John Royle Put Stereo Audio Electronics in a Locator",
+    "description": "Inside Radiodetection’s 2010 patent for comparing two antenna signals and deciding when to withhold a depth estimate.",
+    "headings": "A part borrowed from the audio business Why two channels mattered A surprisingly good fit When the number disappeared",
+    "body": "Radiodetection dates its work in underground locating to 1977. Three decades later, one of the most interesting parts in a company patent was a component you might expect to find in recording equipment. The December 7, 2010, U.S. grant names John Mark Royle of Exeter as inventor and Radiodetection Limited of Bristol as assignee. Follow the two antennas marked 3 and 5 in the drawing. Both feed a device marked 11, a stereo audio converter. Current flowing along a buried conductor produces a magnetic field. In a simple crossing over a long straight line, the lower antenna is closer to the conductor and generally sees a stronger field. The upper antenna sits a known distance farther away. Imagine lowering the line deeper into the ground while leaving the antennas where they are. Their separation stays the same, but it becomes a smaller fraction of the distance to the line. The two readings become more alike. That comparison gives a receiver information about depth. Royle described an inexpensive 24-bit converter that could turn both antenna signals into digital samples. Its absolute accuracy had limitations. The important measurement here was how one channel compared with the other. A common scaling error can cancel when you take a ratio. One detail in the specification deserves a closer look. In the example Royle described, the processor stopped calculating depth when the signal-to-noise ratio fell below 10 decibels. That threshold belonged to this particular design. Even a clear signal can come from the wrong line. Nearby conductors and bends can change the field geometry. For an excavation crew, a displayed depth remains an estimate until the utility’s position is verified.",
+    "aliases": [
+      "infrastructure history",
+      "John Royle",
+      "Radiodetection"
+    ]
   }
 ]

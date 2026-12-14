@@ -11,7 +11,7 @@
   }));
 
   const author = document.getElementById('history-author');
-  const authorTerms = normalize('John Hamling founder author Under Pressure USA Underground Cary NC North Carolina criminal justice volunteer firefighter Rogers Tapping Service Garrison Enterprise');
+  const authorTerms = normalize('John Hamling founder author Under Pressure USA Underground Cary NC North Carolina criminal justice volunteer firefighter Rogers Tapping Service Garrison Enterprise teaching continuing education classes rural water association');
 
   function filter(save) {
     const words = normalize(query.value).split(' ');

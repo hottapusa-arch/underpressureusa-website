@@ -10,6 +10,9 @@
     text: normalize([...card.children].map(el => el.textContent).join(' ') + ' ' + card.dataset.key)
   }));
 
+  const author = document.getElementById('history-author');
+  const authorTerms = normalize('John Hamling founder author Under Pressure USA Underground Cary NC North Carolina criminal justice volunteer firefighter');
+
   function filter(save) {
     const words = normalize(query.value).split(' ');
     let count = 0;
@@ -18,7 +21,9 @@
         !words.every(word => text.includes(word));
       if (!card.hidden) count++;
     }
-    output.textContent = count ? count + ' of ' + cards.length + ' articles' :
+    const authorMatch = words.every(word => authorTerms.includes(word));
+    if (author) author.hidden = !authorMatch;
+    output.textContent = !count && author && authorMatch ? '1 author profile' : count ? count + ' of ' + cards.length + ' articles' :
       'No matches. Try a shorter name or choose Show all.';
     if (!save) return;
     const url = new URL(location.href);

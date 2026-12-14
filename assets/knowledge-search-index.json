@@ -8218,5 +8218,64 @@
       "Stephen Royle",
       "snorkel vent"
     ]
+  },
+  {
+    "url": "/hughes-broerman-sanitary-yard-hydrant",
+    "title": "The Cincinnati Hydrant That Saved Its Drain Water",
+    "description": "James Hughes and William Broerman used the next draw of water to empty a chamber beneath a yard hydrant.",
+    "headings": "After the bucket is full Two pipes, one inside the other The next customer empties the chamber A complication at the outlet",
+    "body": "Close an outdoor hydrant on a cold afternoon and the water above the buried valve still has somewhere to go. Left in the exposed pipe, it can freeze. A drain into the soil gives it an exit, but also creates a connection between the hydrant and the surrounding ground. In 1978, James L. Hughes and William E. Broerman of Cincinnati received a patent assigned to Industrial Value Analysis Inc. Their design placed a moving flow tube inside a larger standpipe. At shutoff, water from above drained into the valve body and the lower part of the standpipe, below the frost line. At the foot of the moving tube sat an ejector. When supply water began flowing again, it passed through a constriction called a venturi. The resulting low pressure drew stored water into the outgoing stream. That made room for the next drain cycle. The inventors considered what would happen if the hydrant were open but the discharge blocked. Without flow, the ejector could lose its suction. Their float and check valve arrangement addressed the risk of filling the standpipe under that condition.",
+    "aliases": [
+      "infrastructure history",
+      "James Hughes",
+      "William Broerman"
+    ]
+  },
+  {
+    "url": "/merrill-anderson-yard-hydrant-drain",
+    "title": "Stephen Anderson and the Pause Inside a Yard Hydrant",
+    "description": "A 1983 Merrill valve closed the drain before admitting supply water to the standpipe.",
+    "headings": "Two openings at the bottom A short stretch of smooth wall Timing built into the casting A different question for later",
+    "body": "A conventional draining yard hydrant needs a supply opening and a drain. With the handle down, the supply closes and the water left in the standpipe escapes into the ground below frost depth. When the handle comes up, the drain needs to close before pressurized water reaches it. Stephen J. Anderson of Storm Lake, Iowa, received a patent in February 1983 for Merrill Manufacturing Company. The detail to look for is a short length of uninterrupted round bore immediately above the valve seat. Higher up, several passages run alongside the bore. Their lower ends stop short of the seat. That small difference in elevation gives the moving valve a little travel before it exposes a route to the standpipe. The valve can leave its seat and still fit closely inside the smooth section. By the time it clears the lower ends of the passages, it has covered the drain. Supply water can now reach the standpipe without taking a shortcut into the soil. The geometry controlled when the drain opened. Where the water went remained a separate question. In 2015 another Anderson patent for Merrill described a chamber that kept the drain water inside the assembly.",
+    "aliases": [
+      "infrastructure history",
+      "Stephen Anderson",
+      "Merrill drain"
+    ]
+  },
+  {
+    "url": "/merrill-anderson-hydrant-packing-gland",
+    "title": "How Merrill Made Room for a Valve to Come Out the Top",
+    "description": "Stephen Anderson put a removable fitting around the operating rod of a yard hydrant with a permanently assembled body.",
+    "headings": "Start with the smallest opening A permanent body Two nuts around one rod Read the drawing from bottom to top",
+    "body": "The rod running down a yard hydrant can be considerably narrower than the working parts attached to its bottom end. An opening sized for the rod makes sense while the handle is moving up and down. It can become a bottleneck when the assembly needs service. In 1994, Stephen J. Anderson patented a design for Merrill Manufacturing in Storm Lake, Iowa. The head, standpipe and lower valve housing formed a permanent unit. Anderson had to find a way for the moving parts to leave that unit while the fixed parts stayed together. The inner fitting was a packing gland nut. It helped seal around the moving rod. A larger threaded nut sat around it in an oversized opening in the head. That outer piece held the smaller fitting in place and sealed against the head. With the gland assembly out of the way, the full opening became available for the rod and attached components to pass through. Anderson’s 1983 patent concentrated on the order in which the buried valve opened and closed two passages. Eleven years later the interesting dimension was at the other end of the rod, where a part from below ground had to fit through the head.",
+    "aliases": [
+      "infrastructure history",
+      "Stephen Anderson",
+      "packing gland"
+    ]
+  },
+  {
+    "url": "/baker-motley-moving-yard-hydrant",
+    "title": "Charles Motley and the Pipe That Moved With the Handle",
+    "description": "Baker Manufacturing used a sliding pipe and piston to recover water stored beneath a yard hydrant.",
+    "headings": "Watch the pipe Down to deliver water Up to make room The next stroke",
+    "body": "Many yard hydrants have a narrow operating rod inside a stationary water pipe. Charles B. Motley of Stoughton, Wisconsin, gave the pipe carrying the water a second job. In his design the pipe itself moved within an outer casing. Baker Manufacturing Company of Evansville, Wisconsin, received Motley’s patent in May 2005. Raising the handle drove the inner pipe downward against a spring-loaded supply valve. Water could then travel up the pipe to the nozzle. A plunger on the moving assembly sealed against the casing wall. Lowering the handle raised the inner pipe. The supply valve closed under spring force. At the same time the rising piston left more space beneath it, and a cam on the handle opened an air valve. With air admitted at the top, residual water could fall into the collection chamber below. On the next opening, the descending piston pushed the collected water back up the pipe. Compare that with the 1978 Hughes and Broerman design, which used suction from flowing water. In Motley’s drawing, the change in chamber volume follows the handle through every stroke.",
+    "aliases": [
+      "infrastructure history",
+      "Charles Motley"
+    ]
+  },
+  {
+    "url": "/merrill-anderson-diaphragm-yard-hydrant",
+    "title": "Merrill’s Flexible Reservoir Below the Frost Line",
+    "description": "Stephen Anderson combined a diaphragm and a venturi to make room for the water left after shutoff.",
+    "headings": "An outdoor faucet has a storage problem Thirty-two years in the patent record Making room between draws What a drawing can establish",
+    "body": "A yard hydrant that drains into its own reservoir needs enough empty space for the water left in the exposed pipe. A short draw complicates that job. Water from the previous cycle may still be in the chamber when the next column starts coming down. In 1983, Stephen J. Anderson of Storm Lake, Iowa, patented a Merrill hydrant valve that drained into the surrounding ground. His 2015 patent for the same manufacturer placed a storage chamber below the frost line. A flexible diaphragm formed part of its wall. When the hydrant opened, water from storage returned to the discharge stream. Anderson placed a venturi in the supply path. As water flowed through it, a region of lower pressure near the exit helped draw water out of the chamber faster. The diaphragm allowed the chamber volume to change. The venturi helped determine how quickly space became available again. The patent explains why the designer cared about evacuation time. It does not establish a minimum run time for every hydrant. That figure would depend on the specific equipment and the conditions under which it was tested.",
+    "aliases": [
+      "infrastructure history",
+      "Stephen Anderson",
+      "flexible reservoir"
+    ]
   }
 ]

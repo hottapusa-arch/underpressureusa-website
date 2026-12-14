@@ -7591,5 +7591,67 @@
       "Ernest Jarvis",
       "Rafael Padilla"
     ]
+  },
+  {
+    "url": "/orenco-harold-ball-septic-filter",
+    "title": "Harold Ball and the Middle of the Septic Tank",
+    "description": "How an Oregon inventor used the layers inside a septic tank to protect a filter and discharge equipment.",
+    "headings": "Three layers in one tank The first barrier A dose at a time The moving boundaries",
+    "body": "Give household wastewater time to sit and some of the solids settle to the bottom. Grease and other lighter material collect at the surface. In between is a band of relatively clear liquid. That middle layer still needs treatment, but drawing from it gives the equipment downstream a head start. In 1984, Harold L. Ball of Roseburg, Oregon, received a U.S. patent assigned to Orenco Systems. Look at the outer housing in the drawing. Most of that wall keeps liquid out. Ball placed the inlet holes at the elevation where he expected to find the clearer liquid. Inside the housing, water had to pass through a filter surrounding the discharge device. The housing kept the filter face away from the heaviest concentrations of solids above and below. Ball described two ways of sending a measured quantity onward. One used a submersible pump. Another used a siphon that started when the liquid rose sufficiently. Both drew from inside the protected area. The inlet holes stay put. The top of the sludge layer can rise as solids accumulate, and the scum layer can grow downward. That is why the space between those layers matters even on a tank equipped with a filter.",
+    "aliases": [
+      "infrastructure history",
+      "Harold Ball",
+      "septic filter"
+    ]
+  },
+  {
+    "url": "/norwalk-jan-graves-aerator",
+    "title": "Jan Graves and the Aerator That Signaled High Water",
+    "description": "Norwalk Wastewater Equipment Company used a change in motor load to flag trouble in a household treatment plant.",
+    "headings": "A treatment plant at home A second job for the foam deflector Reading the load What the warning meant",
+    "body": "A household aerobic treatment unit brings some familiar plant operations into a small space. In a design patented in 1985 by Jan D. Graves of Norwalk, Ohio, wastewater passed through pretreatment, aeration and final clarification. The middle chamber held a rotating shaft driven from above. The shaft carried a deflector for foam. Graves arranged it so that an unusual rise in liquid level would put more resistance on the spinning assembly. Picture a paddle skimming the surface of a bucket and then dipping deeper. Keeping it turning takes more effort. That extra resistance increased the torque demanded of the motor. In the Norwalk Wastewater Equipment Company design, a change in motor current could trigger a visible or audible warning. The signal began with a change in the amount of liquid touching the rotating parts. A high reading on a motor alone cannot tell an operator how many inches the water has risen. Other mechanical loads can change current too. The interesting part of the Graves design was the deliberate relationship between the height of the deflector and the normal operating level.",
+    "aliases": [
+      "infrastructure history",
+      "Jan Graves",
+      "Norwalk"
+    ]
+  },
+  {
+    "url": "/orenco-filter-bed-manifold",
+    "title": "How Orenco Spread a Dose Across a Filter Bed",
+    "description": "Four Oregon inventors tackled uneven flow in the small pipes above a wastewater filter bed.",
+    "headings": "One pipe becomes many The Oregon team Keeping the water moving Two places to watch",
+    "body": "Follow a dose of septic tank effluent out of a pump basin. It reaches a header called a manifold, divides among parallel pipes and leaves through small openings over a bed of granular material. Each opening serves only part of the bed. When a few plug up, the remaining openings take a bigger share of the work. In 1994, Orenco Systems received a U.S. patent naming Harold L. Ball, Terry R. Bounds, Eric S. Ball and Jeffrey L. Ball. The team considered what happened inside the distribution pipes as well as where the water landed. For a given flow through a pipe, a smaller internal cross section means higher average velocity. The inventors related dosing flow to pipe area to produce a scouring action intended to limit biological buildup. At the openings, shields helped keep the surrounding bed material clear of the outlets. A mesh fabric intercepted water traveling downward to spread it farther through the bed. The design included a pressure switch at the manifold and a high water alarm in the pump basin. One watched the effort involved in feeding the pipes. The other watched what was backing up before them.",
+    "aliases": [
+      "infrastructure history",
+      "Jeffrey Ball",
+      "distribution manifold"
+    ]
+  },
+  {
+    "url": "/orenco-textile-filter-sheets",
+    "title": "Why Orenco Used Fabric in a Wastewater Filter",
+    "description": "Terry Bounds, Harold Ball and Eric Ball explored how vertical textile sheets could support aerobic treatment.",
+    "headings": "A place for organisms to grow A change in materials Read the white space What a sample can show",
+    "body": "After a septic tank separates much of the settleable material, dissolved organic matter remains in the liquid. In an aerobic filter, microorganisms attached to surfaces can break down some of that material. They need access to oxygen as wastewater passes over them. In an earlier Orenco patent, the engineering challenge was getting liquid spread over a bed of particles. In 2003, three of the same inventors appeared on another U.S. patent. Terry R. Bounds, Harold L. Ball and Eric S. Ball described using textile material as the filter medium itself. One arrangement put sheets upright with narrow gaps between them. Liquid applied from above could wet the fibers and drain downward. The spaces between sheets left paths for air. The inventors discussed how much open space the fabric contained and how much water it held after wetting. Those are separate properties. A fabric can have numerous openings and still retain water along its fibers. Hold a dry sample up to the light and you can see part of the story. Wet it and watch how it drains to see another part. Establishing treatment performance takes measurements of the wastewater going in and coming out.",
+    "aliases": [
+      "infrastructure history",
+      "Terry Bounds",
+      "Eric Ball",
+      "textile media"
+    ]
+  },
+  {
+    "url": "/infiltrator-leaching-chamber-slots",
+    "title": "Infiltrator Systems and the Shape of a Drainfield Slot",
+    "description": "Daniel Swistak and James Burnes worked out how to mold angled openings near the foot of a leaching chamber.",
+    "headings": "Under the yard Which end is wider? Getting the mold out Two views of the same part",
+    "body": "In a chamber drainfield, effluent enters a buried open-bottom structure and spreads over the soil beneath it. The surrounding soil plays a role in further treatment. Along the sides of some chambers, rows of narrow openings provide additional paths out of the chamber. In 2009, Infiltrator Systems received a U.S. patent naming Daniel J. Swistak and James J. Burnes. Trace one of their slots from inside the chamber toward the soil. The path slopes down and gets narrower. The smallest opening is on the soil side. Now picture the solid piece of tooling that occupied that slot while the plastic took shape. Its wide inner end could hardly pull straight through the narrow outer opening. The inventors described sliding components that retracted toward the inside. Near the bottom, a raised fin along the base flange complicated access from outside. Moving the tooling inward let the designers carry the openings farther down the wall. A contractor looking at the chamber sees the route effluent can take into the soil. A toolmaker looking at the same cross section sees the route a mold component needs to take before the chamber can leave the factory.",
+    "aliases": [
+      "infrastructure history",
+      "Daniel Swistak",
+      "James Burnes",
+      "Infiltrator"
+    ]
   }
 ]

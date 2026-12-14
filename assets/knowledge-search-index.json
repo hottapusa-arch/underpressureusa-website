@@ -7470,5 +7470,66 @@
       "AT&T",
       "Kent Connole"
     ]
+  },
+  {
+    "url": "/environment-one-grinder-pump-tank",
+    "title": "Environment One and the Buried Grinder Pump",
+    "description": "How Richard Grace and Kenneth Rochow separated pump access from sewage storage in a pressure sewer installation.",
+    "headings": "A small pumping station in the yard Two covers on one installation Why the joint mattered Reading an old station drawing",
+    "body": "In a pressure sewer, wastewater can reach a small collection tank by gravity and leave through a pipe under pressure. A grinder reduces the size of solids before the pump sends the mixture toward the sewer main. That puts a piece of machinery out in the yard that somebody will eventually have to reach. Richard C. Grace and Kenneth H. Rochow addressed that problem in a patent granted to Environment/One Corporation in 1977. Look halfway down the drawing. The lower tank has its own sealed top plate. The pump hangs from that plate with its working end down in the sewage. Above it sits a separate access enclosure. Opening the cover at grade leaves the lid on the sewage compartment in place. That distinction is easy to miss from the surface. The inventors wanted a buried assembly that could survive field installation without losing its seal. They specified a corrosion-resistant upper housing and deliberately made its lower end a little smaller across than the tank beneath it. A crew looking at a replacement pump needs more than the diameter of the discharge line. The support plate, access opening and space above the unit all matter. This drawing records one early arrangement. Later grinder stations can have very different provisions for removal.",
+    "aliases": [
+      "infrastructure history",
+      "Richard Grace",
+      "Kenneth Rochow",
+      "E One"
+    ]
+  },
+  {
+    "url": "/flygt-wet-well-circulation",
+    "title": "Why Flygt Sent Sewage Back Into the Wet Well",
+    "description": "Folke Landquist used a short burst of pump discharge to stir deposits in a sewage lift station.",
+    "headings": "Water leaves, solids stay Two arrows tell the story A short return trip Where the gallons went",
+    "body": "Watch the level fall in a wet well and it looks like the pump is clearing the station. Down at the bottom, a bank of sludge can sit outside the strongest flow into the pump. The next cycle may take another load of water right past it. In 1990 Flygt AB received a U.S. patent for an automatic circulation device by Folke Landquist. In Figure 1, arrow A follows the normal route up the discharge pipe. Arrow B shows what happens when a valve on the pressure side opens. Part of the flow shoots back into the well. The jet agitates material that has settled, giving the pump another chance to pick it up. Landquist described opening the valve briefly at a point such as pump startup. Pump pressure acts on a mechanism that includes a ball and bellows. As the ball closes the return passage, the discharge resumes its usual route. While the jet runs, some of the gallons passing through the impeller are still inside the station. That is why pump flow and flow delivered to the force main can differ during a cleaning cycle. The patent gives a reason for that difference, but no universal cleaning time for every well.",
+    "aliases": [
+      "infrastructure history",
+      "Folke Landquist",
+      "Flygt"
+    ]
+  },
+  {
+    "url": "/flygt-duplex-pump-connections",
+    "title": "How Flygt Rearranged a Two-Pump Wet Well",
+    "description": "Bengt Sodergard moved pump connections close to the wall to reduce places where stringy debris could hang up.",
+    "headings": "What the guides do A snag above the floor Look down from the top A question for the next station tour",
+    "body": "A submersible sewage pump can travel down guides to meet a fixed discharge connection. That lets a crew lift the pump out while the discharge piping stays put. In a duplex station, two pumps need room to make that trip. The guides and connection hardware also give long strips of material somewhere to catch. In a 1997 patent assigned to ITT Flygt AB, Bengt Sodergard explained why a steep bottom alone left part of the problem unsolved. Sloping the floor toward the suction inlet helps direct loose material downhill. A strip draped over a fitting can stay suspended above that slope through cycle after cycle. The overhead view shows how Sodergard worked around the curve of the wet well. He reversed the orientation of one connection relative to the other. The pair could then sit close against the wall, with the connections mounted on the wall or a shelf formed into it. On a plan drawing, trace the space between the back of each connection and the wall. Then follow the guides upward in the section view. Those two views together explain what the designer was trying to keep out of the path of floating debris.",
+    "aliases": [
+      "infrastructure history",
+      "Bengt Sodergard",
+      "Flygt"
+    ]
+  },
+  {
+    "url": "/smith-loveless-single-port-impeller",
+    "title": "The Single-Port Impeller at Smith and Loveless",
+    "description": "Frank Weis designed a sewage pump impeller with two curved vanes and one main passage for solids.",
+    "headings": "Follow the opening Two vanes and a wall Balancing a lopsided part Why leave a small hole?",
+    "body": "Wastewater enters a centrifugal pump impeller through a central opening called the eye. As the impeller turns, the vanes guide flow outward. Anything carried along with the water has to negotiate the turn and fit through the passage. Frank G. Weis drew two curved vanes spreading out from the eye. They formed two chambers that widened toward the rim. Then he put a wall across one chamber. That left one main route for the sewage. The U.S. patent, granted in 2000 to Smith & Loveless of Lenexa, Kansas, shows how much engineering went into the side that carried little or no flow. The plates enclosing the vanes are called shrouds. Weis made them thicker in selected places to balance the rotating assembly. He also described filling the blocked chamber with material about as heavy per unit volume as the liquid being pumped. Another version allowed a small stream through the blocking wall. Weis intended that bleed flow to prevent cavitation near the end of a vane, where low pressure could allow vapor bubbles to form. The small opening served a hydraulic purpose. The large passage still had to handle the solids.",
+    "aliases": [
+      "infrastructure history",
+      "Frank Weis",
+      "Smith and Loveless"
+    ]
+  },
+  {
+    "url": "/flygt-sewage-pump-stop-level",
+    "title": "The Water Left Behind at Pump Shutoff",
+    "description": "Anders Morin explored how changing the stopping point on selected cycles could carry settled material out of a wet well.",
+    "headings": "The same stopping point A problem near the motor An occasional deeper cycle Why the model matters",
+    "body": "Imagine watching a lift station level chart for a day. The line climbs as sewage comes in and falls when a pump starts. Draw a line through the low points. Below that line sits a volume of wastewater the station never fully draws down in normal service. In a U.S. patent granted to ITT Flygt AB in 2001, Anders Morin described stations where pumping normally stopped as the surface reached the upper part of the submerged motor. Sludge could accumulate in the remaining volume and foul the impeller. Morin proposed selecting intervals when the pump would run past its ordinary stopping point. On those cycles the water would drop until air began entering the intake. The intent was to move accumulated material out with the last of the water. That change would show up on the level chart as an occasional deeper valley among the ordinary ones. Air entering a pump can interrupt flow. Some motors also depend on surrounding liquid for cooling. Before interpreting a deep drawdown on a real station trend, compare the control sequence with the installed pump’s operating limits. A patent drawing cannot establish a safe stop level for another machine.",
+    "aliases": [
+      "infrastructure history",
+      "Anders Morin",
+      "Flygt"
+    ]
   }
 ]

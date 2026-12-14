@@ -7848,5 +7848,67 @@
       "Ryan Bonell",
       "Hassan Shokouhi"
     ]
+  },
+  {
+    "url": "/a-lok-folded-manhole-gasket",
+    "title": "Why A-Lok Put a Fold in a Manhole Gasket",
+    "description": "Jack Ditcher and James Westhoff gave the rubber between the pipe and the concrete room to move.",
+    "headings": "Two circles on a shop drawing A Pennsylvania design Where the extra length went Reading a connector detail",
+    "body": "Draw a pipe inside a larger hole in a concrete manhole. With both centers on the same mark, the space around the pipe is even. Move the pipe a little to the left. The gasket now has to span a wider gap on the right while fitting into less space on the left. In 1983, Jack Ditcher of Langhorne and James A. Westhoff received a U.S. patent assigned to A-Lok Products of Tullytown, Pennsylvania. They gave each edge of the gasket a different job. A compression band pressed the outer flange against the concrete opening. At the other edge, a thick elastic bead hugged the outside of the pipe. The interesting part of the drawing is the rubber between them. Two sloping sections met in a V. On the wide side of an uneven gap, the fold could open. Across the pipe, the fold had room to close. That movement helped the two sealing edges stay in contact. A view straight down the pipe hides most of the fold. The section through the rubber explains the movement. The allowable offset for a particular connector still comes from its tested limits.",
+    "aliases": [
+      "infrastructure history",
+      "Jack Ditcher",
+      "James Westhoff",
+      "A Lok"
+    ]
+  },
+  {
+    "url": "/a-lok-manhole-waterlock",
+    "title": "The A-Lok Sleeve Behind the Grade Rings",
+    "description": "Jack and Eric Ditcher designed a barrier for water entering between the top of a manhole and the street casting.",
+    "headings": "The last few inches to grade A route behind the iron A sleeve shaped like a hat A second location for Jack Ditcher",
+    "body": "A precast structure comes in standard heights. The pavement above it follows the street. Adjustment rings help make up the difference between the top of the structure and the elevation the iron frame needs to reach. Each additional ring introduces another joint. Water in the surrounding fill can reach those joints below the street surface. Once it crosses the stack, it can run down the inside wall. A tight fit between the lid and its seat does little for water arriving underneath the frame. In 1985, A-Lok Products received a patent naming Jack Ditcher and Eric A. Ditcher. Their drawing shows a cylindrical sleeve with a broad flange at its base. The flange could be embedded in the concrete riser or sealed against it with gaskets. The sleeve extended up inside the stack of rings. Its upper edge could be trimmed to meet the underside of the frame shoulder. The same basic part could serve several different stack heights. Two years earlier, Jack Ditcher and James Westhoff had patented a flexible gasket for the pipe entering the wall. The two drawings make a useful pair for anyone tracing groundwater from the street down to the pipe.",
+    "aliases": [
+      "infrastructure history",
+      "Jack Ditcher",
+      "Eric Ditcher",
+      "grade rings"
+    ]
+  },
+  {
+    "url": "/npc-gundy-gel-manhole-seal",
+    "title": "William Gundy and the Water Inside the Seal",
+    "description": "An inventor at NPC in Milford, New Hampshire, used a water-activated gel to fill an elastic sewer connector.",
+    "headings": "A hollow ring Two jobs for the water Where the gel stayed A different way to apply pressure",
+    "body": "Look at the end of the material in William P. Gundy’s drawing. The empty space running through it is as important as the elastic wall. Once the sleeve forms a ring around the pipe, that space becomes a continuous chamber. Gundy’s 1991 U.S. patent for NPC of Milford, New Hampshire, described a sleeve with a coagulant already inside. Water introduced through a valve under pressure expanded the sleeve against the pipe and the opening in the manhole. The water also activated the material in the chamber. Over time the mixture became a thick gel containing small cells. Gundy specified that the fill would remain viscous. A sketch of this detail can look like a grouting operation until you trace the boundary of the sleeve. The liquid went into the connector itself. The elastic wall separated the fill from the concrete on one side and from the pipe on the other. A metal expansion band pushes a gasket outward from inside its circumference. Gundy used pressure within the gasket to move its walls apart. The patent records that design choice. How often crews encountered it is a question for installation records and old supplier catalogs.",
+    "aliases": [
+      "infrastructure history",
+      "William Gundy",
+      "NPC"
+    ]
+  },
+  {
+    "url": "/npc-brockway-richardson-expansion-band",
+    "title": "The Overlap in an NPC Expansion Band",
+    "description": "Robert Brockway and Lester Richardson found a way to hold an expanded ring and smooth the step where its ends meet.",
+    "headings": "Working from the inside A row of choices Look beyond the tab A small detail in a large structure",
+    "body": "A connector seated in a round concrete opening needs pressure around its outside edge. One way to get that pressure is to put a band inside the rubber and increase the diameter of the band. The challenge comes when the expanding force goes away. Robert D. Brockway of Milford and Lester F. Richardson of Mont Vernon, New Hampshire, worked on that problem for NPC. Their 2000 patent shows a series of slots near one end of a rolled strip. The opposite end carries a locking tab. As the circle grows, the two ends slide past each other and the overlap shrinks. The tab can pass over the slots during expansion and engage one of them to hold the selected diameter. The strip continues past the locking point. That extra length eases the transition where the thickness changes from two layers of material to one. The shape matters because the rubber bears against the band all the way around the opening. A full manhole section can reduce this assembly to a thin line. On the enlarged drawing, you can see two separate design problems at the same spot. The lock holds the circumference while the overlap shapes the surface pressing against the seal.",
+    "aliases": [
+      "infrastructure history",
+      "Robert Brockway",
+      "Lester Richardson"
+    ]
+  },
+  {
+    "url": "/press-seal-happel-thin-wall-connector",
+    "title": "Andrew Happel and the Thin-Wall Pipe Connection",
+    "description": "Press-Seal used a threaded ring and a large nut to seal a pipe through plastic, fiberglass or metal.",
+    "headings": "The missing depth A Fort Wayne solution Trace the two seals Two routes for a leak",
+    "body": "In a thick precast wall, the cylindrical surface of a pipe opening gives an expansion band room to press a gasket outward. Cut the same diameter hole through a thin fiberglass structure and that broad surface becomes a narrow edge. The two faces of the wall offer more room. Andrew J. Happel of Fort Wayne, Indiana, designed a connector for relatively thin walls. His 2010 U.S. patent went to Press-Seal Gasket Corporation, also of Fort Wayne. The drawing looks a little like a bulkhead fitting with a pipe running through its center. A relatively rigid ring carried external threads. A large nut on those threads bore against one face of the wall. On the opposite face, a resilient projection compressed against the wall as the two parts drew together. A second projection faced inward. It pressed against the outside of the pipe passing through the assembly. One contact followed the flat face of the structure. The other followed the curve of the pipe. Imagine following a drop of water around the outside of the fitting. Now follow another along the pipe. The two paths explain why Happel needed both sealing surfaces, even though the finished connection occupies a single hole.",
+    "aliases": [
+      "infrastructure history",
+      "Andrew Happel",
+      "Press Seal"
+    ]
   }
 ]

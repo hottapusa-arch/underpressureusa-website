@@ -8277,5 +8277,61 @@
       "Stephen Anderson",
       "flexible reservoir"
     ]
+  },
+  {
+    "url": "/stanley-ford-meter-support",
+    "title": "Stanley Ford and the Tube Beneath the Water Meter",
+    "description": "In 1976 a Wabash inventor used a crosspiece to steady two flexible service pipes inside a meter box.",
+    "headings": "A change under the meter The problem with a flexible connection Two holes across one tube A second Wabash story",
+    "body": "A water meter bridges the gap between the utility service and the line going to the customer. The two ends have to meet the meter squarely. What holds them there when the pipes coming up from the bottom of the box can twist? Stanley W. Ford of Wabash, Indiana, called out the relatively low resistance of plastic pipe to twisting in a patent granted to The Ford Meter Box Company in June 1976. A setter that depended on the stiffness of the service pipes could leave the meter free to move. Ford ran a tube across the box below the meter. Each service pipe passed through a separate hole across that tube. The spacing between the holes established the spacing between the pipes. The drawings show several ways to hold the crosspiece in place. One version pressed against opposite walls. Another used a stake at the bottom. In Figure 2, wires suspended the support from the sides. Our Edwin Ford history traces the business of putting meters outside the house. Stanley Ford’s patent takes us inside the box decades later, when a change in pipe material gave the manufacturer a new reason to revisit the support.",
+    "aliases": [
+      "infrastructure history",
+      "Stanley Ford"
+    ]
+  },
+  {
+    "url": "/watts-miller-diagonal-meter-resetter",
+    "title": "Why Louis Miller Turned a Water Meter Diagonally",
+    "description": "A Watts Regulator patent shows how to make space for backflow protection between existing service connections.",
+    "headings": "Start with two fixed ends A Massachusetts inventor looks up Read Figure 2 from above What a tape measure misses",
+    "body": "Imagine looking down into an existing meter box. The utility line comes in from one side. The customer line leaves on the other. Between them is just enough room for the meter. Now the job calls for a backflow preventer on the customer side. Louis M. Miller of Dracut, Massachusetts, described that problem in a 1990 patent assigned to Watts Regulator Company of Lawrence. His resetter used the space above the original line. The clever part is easiest to see by comparing two views of the same installation. The resetter routes incoming water up to a curved fitting called a horn. A second horn receives water leaving the meter. The two face one another along a diagonal across the box. That angle reduces the length the meter occupies when measured along the original direction of the service. The return passage brings water back to the lower level, with the backflow preventer between the resetter outlet and the customer line. The distance between the existing connections is only one dimension. Miller also needed width for the angled body and height for the raised assembly. The plan and elevation together explain how all three dimensions figured into the job.",
+    "aliases": [
+      "infrastructure history",
+      "Louis Miller"
+    ]
+  },
+  {
+    "url": "/nicor-cook-radio-meter-lid",
+    "title": "Jeffrey Cook and the Water Meter Lid That Let Radio Signals Through",
+    "description": "A California inventor reconsidered the material and underside of a meter box cover as utilities adopted automated reading.",
+    "headings": "The trip from the register A different requirement for a lid Turn the drawing over Two kinds of performance",
+    "body": "A buried meter can measure water perfectly and still be difficult to read from the street. In a radio reading system, an interface collects the reading and a transmitter sends it toward a receiver. The signal has to leave the box. A metal cover can get in its way. In November 2009, Jeffrey A. Cook of Santa Rosa, California, received a patent assigned to Nicor, Inc. of Healdsburg. Cook described a cover made from a polymer selected to let radio signals pass while standing up to conditions at the surface. The upper face tells only part of the story. Underneath, ribs stiffen the cover and provide places to attach the meter interface. A noncorroding lock secures the cover to its frame. Those mounting points gave the designer a way to locate the electronics near the surface while the meter itself stayed down at pipe level. A utility choosing a cover needs to know how it behaves under the loads expected at that location. The reading crew also needs to know whether the receiver can hear the meter. Cook’s patent explains why both questions belong in the same conversation.",
+    "aliases": [
+      "infrastructure history",
+      "Jeffrey Cook",
+      "Nicor"
+    ]
+  },
+  {
+    "url": "/mcdonald-aspen-threaded-meter-pit",
+    "title": "Randal Aspen and the Height-Adjustable Meter Pit",
+    "description": "A. Y. McDonald’s two-piece pit used a thread as wide as the housing to adjust the elevation of the lid.",
+    "headings": "Two elevations on one job A thread around the whole pit Watch the overlap A separate adjustment inside",
+    "body": "The depth of the water service determines where the pipe enters the meter pit. The finished lawn or sidewalk determines where the lid belongs. Between rough grading and the last load of topsoil, one of those marks can change while the other stays put. Randal S. Aspen of Lebanon, Tennessee, designed a housing for A. Y. McDonald Manufacturing Company of Dubuque, Iowa. His U.S. patent, granted in February 2021, shows a lower body and an upper section carrying the lid. The broad spiral visible on the outside has a matching thread on the adjoining section. Both turn around the same vertical centerline. The arrangement works on the principle of a screw cap enlarged to the diameter of a meter pit. In the section view, mark the bottom of the lower housing. Now follow the upper section through part of a turn. The distance the two pieces overlap changes, carrying the lid higher or lower relative to that mark. Changing the height of the box solves a surface problem. It leaves the distance between the meter connections untouched. Another McDonald patent tackled that dimension with a sliding flange.",
+    "aliases": [
+      "infrastructure history",
+      "Randal Aspen"
+    ]
+  },
+  {
+    "url": "/mcdonald-yaklin-telescoping-meter-flange",
+    "title": "Sebastian Yaklin and the Sliding Meter Flange",
+    "description": "An Iowa designer gave one part of a meter coupling room to move along the pipe while keeping it captive.",
+    "headings": "The last bit of room A fitting within a fitting What guides the slide A useful comparison",
+    "body": "A meter setter holds the service connections a set distance apart. That makes the final fit interesting. The meter has to occupy the space between the two ends, and the hardware that brings the joint together needs room to move. In August 2022, Sebastian Yaklin of Dubuque, Iowa, received a patent assigned to A. Y. McDonald Manufacturing Company. The drawing separates two parts that can look like one solid piece on an assembled setter. The body carries the water passage. A flange surrounds the outside of that passage. The inside of the flange has a guide surface that rides along the outside of the port. The length of that contact keeps the flange aligned as it slides along the direction of flow. A retainer fixed to the body presents a shoulder. A second shoulder on the moving flange meets it at the end of travel. The flange can change position without sliding off the end. Randal Aspen’s adjustable pit moved the lid vertically. Yaklin’s flange moved along the meter connection. Viewed together, the two McDonald drawings show why a crew can have the lid exactly at grade and still need room to work at the joint below.",
+    "aliases": [
+      "infrastructure history",
+      "Sebastian Yaklin"
+    ]
   }
 ]

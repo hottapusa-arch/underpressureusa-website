@@ -7387,5 +7387,65 @@
       "infrastructure history",
       "bore spacers"
     ]
+  },
+  {
+    "url": "/morse-cornell-buried-telegraph",
+    "title": "The Buried Telegraph That Morse Took Overhead",
+    "description": "Samuel Morse’s correspondence tells why Ezra Cornell’s trenching work stopped on the Washington to Baltimore line in 1843.",
+    "headings": "A bid for the wrong pipe An outfit with eight mules Why the trenching stopped A different place for the insulation",
+    "body": "When Samuel Morse advertised for lead tube for his telegraph, a Philadelphia firm sent samples of iron instead. Morris, Tasker & Morris wanted the order badly enough to ask that the price stay confidential. The correspondence made it into a collection edited by Morse’s son. It’s an odd place to find a pipe supplier until you look at the original plan for the line between Washington and Baltimore. The wires were going underground. Ezra Cornell devised a plow to put the pipe in the ground. The account in the family collection describes eight mules pulling the machine and work advancing as far as the Relay House. Moving soil was only part of the job. The wires had to remain electrically isolated inside the lead tube. In a letter describing the trouble late in 1843, Morse blamed the condition of the pipe and inadequate wire insulation. The season was also closing in. Even a crew that could keep laying pipe had no way to turn that progress into a dependable circuit without solving the insulation problem. By March 1844 Morse was discussing the decision to put the wires on poles. That left another question for the builders. How would they isolate each wire where it met a support? The Washington–Baltimore line opened that May. The poles are easy to picture. The paper trail from the abandoned trench tells us why they were there.",
+    "aliases": [
+      "infrastructure history",
+      "Samuel Morse",
+      "Ezra Cornell"
+    ]
+  },
+  {
+    "url": "/corning-maurer-schultz-optical-fiber",
+    "title": "How Corning Gave Light a Path Through Glass",
+    "description": "Robert Maurer and Peter Schultz described a fused silica core and cladding in a 1972 patent that helps explain modern fiber cable.",
+    "headings": "Two kinds of glass A deliberate difference What the patent covered From the glass to the street",
+    "body": "Take a look at the end view in the drawing. The little circle in the middle is the core. The glass around it is the cladding. If the two materials had exactly the same optical properties, the light would have no reason to treat the circle as a boundary. Robert D. Maurer and Peter C. Schultz of Painted Post, New York, filed their application on May 11, 1970. Their design called for high-purity fused silica around a core of silica with a small addition of metal oxide. The addition raised the refractive index of the core above that of the cladding. In a simple ray picture, light traveling in the core and meeting the boundary at a sufficiently shallow angle to the surface reflects back inside. Repeated reflections help explain how the glass guides light. Corning Glass Works received U.S. Patent 3,659,915 on May 2, 1972. The two names on this grant belong to this particular glass design. The history of making low-loss fiber in commercial lengths involved many more people. Follow the layers outward in a modern cable and you’ll find protection around the glass. Farther out there may be a duct carrying the whole cable. The cladding does its optical work right against the core. A tough outside jacket can’t take its place. Bends still matter because light can escape the guide when the fiber curves too sharply.",
+    "aliases": [
+      "infrastructure history",
+      "Robert Maurer",
+      "Peter Schultz",
+      "fiber optics"
+    ]
+  },
+  {
+    "url": "/western-electric-pulp-telephone-cable",
+    "title": "Western Electric and the Last Inch of Duct Space",
+    "description": "Helmut Durr and Charles Heard worked on fitting more telephone pairs inside the conduits already under city streets.",
+    "headings": "Start with the street Count it twice What held the pulp in place An old duct gets another job",
+    "body": "In their patent application, Helmut E. Durr and Charles B. Heard Jr. described a problem telephone planners faced in crowded cities. Other utilities already occupied much of the ground. Digging below the existing ducts could be expensive or impossible. Western Electric’s engineers turned to something small enough to hold between two fingers. How much room did the insulation on one copper wire take up? A telephone pair has two insulated conductors. Put hundreds of pairs under one sheath and a very small change in the outside diameter of each wire matters. The useful comparison for Durr and Heard was the number of pairs in a given cross-sectional area. The inventors described an adhesive layer between the metal and the pulp insulation. The cover needed to hold onto the conductor. Its electrical properties mattered too. The insulation between nearby wires affects how much electrical charge the pair stores for a given voltage. That gave the designers two things to control while making the covering compact. A cable could fit the opening and still fall short electrically. Western Electric received the patent on January 10, 1984. The specification makes a good case for saving accurate conduit records. On this job the size of a hole built years earlier was driving decisions all the way back to the wire factory.",
+    "aliases": [
+      "infrastructure history",
+      "Helmut Durr"
+    ]
+  },
+  {
+    "url": "/western-electric-cable-pulling-eye",
+    "title": "Western Electric’s Grip on a Telephone Cable",
+    "description": "John Lasak and Costenzio Tuzzalino designed a pulling eye that took hold inside a bundle of telephone wires.",
+    "headings": "One connection between two long lines Read the drawing from the eye back A grip from two directions What changed with fiber",
+    "body": "A pulling line runs through an empty duct. A reel holds the cable that will occupy it. Between them sits a short piece of hardware that has to transfer the pull from one to the other. John L. Lasak and Costenzio A. Tuzzalino of Illinois focused on that connection in a November 1980 application for Western Electric. Their drawing starts with a cable containing a bundle of wires under a common sheath. The loop at the front gives the pulling line a place to connect. Behind it, a threaded spike reaches into the wire bundle. A cylindrical shell surrounds the end of the cable. In section, the thread looks a little like an auger. The spiral provided a groove for wires inside the bundle. The inventors described compressing the surrounding shell so the wires engaged that groove more closely. The outside shell and the inside thread worked together to transfer the load. Western Electric received the patent on February 21, 1984. Its description covers overhead pulls and underground conduit. The same question about carrying tension comes up with optical cable, but the construction is different. A bundle of copper wires and a cable containing glass fibers have different load paths. The old drawing explains one historical design. The cable manufacturer’s specifications govern the pulling attachment and tension on a current job.",
+    "aliases": [
+      "infrastructure history",
+      "John Lasak"
+    ]
+  },
+  {
+    "url": "/bell-labs-waterblocking-cable",
+    "title": "How Bell Labs Slowed Water Inside a Cable",
+    "description": "A 1994 Bell Laboratories patent tackled water traveling lengthwise between insulated conductors in buried cable.",
+    "headings": "A second direction for water The problem at the splice A material that changes when wet Six names on the drawing",
+    "body": "Look at a cut end of a telephone cable. The wires are round. Even packed close together, they leave narrow spaces. Follow those openings down the cable and you can see how water entering through a damaged jacket might travel well beyond the original break. Filling the spaces was already a familiar idea. The inventors described a drawback crews encountered with petroleum jelly compounds. Someone had to clean the filling material off the individual wires or fibers at a splice. A manufacturer also had to get the material into the middle of the bundle. The patent discusses cables with as many as 3,000 pairs of insulated metal conductors. That’s a lot of narrow passages. The Bell Labs team described a gel carrying particles of a superabsorbent polymer. Distributing the material throughout the core put it near the paths water could follow. When exposed to water, the particles swell and help obstruct those paths. Kent Connole, Richard Cuprak, Myles Grunewald, David Mitchell, Gabriel Pellicciotti and Albert Tingley shared the patent issued to AT&T Bell Laboratories on April 26, 1994. The difference between keeping water outside and limiting its travel inside is worth remembering. A cable can include waterblocking material and still have a damaged jacket. The two layers answer different questions.",
+    "aliases": [
+      "infrastructure history",
+      "Bell Labs",
+      "AT&T",
+      "Kent Connole"
+    ]
   }
 ]

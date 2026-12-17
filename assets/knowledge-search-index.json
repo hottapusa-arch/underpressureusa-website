@@ -9257,5 +9257,161 @@
       "Romac Industries",
       "waterworks fittings"
     ]
+  },
+  {
+    "url": "/val-matic-air-valve-seat",
+    "title": "The Little Lip That Sealed a Val-Matic Air Valve",
+    "description": "Robert Smetters and Ted Makowan put a groove inside a rubber seat so its edge could follow the curve of a float.",
+    "headings": "When the water catches up Two inventors in Illinois Look under the slot From the Patent to the Field",
+    "body": "Picture a main filling with water. Air ahead of the water needs a way out. At the top of the valve in the drawing, the opening is clear while the float hangs low. Once water lifts the float, that same opening has to hold water back. Robert W. Smetters and Ted J. Makowan of Schaumburg tackled the last fraction of that travel. Their June 1998 patent for Val-Matic shows a change you could easily miss with the valve assembled. They cut a circular slot into the inside wall of the resilient seat. The cut leaves a thin lip below it. A thick block of rubber resists bending. Give the lower edge some room behind it and it can flex against the curved float. Open the patent to Figure 5 and look for the edge marked 49. The roadside photograph shows an air valve on the Elkesley to Lincoln water pipeline in England. You can pick out the exposed assembly from the road. The contact between the float and its seat takes a section drawing to see. The photograph illustrates the setting of an air valve of unconfirmed make.",
+    "aliases": [
+      "infrastructure history",
+      "Robert Smetters",
+      "Ted Makowan",
+      "Val-Matic",
+      "air release",
+      "air valves",
+      "vacuum valve"
+    ]
+  },
+  {
+    "url": "/meir-shoval-pulse-purge-valve",
+    "title": "Meir Shoval’s Pulse-Operated Air Valve",
+    "description": "An A.R.I. design used a small automatic valve to open a separate passage for a larger volume of gas.",
+    "headings": "A bigger opening takes more force Separate the jobs Follow the control passage Where the gas goes",
+    "body": "Put the same pressure difference across two round openings. Give one twice the diameter of the other and you get four times the area. That means four times the force on a flat closure spanning the opening. A float that can move a little seal may struggle with the bigger one. In a U.S. patent granted to A.R.I. Flow Control Accessories in February 2016, Meir Shoval described a small automatic valve working alongside a larger gas outlet. The patent calls the larger part a discharge faucet. It normally stays closed. A change in liquid level moves the float. The automatic valve can then send a brief flow of fluid into a control chamber. That pulse moves the larger outlet into its open position so accumulated gas can escape. Trace the small passage to the control chamber first. Now find the larger path out of the housing. The little passage only has to carry enough flow to operate the mechanism. The bulk of the gas has its own way out.",
+    "aliases": [
+      "infrastructure history",
+      "Meir Shoval",
+      "ARI",
+      "air release",
+      "air valves",
+      "vacuum valve"
+    ]
+  },
+  {
+    "url": "/dezurik-combination-air-valve-piston",
+    "title": "How a DeZURIK Air Valve Put Line Pressure to Work",
+    "description": "Five Minnesota inventors paired a float with a piston to handle changing water levels in a combination air valve.",
+    "headings": "Two different days on the same main A team in Minnesota Read from the bottom up Read back down",
+    "body": "On filling day a valve may have to pass a large volume of air. A week later the line is full and under pressure, but a smaller pocket of air can still collect at a high point. Those two conditions put different demands on the moving parts. Forrest Halvorson, Larry Larson, Vincent M. Sabalvaro III, Duane Plumski and Adam L. Kalthoff shared a May 2017 patent assigned to DeZURIK of Sartell. Their drawing puts a float, disc and piston head on the same vertical assembly. With the housing empty, the float sits low and the main disc leaves a path for air. As water enters, buoyancy lifts the assembly until the disc seals. The pressure in the pipeline now has a part to play. Smaller seals respond as air accumulates and the water level changes. They control pressure acting on the piston and help the assembly open and close. Cover the top of the drawing and you can explain the first lift. Uncover it and you can follow how the valve uses pressure during service.",
+    "aliases": [
+      "infrastructure history",
+      "Forrest Halvorson",
+      "Larry Larson",
+      "Vincent Sabalvaro",
+      "Duane Plumski",
+      "Adam Kalthoff",
+      "DeZURIK",
+      "air release",
+      "air valves",
+      "vacuum valve"
+    ]
+  },
+  {
+    "url": "/itzhak-ogen-air-valve-inlet",
+    "title": "Why Itzhak Ogen Changed the Inlet of an Air Valve",
+    "description": "A.R.I. inventor Itzhak Ogen redirected incoming flow to keep a gas purge valve from closing too soon.",
+    "headings": "Still air in the pipe Look below the float Where the openings sit A second adjustment",
+    "body": "A float valve can close at exactly the wrong moment. During filling, air moving quickly through the housing can lift the moving parts while there is still air to discharge. Once the outlet closes, the remaining air loses that escape route. In May 2018, Itzhak Ogen received a U.S. patent assigned to A.R.I. Flow Control Accessories. His design addresses premature closure down at the inlet. The detail to find in the section view is a regulator between the incoming flow and the float chamber. Picture a showerhead with all its holes grouped around the rim. Ogen arranged openings around a central area so incoming flow could travel around the moving assembly. The location of the openings affects how directly the stream strikes the parts above it. One version threads the regulator into the inlet. That changes the distance between the regulator and the float assembly. Put two identical regulators at different heights on a sketch and trace where the flow meets the float. The patent gives a designer another variable to work with before changing the float itself.",
+    "aliases": [
+      "infrastructure history",
+      "Itzhak Ogen",
+      "ARI",
+      "air release",
+      "air valves",
+      "vacuum valve"
+    ]
+  },
+  {
+    "url": "/aylon-bahalul-air-valve-sensors",
+    "title": "How an Air Valve Could Report What Happened Overnight",
+    "description": "Moshe Aylon and Yoel Bahalul described a way to send observations from scattered gas purge valves to a control unit.",
+    "headings": "A short visit to a long line Give each valve a signal What did the instrument measure? A better question for the crew",
+    "body": "Suppose an operator hears about water around a vent first thing in the morning. By noon the ground is wet and the vent is quiet. Was there a pressure change? Did the valve move? A look at the site can leave both questions open. Moshe Aylon and Yoel Bahalul described a monitoring system in a 2019 U.S. patent assigned to A.R.I. Flow Control Accessories. Their drawing follows several valves along a line. Each station can collect information and transmit it to a control unit. The inventors discussed several possibilities, including pressure, leakage, vibration and temperature. A record of movement tells a different story from a pressure trace. A wetness indication can help narrow the time of an event even if nobody was standing at the valve. Imagine matching a pressure change at one station with movement at the next. That could give the operator a time window to check against pump records. Finding two events close together gives the crew somewhere to start investigating the cause.",
+    "aliases": [
+      "infrastructure history",
+      "Moshe Aylon",
+      "Yoel Bahalul",
+      "ARI",
+      "air release",
+      "air valves",
+      "vacuum valve"
+    ]
+  },
+  {
+    "url": "/pratt-kurkjian-adjustable-butterfly-seat",
+    "title": "How Henry Pratt Made a Butterfly Valve Seat Adjustable",
+    "description": "Gregory Kurkjian used curved metal segments behind a flexible seat to change where the rubber met the disc.",
+    "headings": "One long contact line Behind the rubber Making a circle longer From the Patent to the Field",
+    "body": "A butterfly valve closes by turning a disc across the pipe. Follow the rim of that disc with your finger on the drawing. The seat has to meet it at the top, at the bottom and all the way around both sides. A short stretch of poor contact can leave a path for water. Gregory A. Kurkjian Jr. of Wheaton, Illinois, put the adjustment inside the groove that carries the flexible seat. His January 1976 patent went to the Henry Pratt Company of Aurora. Curved metal segments share that groove with the seat. A screw mechanism changes the spacing between segments. Increasing the circumference of the assembly squeezes the flexible material in the groove. Part of the seat bulges inward toward the disc. Look for the screw shaft marked 62 and the nuts on either side of it. The person beside the large valve below gives the rim some scale. Imagine checking contact all the way around that disc. The photo illustrates the size of the job. The adjustment hardware in the drawing belongs to Kurkjian’s particular design.",
+    "aliases": [
+      "infrastructure history",
+      "Gregory Kurkjian",
+      "Henry Pratt",
+      "adjustable seat",
+      "butterfly valves",
+      "butterfly disc"
+    ]
+  },
+  {
+    "url": "/pratt-butterfly-disc-hoop",
+    "title": "The Metal Hoop Around a Butterfly Disc",
+    "description": "A second 1976 Henry Pratt patent put corrosion-resistant material right where the disc meets the seat.",
+    "headings": "Start on the moving side Look at the letter C Two places water could pass A foundry question",
+    "body": "In January 1976 a Henry Pratt patent showed how to adjust the flexible seat in a valve body. Four months later another patent from the same inventor, Gregory A. Kurkjian Jr., focused on the edge that swings up against that seat. The disc in the May patent has a narrow lip projecting outward along its perimeter. A hoop of corrosion-resistant material fits over that lip. Cut through the hoop on paper and its profile looks like a C, with the open side facing the center of the disc. When the disc closes, the outside of the hoop meets the flexible seat. Now follow the inside of the hoop where it wraps around the metal lip. The inventor also allowed for sealing material between those parts. A smooth outer edge alone would leave that second interface unaccounted for. Kurkjian described stamping, rolling or extruding the hoop. That let the manufacturer choose how to form the narrow surface doing the sealing separately from how it made the much larger disc behind it.",
+    "aliases": [
+      "infrastructure history",
+      "Gregory Kurkjian",
+      "Henry Pratt",
+      "disc hoop",
+      "butterfly valves",
+      "butterfly disc"
+    ]
+  },
+  {
+    "url": "/david-buchwald-butterfly-valve-lock",
+    "title": "David Buchwald’s Lock Inside a Butterfly Valve",
+    "description": "A Henry Pratt inventor put a swinging arm inside the water passage to block movement of the closed disc.",
+    "headings": "Two kinds of movement A stop inside the passage Where the arm goes What the lock tells you",
+    "body": "The main shaft turns the disc across the flow. The smaller shaft in David W. Buchwald’s drawing turns a short arm near the disc. Follow the end of that arm and you can see why the second shaft is there. Buchwald, of Aurora, Illinois, received a July 2003 patent assigned to the Henry Pratt Company. His design brought the shaft through a bore in the wall. Rotating it swung the arm into a position where it could physically block movement of the closed disc. The disc still needs room to swing open during normal service. In one version Buchwald gave the arm a recess in the wall. Draw the arc swept by the arm and then the much larger arc swept by the disc. The recess gives the first part a place to park clear of the second. The drawing answers a mechanical question about disc rotation. A blocked disc can still leak past its seat, and pressure can remain on either side. The position of that arm alone cannot establish safe isolation for a crew.",
+    "aliases": [
+      "infrastructure history",
+      "David Buchwald",
+      "Henry Pratt",
+      "butterfly valves",
+      "butterfly disc"
+    ]
+  },
+  {
+    "url": "/dezurik-interchangeable-butterfly-discs",
+    "title": "Two Butterfly Discs for One DeZURIK Body",
+    "description": "James Barker, Albert Libke and Steven Neu used a common spherical surface to accommodate two different disc positions.",
+    "headings": "The view down the pipe Three Minnesota designers Think of lines on a globe Back at the parts counter",
+    "body": "Look straight through a butterfly valve and the opening looks round. That view hides an important dimension. How far along the pipe does the disc edge meet the seat? Shift that contact forward or back and the seat has to meet it in a different place. James E. Barker, Albert W. Libke and Steven K. Neu described a resilient seat for both an on-center and an off-center disc. Their U.S. patent went to DeZURIK in April 2012. The useful clue in their description is a shared center for the spherical geometry. The equator and a latitude line a little farther north are both circles on the same ball. Each follows the surface at a different position. The inventors described two contact regions on a spherical seat, one for each disc configuration. The common geometry gave the manufacturer a way to offer two disc arrangements in a shared body design. A crew ordering parts still needs the exact valve identification. The two circles in the drawing tell you why a matching flange diameter alone cannot settle the question.",
+    "aliases": [
+      "infrastructure history",
+      "James Barker",
+      "Albert Libke",
+      "Steven Neu",
+      "DeZURIK",
+      "butterfly valves",
+      "butterfly disc"
+    ]
+  },
+  {
+    "url": "/geyer-neu-orbital-butterfly-seat",
+    "title": "The Curved Back of DeZURIK’s Orbital Seat",
+    "description": "Craig Geyer and Steven Neu gave the back of a butterfly valve seal a spherical surface to help it align with the disc.",
+    "headings": "A second look at a sphere Two faces on one ring Why curve the back? Find the hidden surface",
+    "body": "Steven K. Neu worked on a 2012 patent that used spherical geometry where the disc meets the seal. In a September 2019 patent assigned to DeZURIK, Neu and Craig Geyer explored what a curved surface could do on the opposite side of a sealing member. Take a narrow slice through the seat on paper. The inner face has to meet the disc as it closes. The outer face rests against the valve body. Geyer and Neu described an outer surface shaped like part of a sphere. Picture a shallow bowl sitting in a matching curved cradle. You can tip the bowl slightly while the surfaces stay together. A similar freedom to change orientation lets the sealing member find alignment between the body and the disc. The patent also describes holding the member in its desired position. In the full valve view it is easy to follow the shaft and the disc. Open the patent and find the section labeled with surface 626. That small curve is the part to compare with the earlier design.",
+    "aliases": [
+      "infrastructure history",
+      "Craig Geyer",
+      "Steven Neu",
+      "DeZURIK",
+      "butterfly valves",
+      "butterfly disc"
+    ]
   }
 ]

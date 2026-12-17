@@ -10237,5 +10237,90 @@
       "utility locating",
       "underground locators"
     ]
+  },
+  {
+    "url": "/epri-air-excavation-hollow-boom",
+    "title": "The Air Excavator That Carried Dirt Through Its Boom",
+    "description": "A 1996 Electric Power Research Institute patent put the spoil pipe inside a telescoping boom and gave it a movable connection to the separator.",
+    "headings": "Two trips through the air Seven names on the drawing Follow the boom on the right Getting the soil back out",
+    "body": "Look at the business end of this machine. Jets of compressed air loosen the soil. A second stream of air carries the loose material away under suction. Between the digging head and the truck, the designers had to leave room for both the dirt and the movement of the boom. Richard D. Nathenson, Jerome Apt Jr., Martin J. Uram, Paul M. Brumbaugh, Gary H. Brawley, Donald J. Hackman and Brian Christenson shared a patent issued to the Electric Power Research Institute in January 1996. The team ran the vacuum transport pipe through the hollow telescoping boom. At the truck end, a spherical joint let the boom change angle where it met the first separator. Picture a shoulder joint with a passage through the middle. The first chamber separated soil from the moving air. A rotary air lock at the bottom let material leave while limiting the air coming in through the discharge. The air still had another separator to pass through. That second trip through the truck deserves a closer look.",
+    "aliases": [
+      "infrastructure history",
+      "Martin Uram",
+      "EPRI",
+      "air excavation",
+      "Richard Nathenson",
+      "hydro excavation",
+      "hydroexcavation",
+      "vacuum excavation",
+      "daylighting"
+    ]
+  },
+  {
+    "url": "/concept-engineering-vacuum-excavation-separator",
+    "title": "The Plate That Took a Beating Inside a Vacuum Excavator",
+    "description": "Concept Engineering Group’s 1999 design put a steel deflector in the path of dirt arriving from the excavation head.",
+    "headings": "At the other end of the hose Three familiar names An upside-down cup Why the material matters",
+    "body": "The crew wants enough air moving through the hose to carry soil away from a buried utility. At the truck the job changes. The dirt needs to drop out while the air keeps moving. A rock arriving at speed has to lose that speed somewhere. Richard D. Nathenson, Jerome Apt Jr. and Paul M. Brumbaugh appear on a 1996 Electric Power Research Institute trencher patent. In January 1999 the same three inventors received a patent assigned to Concept Engineering Group of Pittsburgh. This time a deflector inside the separator got special attention. Find part 101 in the patent. The inventors described a shallow inverted cup set back from the end of the incoming pipe. They preferred abrasion-resistant steel. Incoming material hit the plate and changed direction inside a larger chamber where gravity could take over. Think about how much grit crosses that one spot in a day. The most interesting wear surface on this drawing is tucked inside the truck, a long way from the soil the operator can see.",
+    "aliases": [
+      "infrastructure history",
+      "Concept Engineering",
+      "Richard Nathenson",
+      "deflector plate",
+      "hydro excavation",
+      "hydroexcavation",
+      "vacuum excavation",
+      "daylighting"
+    ]
+  },
+  {
+    "url": "/vermeer-soft-excavation-nozzle",
+    "title": "Why Vermeer Aimed One Jet Into the Vacuum Tube",
+    "description": "A 2002 Vermeer nozzle mount brought fluid jets, air passages and a wear ring together at the lower end of a vacuum tube.",
+    "headings": "Look straight into the drawing Three ports, two directions What happens at the lip The part that meets the dirt",
+    "body": "From the side, a vacuum tube looks like a big open pipe. Turn to the end view on this sheet and count the smaller openings around it. Those last few inches of tube gave three Iowa inventors several problems to solve in very little space. Dennis J. Sullivan, Ryan Douglas King and Scott Alan Johnson received a patent assigned to Vermeer Manufacturing Company of Pella in September 2002. Two nozzle ports angled outward. A third angled inward so its stream could pass through an air relief slot into the tube. The outside streams could work on the material around the opening. The inside stream reached material entering the pickup. Slots near the bottom also gave air another route into the tube if the open end came up against the ground. A wear ring sat at the bottom. The designers described setting the manifold back from that edge to protect the nozzles from abrasion. The geometry explains where the streams went. It can’t establish safe working limits around a particular pipe or cable.",
+    "aliases": [
+      "infrastructure history",
+      "Dennis Sullivan",
+      "Vermeer",
+      "soft excavation",
+      "hydro excavation",
+      "hydroexcavation",
+      "vacuum excavation",
+      "daylighting"
+    ]
+  },
+  {
+    "url": "/vac-tron-don-buckner-water-recycling",
+    "title": "Don Buckner and the Water Inside Hydrovac Spoil",
+    "description": "A 2018 Vac-Tron patent used a rotating filter drum to recover water from hydroexcavation slurry on site.",
+    "headings": "A truck fills up twice A Florida design Follow the liquid What came out of the hole?",
+    "body": "Start the morning with water on the truck and room in the debris tank. As the crew exposes a main, water leaves one tank and comes back mixed with soil in the other. The truck can run short of water or run out of room for spoil. Don M. Buckner of Okahumpka, Florida, received a U.S. patent assigned to Vac-Tron Equipment in March 2018. His system collected slurry from the vacuum hose in a debris tank and put part of a rotating filter drum into the mixture. As the drum turned through the slurry, liquid passed through the filter. An outlet communicating with the center of the drum gave that water a route back to the excavation equipment. The solids followed a separate path. Buckner described returning dewatered material for compaction. Whether the material belongs back in a particular excavation depends on its condition, contamination and project requirements. Recovering process water and approving backfill are two separate decisions.",
+    "aliases": [
+      "infrastructure history",
+      "Don Buckner",
+      "Vac-Tron",
+      "hydrovac",
+      "hydro excavation",
+      "hydroexcavation",
+      "vacuum excavation",
+      "daylighting"
+    ]
+  },
+  {
+    "url": "/angelo-pino-roadway-utility-daylighting",
+    "title": "Angelo Pino and the Test Hole Through the Road",
+    "description": "A New York inventor combined air, water and vacuum connections on a tool for exposing a buried utility through pavement.",
+    "headings": "The mark and the measurement Working through pavement Three paths through one opening What the hole proves",
+    "body": "A painted line tells the crew where a utility is expected. A designer planning a crossing may need the elevation of the top of that utility at one particular spot. Exposing it there is often called daylighting or potholing. Angelo J. Pino Jr. of New York received a patent assigned to CCIIP LLC in June 2021. His drawings start with an opening through the roadway. Below that opening, the crew still needs room to loosen the soil and carry it out. The large tube provided the vacuum pickup. Pino described separate manifolds for compressed air and pressurized water on the nozzle assembly. Compare Figures 2 and 3, then look at Figures 4 and 5 to see where the assembly sits relative to the pavement and the utility. An exposed crown gives the survey crew a point it can measure and tie to a reference. A few feet away the same line could turn or change grade. The value of that test hole depends on recording exactly where the measurement came from.",
+    "aliases": [
+      "infrastructure history",
+      "Angelo Pino",
+      "potholing",
+      "hydro excavation",
+      "hydroexcavation",
+      "vacuum excavation",
+      "daylighting"
+    ]
   }
 ]

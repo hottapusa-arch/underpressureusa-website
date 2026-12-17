@@ -10322,5 +10322,80 @@
       "vacuum excavation",
       "daylighting"
     ]
+  },
+  {
+    "url": "/mark-duval-sewer-television-film",
+    "title": "Mark Duval and the Two Cameras in One Housing",
+    "description": "A 1974 Sanitank patent paired a live television picture with a film camera so the crew could photograph selected pipe defects.",
+    "headings": "A picture worth keeping Two cameras took the trip The operator picked the moment What a still leaves out",
+    "body": "Imagine watching a joint come into view on a television monitor. Water appears to be coming in at the crown. The person who has to decide what happens next is back at the office. How do you take that view along with you? Mark Duval of Quebec described one answer in a patent issued August 27, 1974, to Sanitank Inc. of Montreal. Winches pulled a watertight housing through the pipe. Lamps on the front lit the interior for a video camera and a separate film camera. The television feed let someone at a remote monitor follow the inspection continuously. When something on the screen deserved a closer look later, the operator could have the film camera take a photograph right there in the pipe. A single frame can show a joint in remarkable detail and still leave the repair crew asking which joint it is. Keep the starting point, direction of travel and distance with the image. That information is as useful beside a digital photograph today as it was beside a print.",
+    "aliases": [
+      "infrastructure history",
+      "Mark Duval",
+      "Sanitank",
+      "sewer television",
+      "sewer CCTV",
+      "pipe inspection camera"
+    ]
+  },
+  {
+    "url": "/eric-wood-insituform-lateral-camera",
+    "title": "Eric Wood and the Cable That Pushed a Camera Around a Corner",
+    "description": "An Insituform design gave the camera cable three jobs on a trip from a sewer main into a lateral.",
+    "headings": "The turn under the street What stayed in the main One cable, three jobs Where the push starts",
+    "body": "From the main sewer, a camera can give you a nice view of the mouth of a service connection. Trouble several feet up that lateral is another matter. The camera has to make the turn, and somebody has to supply the push. Eric Wood’s 1987 patent for Insituform Group Limited shows a support riding on skids. The support could hold its position in the main. A piston, arms and pivoting plates changed the position of the camera assembly at the junction. The cable carried electrical power to the television camera. It also served as a pulling line to move the assembly along the main. At the branch, a drive on the assembly fed that same cable through the mechanism to push the camera up the lateral. Put a finger on the junction in the drawing. That’s where Wood put the mechanism that advanced the cable into the branch. The crew could control it from above even though the change in direction happened well down the line.",
+    "aliases": [
+      "infrastructure history",
+      "Eric Wood",
+      "Insituform",
+      "lateral launch",
+      "sewer CCTV",
+      "pipe inspection camera"
+    ]
+  },
+  {
+    "url": "/emerson-smalser-push-camera-reel",
+    "title": "Why Paul Smalser Put the Battery on the Camera Reel",
+    "description": "A 1998 Emerson Electric design carried power on the turning drum and sent the picture across a stationary stand by induction.",
+    "headings": "Watch the reel instead of the screen Take the power along Getting the picture across A second job for the cable",
+    "body": "A technician pushes a camera into a drain. The cable pays out, the drum spins and the television stays where it is. Connect the turning drum straight to that stationary television with a loose cord and every revolution adds another twist. Paul Joseph Smalser Sr. of Hamilton, New Jersey, addressed the problem in a 1998 patent assigned to Emerson Electric Company. He mounted the camera battery on the drum. The battery and the coiled coaxial cable could turn together. The video signal still had to cross from the turning assembly to the stand. Smalser described two windings that could rotate relative to one another. A changing magnetic field transferred the signal between them. That’s the inductive coupling shown in the drawing. Down in the drain the coaxial cable had a mechanical job as well. It needed enough stiffness to push the camera forward and enough flexibility to make a bend. Back at the reel, those same feet of cable had to coil up for the next job.",
+    "aliases": [
+      "infrastructure history",
+      "Paul Smalser",
+      "Emerson",
+      "push camera",
+      "sewer CCTV",
+      "pipe inspection camera"
+    ]
+  },
+  {
+    "url": "/redzone-robotics-autonomous-sewer-inspector",
+    "title": "How RedZone Robotics Put a Pipe Wall Together on Screen",
+    "description": "A 2011 RedZone Robotics patent paired an autonomous inspection vehicle with a method for combining neighboring views of the pipe wall.",
+    "headings": "One defect, several frames The Pittsburgh team A wide view has a price Read the seam",
+    "body": "A long crack passes through the edge of one picture and shows up again in the next. A reviewer needs to know how those views fit together. That takes a record of where the camera was and how it was pointed. Carlos F. Reverte, Scott M. Thayer, William Whittaker, Eric C. Close, Adam Slifko, Edison Hudson and Subramanian Vallapuzha shared a patent issued to RedZone Robotics in September 2011. Their mobile inspector could travel through pipe and collect images autonomously. The team described taking wide-angle pictures at intervals. A wide lens can bend features near the edge of a frame. The system could correct that distortion when needed and combine adjacent views into a larger picture of the pipe interior. Processing could happen on the vehicle or afterward. Look for a circular joint where two views meet. Does it line up across the seam? A mismatch is a good reason to check the original images and the vehicle’s travel record before calling an offset in the pipe.",
+    "aliases": [
+      "infrastructure history",
+      "Carlos Reverte",
+      "RedZone Robotics",
+      "sewer crawler",
+      "sewer CCTV",
+      "pipe inspection camera"
+    ]
+  },
+  {
+    "url": "/seescan-pipe-camera-cable-counter",
+    "title": "How SeeScan Put Distance on the Inspection Video",
+    "description": "A magnetic counter tracked a turning camera drum and helped put cable distance alongside the picture from underground.",
+    "headings": "A turn is only a turn Counting without touching Inside the drum Where did zero start?",
+    "body": "Wrap a cord once around a coffee can and once around a five-gallon bucket. Each trip is one revolution. The two pieces of cord come out different lengths. A cable counter on a camera reel has to deal with the same geometry. Mark S. Olsson, Jan Soukup, Jeffrey A. Prsha and Ray Merewether shared a 2015 patent assigned to See Scan, Inc. of San Diego. Spaced magnets moved relative to a magnetic sensor as the drum turned. The electronics could track both the amount of rotation and the direction of travel. The team accounted for a change in the diameter of the coil remaining inside the drum as cable paid out. That detail matters when converting rotation into feet of cable. The system could display the calculated distance over the inspection picture. Some of that cable may still be lying between the reel and the cleanout. A useful inspection record tells the next crew where the counter was zeroed. Otherwise a perfectly legible number can put them several feet away from the joint they came to repair.",
+    "aliases": [
+      "infrastructure history",
+      "Jan Soukup",
+      "SeeScan",
+      "cable counter",
+      "sewer CCTV",
+      "pipe inspection camera"
+    ]
   }
 ]

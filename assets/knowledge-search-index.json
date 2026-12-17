@@ -9575,5 +9575,74 @@
       "check valves",
       "reverse flow"
     ]
+  },
+  {
+    "url": "/memphis-extension-key-valve-operating-nut",
+    "title": "From the Street Key to the Valve Operating Nut",
+    "description": "Two Memphis inventors worked on reaching a buried shutoff in 1889. A century later, Peter Silano tackled replacing the nut through the box.",
+    "headings": "Look down the box A little room to move Coming back up the same hole What the crew gains",
+    "body": "You can have the right key on the truck and still spend more time getting it seated than it takes to turn the valve. Try lining up two pieces of metal when you can only see one of them. On July 30, 1889, Michael J. Kallaher and John Mulrooney of Memphis received a patent for an extension box and key for street gas or water plugs. Follow the narrow shank up through the partition in the drawing. The partition kept the wrench from dropping down the box. The inventors deliberately left a little vertical play so the wrench could adjust as it seated. In 2000, Peter Silano patented a tool for a different trip down a gate valve box. A fork slipped under the operating nut to lift it off the stem. A retainer held a replacement for the trip back down. Think about dropping a loose nut down a deep box. Silano had to give the operator a way to hold on to it until the stem could take over. That handoff is easy to miss in a drawing.",
+    "aliases": [
+      "infrastructure history",
+      "Michael Kallaher",
+      "John Mulrooney",
+      "Peter Silano",
+      "valve exercising",
+      "valve operation"
+    ]
+  },
+  {
+    "url": "/kirk-preston-hydraulic-valve-operator",
+    "title": "Kirk Preston’s Truck-Mounted Hydraulic Valve Operator",
+    "description": "See how a sliding frame and two hydraulic motors helped bring a valve operator over a buried stem in 1996.",
+    "headings": "The last few inches Moving the machine Two motors, one output Counting from the gear",
+    "body": "Picture the truck parked beside a valve box. The driver can see the spot in the mirror. The crew needs the center of a drive socket directly over it. Those are two different views of the same parking job. Kirk H. Preston’s 1996 patent for Pacific Technical Equipment and Engineering describes a frame that could ride across the sides of a pickup bed or on a flatbed. Figure 6 shows the truck. Go back to Figure 1 to see what could slide out from it. Preston set a hydraulic motor on each side of a large gear. Each motor drove a small pinion meshed with that same bull gear. Follow either path and you end up at the drive in the center. Both motors could reverse. The design counted forward and reverse turns at the bull gear. That detail matters. If the connection below slips, the gear can keep moving. A reading at the machine alone can’t tell the crew how far a gate traveled underground.",
+    "aliases": [
+      "infrastructure history",
+      "Kirk Preston",
+      "valve exercising",
+      "valve operation"
+    ]
+  },
+  {
+    "url": "/scott-ferrar-wachs-valve-maintenance",
+    "title": "Scott Ferrar and the Computerized Valve Route",
+    "description": "E.H. Wachs patented a system in 1999 that brought valve records to the street and returned field readings to the office.",
+    "headings": "A question for the last crew Taking the file outside The return trip Which lid was it?",
+    "body": "A valve stops turning. The person who worked it last knows whether it usually takes another ten turns to get home. Trouble is, that person might be working on the other side of town. Scott J. Ferrar’s 1999 patent for E.H. Wachs describes a route that started with a printout from a central computer. The operator also had a handheld computer that controlled the turning machine. The record could tell the operator which direction opened the valve, how many turns to expect across its travel and what torque limit to observe. Each answered a different question before the machine started. After the route, the crew could transfer the information collected on the handheld back to the master computer. The next assignment could start with what actually happened on the previous visit. Put two valve boxes close together at a tee. Swap their records and even a perfectly accurate turn count can send the next crew looking for trouble on the wrong branch. Getting the valve identity right is part of the measurement.",
+    "aliases": [
+      "infrastructure history",
+      "Scott Ferrar",
+      "Wachs",
+      "valve exercising",
+      "valve operation"
+    ]
+  },
+  {
+    "url": "/gas-technology-institute-valve-box-locator",
+    "title": "Finding a Valve Box Through Its Metal Lid",
+    "description": "Christopher Ziolkowski and Albert Gershman used the lid itself in a 2004 Gas Technology Institute design for locating buried valve boxes.",
+    "headings": "A hit on the pavement An idea from the gas industry Putting the cover to work The limit of the signal",
+    "body": "A locator picks up metal where the map shows a valve. There’s also a gas service nearby. Before anybody gets excited about finding the missing water valve, there’s another question. Which piece of metal did we find? In 2004, Christopher J. Ziolkowski and Albert W. Gershman received a patent assigned to Gas Technology Institute. They put an electromagnetic resonator on the underside of a metallic valve box lid. That put the marker inside the box, with metal between it and the person looking for it. The design used a changing magnetic field from above ground to induce circulating electrical currents in the lid. Those eddy currents in turn excited the resonator below. A reader above the surface could detect a response from the marked box. Imagine two covers getting switched during paving. Where would the marker go? It would move with the cover. The patent gives us a good reason to keep the location of the box and the identity of the buried valve straight in utility records.",
+    "aliases": [
+      "infrastructure history",
+      "Christopher Ziolkowski",
+      "Albert Gershman",
+      "valve exercising",
+      "valve operation"
+    ]
+  },
+  {
+    "url": "/lynn-buckner-valve-exercising-machine",
+    "title": "Lynn Buckner’s Reversing Valve Exerciser",
+    "description": "A 2014 patent shows how a hydraulic relief valve could trigger a change of direction during utility valve exercising.",
+    "headings": "Two valves in one story Where the signal came from Which pressure? What made it stop?",
+    "body": "One valve is buried under the street. The other is small enough to disappear in the plumbing on the machine above it. In Lynn A. Buckner’s design, the small one could change the direction the big one was turning. Buckner’s 2014 patent describes a hydraulic motor that could turn a utility valve stem in either direction. As the load on the motor increased, hydraulic pressure could rise enough to open a preset relief valve. The machine could detect that opening and reverse the motor. The circuit gave the exerciser a way to change direction without waiting for somebody to throw a lever on each pass. The pressure in this drawing belongs to the hydraulic drive. A gauge on that circuit might climb while water pressure in the main stays steady. Mixing the two up makes the whole drawing hard to follow. A gate reaching the end of travel and a gate binding partway through can both put a load on the drive. A reversal tells you how the machine responded. The crew still needs the valve history and travel count to interpret what happened.",
+    "aliases": [
+      "infrastructure history",
+      "Lynn Buckner",
+      "valve exercising",
+      "valve operation"
+    ]
   }
 ]

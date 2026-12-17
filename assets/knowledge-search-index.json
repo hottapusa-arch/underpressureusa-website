@@ -10015,5 +10015,78 @@
       "service line installation",
       "service equipment"
     ]
+  },
+  {
+    "url": "/oscar-goldman-portable-pipe-saw",
+    "title": "Oscar Goldman’s Portable Pipe Saw",
+    "description": "A San Francisco inventor put the saw, its drive and a feed mechanism on a frame that clamped to the pipe.",
+    "headings": "Bring the saw to the pipe The chain has a different job here Two movements on one frame What had to stay clear",
+    "body": "Oscar G. Goldman opened his patent with a complaint about handling heavy pipe. Getting a piece over to a cutting machine was only half the job. Somebody still had to hold it there. He singled out pipe lined with hard materials such as cement or concrete. Look at the chain wrapped around the pipe in the first drawing. It anchors the machine close to the cut. The cutting edge belongs to the saw that moves back and forth in guides above it. Goldman’s 1956 patent describes a drive that could use a pneumatic motor. Follow the saw through one stroke. Now look at the upright support. A second set of guides let the whole saw assembly travel down toward the pipe. The feed mechanism advanced the saw during its cutting stroke. Draw a box around the machine with the blade at one end of its travel. Slide the blade to the other end and draw it again. Those two outlines explain why the room a saw needs can be easy to underestimate when it’s sitting still.",
+    "aliases": [
+      "infrastructure history",
+      "Oscar Goldman",
+      "pneumatic saw",
+      "pipe cutting equipment",
+      "pipe cutters"
+    ]
+  },
+  {
+    "url": "/charles-wheeler-cast-iron-snap-cutter",
+    "title": "Charles Wheeler and the Cast Iron Snap Cutter",
+    "description": "A 1958 Wheeler Manufacturing patent shows how a chain of cutters could part brittle pipe and why the jaws had to catch the right link.",
+    "headings": "A circle of pressure points The tool stays put One link makes a difference Why the material matters",
+    "body": "Look at the end of the pipe in Charles J. Wheeler’s drawing. A row of small cutting wheels touches the barrel all the way around. As the jaws tension the chain, the wheels bear inward along the intended break. On suitable brittle pipe that concentrated load can start a fracture around the wall. Wheeler described parting cast iron without swinging the cutter back and forth around the pipe. That matters when there’s room to pass a chain underneath but very little space to swing a handle around the barrel. The 1958 patent, assigned to Wheeler Manufacturing Corporation of Ashtabula, Ohio, spends considerable time on the jaws. A projection helped prevent the jaws from engaging the chain with the wrong arrangement of links between them. Look at the enlarged views after the first sheet. A snap depends on the way the wall fractures. Gray cast iron and ductile iron behave differently under load. A chain that fits around both tells you the circumference. The cutter manufacturer’s material ratings tell you where that tool belongs.",
+    "aliases": [
+      "infrastructure history",
+      "Charles Wheeler",
+      "snap cutter",
+      "chain cutter",
+      "pipe cutting equipment",
+      "pipe cutters"
+    ]
+  },
+  {
+    "url": "/wachs-olson-split-frame-pipe-machining",
+    "title": "Peter Olson and the Wachs Split-Frame Pipe Machine",
+    "description": "Peter Olson’s 1988 patent shows how a rotating tool could advance into the wall of a stationary pipe a little at a time.",
+    "headings": "Two halves make the ring What turns? A little motion on each pass Two measurements worth keeping separate",
+    "body": "Think of a pipe already connected at both ends. Peter K. Olson’s design for E. H. Wachs Company of Wheeling, Illinois, used two half rings joined around the outside. Pins and latches could be operated from the side of the frame. The frame held its position on the pipe. A carrier traveled around it with a cutting tool. The carrier could make a full trip around the circumference and still have another job to do. The edge had to move inward to take the next bite. In the 1988 patent a cam on the frame met a plunger on the passing assembly. A toothed rack on that plunger turned a small gear, which turned the feed screw. The screw moved the tool slide toward the pipe center. Olson made the rack adjustable so the feed could change without swapping the cam. Mark one point on the carrier and one on the tool slide. The first tells you how many trips the machine makes around the pipe. The second tells you how far the cutting edge advances on each trip.",
+    "aliases": [
+      "infrastructure history",
+      "Peter Olson",
+      "Wachs",
+      "rotary cutter",
+      "pipe cutting equipment",
+      "pipe cutters"
+    ]
+  },
+  {
+    "url": "/whitaker-hydraulic-chain-pipe-cutter",
+    "title": "Frederick Whitaker’s Hydraulic Chain Cutter",
+    "description": "A Louisiana inventor addressed the changing angle between a hydraulic actuator and the handles of a chain pipe cutter.",
+    "headings": "Start at the pivot A moving target Before the pressure came on Follow the force",
+    "body": "Hold two pencils together at one end and spread the free ends apart. Watch how the angle between them changes. Frederick M. Whitaker of Jefferson, Louisiana, had to account for that movement when he put hydraulic power between the handles of a chain cutter. In his 2000 patent, a holder on one handle supported the actuator. The rod met a contact piece on the other handle. Whitaker gave that contact piece its own pivot so it could change angle as the handles moved. The drawing also shows a retainer for keeping the handles spaced apart before power was applied. It’s a small detail that makes more sense if you picture trying to keep two long handles and a separate actuator lined up at the same time. Trace the drawing from the end of the rod through the handle pivot to the chain. Hydraulic power supplied the effort. The geometry of the handles still determined how that effort reached the cutters around the pipe.",
+    "aliases": [
+      "infrastructure history",
+      "Frederick Whitaker",
+      "hydraulic chain cutter",
+      "pipe cutting equipment",
+      "pipe cutters"
+    ]
+  },
+  {
+    "url": "/miller-skrjanc-press-tool-soil-pipe-cutter",
+    "title": "A Press Tool That Could Snap Soil Pipe",
+    "description": "Christopher Miller and Robert Skrjanc designed a compact chain cutter that borrowed its power from a press tool.",
+    "headings": "Same chain idea, shorter package Borrowing a ram Why soil pipe? What the photograph needs to show",
+    "body": "Look at an old soil pipe cutter and you can usually tell where the operator supplied the leverage. Long handles stick out past the jaws. In this 2012 drawing the chain is easy to spot. The part that supplies the force is missing from the picture. Christopher Miller of Westlake and Robert Skrjanc of Lorain, Ohio, developed an attachment for a press tool. Their U.S. patent was assigned to Emerson Electric Co. The ram in the separate power tool moved a block in the cutter body. Movement of that block put tension on the chain. Soil pipe carries sanitary waste. The inventors specifically discussed brittle pipe such as cast iron soil pipe. The wheels concentrate force around the wall until it parts. That’s a different job from pressing a fitting onto tubing, even though the power source may look familiar. A close-up of the attachment alone leaves out the space occupied by the power tool. Put the two outlines together and the clearance question becomes clear. Where will the tool body sit relative to the wall, the floor or the next run of pipe?",
+    "aliases": [
+      "infrastructure history",
+      "Christopher Miller",
+      "Robert Skrjanc",
+      "soil pipe cutter",
+      "pipe cutting equipment",
+      "pipe cutters"
+    ]
   }
 ]

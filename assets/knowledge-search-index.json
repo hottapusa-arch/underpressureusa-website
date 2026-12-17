@@ -10160,5 +10160,82 @@
       "trench protection",
       "excavation safety"
     ]
+  },
+  {
+    "url": "/british-gas-rotating-radar-cart",
+    "title": "Why British Gas Put a Spinning Antenna on a Radar Cart",
+    "description": "A 1990 British Gas patent paired wheel travel with antenna angle to look for buried pipes and cables.",
+    "headings": "A crossing at an angle A motor under the handle Two things to keep track of What came back",
+    "body": "Stand at the curb and look across an intersection. A main might run straight down the block. The service you’re interested in could leave it on a diagonal. A radar antenna can respond differently to a long buried object depending on how the antenna is oriented. David J. Gunton, Howard F. Scott, Michael P. Stansfield, Paul B. Cordes and Roger P. Ashworth shared a U.S. patent issued to British Gas in October 1990. The operator pushed the cart. A motor turned the antenna assembly about a vertical shaft. One encoder followed the angle of the shaft. Another tracked a wheel axle. Together they tied the returning radar signals to where the cart was and which way the antenna faced. In one example the team described 400 sets of pulses spaced around a single turn. The ground itself returned energy along with anything buried in it. Comparing reflections at different angles gave the team a way to investigate the direction of a target. Identifying which utility owned it was still a separate question.",
+    "aliases": [
+      "infrastructure history",
+      "David Gunton",
+      "British Gas",
+      "rotating antenna",
+      "GPR",
+      "utility locating",
+      "underground locators"
+    ]
+  },
+  {
+    "url": "/planning-systems-distance-triggered-gpr",
+    "title": "The Radar Cart That Measured Every Step",
+    "description": "Planning Systems used distance traveled to trigger ground penetrating radar readings even when the operator changed speed.",
+    "headings": "Try walking a straight line Let distance set the pace More than one path through the ground Two distances on one screen",
+    "body": "Imagine making a chalk mark every second as you walk across a parking lot. Slow down to get over a rough patch and the marks bunch up. Speed up and they spread apart. Now imagine each mark represents a radar reading. Marshall R. Bradley, Robert J. McCummins Jr., Michael P. Crowe and Michael E. Duncan took a different approach in a 2002 patent assigned to Planning Systems Incorporated. A movement detector told the computer how far the cart had traveled. The computer triggered a reading after a set distance. The cart carried two antenna arrays. Different transmitter and receiver pairs sampled the ground as the cart advanced. Regular spacing gave the computer a grid of measurements it could combine to focus on features below the surface. Distance along the pavement came from tracking the cart. Estimating depth below it depends on how long the radar energy takes to return and how fast it travels through the ground. A precise wheel measurement still leaves that second problem to solve.",
+    "aliases": [
+      "infrastructure history",
+      "Marshall Bradley",
+      "Planning Systems",
+      "GPR",
+      "utility locating",
+      "underground locators"
+    ]
+  },
+  {
+    "url": "/hiner-keeven-king-tracer-wire-splice",
+    "title": "The Buried Splice That Keeps a Service Traceable",
+    "description": "Three Missouri inventors designed a protective enclosure around the point where a branch tracer wire meets the main wire.",
+    "headings": "Two connections at one tee A small box around a small part Look inside the shell When the signal keeps going straight",
+    "body": "Picture a plastic water main with a service branching toward a house. The crew can pressure test the water connection and learn nothing about the electrical connection beside it. Years later a locator may depend on that second joint. William Hiner, James C. Keeven and Lloyd Herbert King Jr. received a 2011 patent assigned to The Patent Store LLC. Their kit put a protective pod and cover around a tracer wire connector. The connector could stay in the pod while the wires were joined or come out for access. One version shows a split bolt in one chamber and sealant in the other. Closing the housing brought the sealant around the connection. The inventors also described shoulders that limited how far the connector could shift along the wire. A strong trace along the main can coexist with a poor connection to the branch. Losing the branch signal is a reason to investigate the circuit. The service may still be right there under the yard.",
+    "aliases": [
+      "infrastructure history",
+      "William Hiner",
+      "James Keeven",
+      "Lloyd King",
+      "tracer wire",
+      "utility locating",
+      "underground locators"
+    ]
+  },
+  {
+    "url": "/radiodetection-two-frequency-locator",
+    "title": "Two Frequencies on the Same Buried Line",
+    "description": "Radiodetection engineers designed a receiver that could process two locating frequencies at the same time.",
+    "headings": "A moving comparison One field, two frequencies Separate the signals inside the receiver What the receiver still needs from the crew",
+    "body": "Sweep a receiver across a sidewalk, change frequencies and sweep again. Even if you walk the same route, your hands may be a few inches higher or farther to one side on the second pass. That makes a difference when you’re comparing readings. Richard David Pearson, Jeffrey Richard Thompson and Derek James Wong shared a U.S. patent issued to Radiodetection Ltd. in 2015. They described a concealed conductor carrying alternating current at two or more frequencies supplied by a dedicated signal source. A magnetic sensor picked up the field around the conductor. Once the measurement was digitized, the processor could separate the components associated with the two frequencies and work on both at the same time. The operator could get a visual or audible indication of proximity. A second frequency gives another reading at the same spot. It doesn’t give the conductor a name. Where several utilities run together, the crew still has to account for signal coupling and verify which route the receiver is following.",
+    "aliases": [
+      "infrastructure history",
+      "Richard Pearson",
+      "Derek Wong",
+      "Radiodetection",
+      "utility locating",
+      "underground locators"
+    ]
+  },
+  {
+    "url": "/dura-line-grimsley-tracer-wire-base",
+    "title": "How Dura-Line Attached Tracer Wire to Plastic Pipe",
+    "description": "Timothy Grimsley gave the narrow jacket around a tracer wire a wider base where it met the pipe.",
+    "headings": "Two routes in the same trench A wider footprint What happens at a joint? What the paint follows",
+    "body": "Draw a pipe bending around an obstruction. Now draw a loose wire pulled straight across that bend. The two paths meet again a few feet later. Right at the bend, though, a person tracing the wire could be standing off to the side of the pipe. Timothy A. Grimsley of Knoxville, Tennessee, addressed the attachment between the two in a 2019 patent assigned to Dura-Line Corporation. Look at the section through the duct. The conductor sits in an insulating jacket. The base where that jacket attaches to the pipe is wider than the jacket itself. The patent also discusses separating lengths of tracer from the jacket at pipe ends so the conductors can be joined. Along the run the designer wants the wire to stay put. At the joint the crew needs enough freedom to make a connection. Keeping the tracer close to the duct helps the two routes agree. A receiver still responds to the field around the conductor. Where clearance matters, the actual position of the facility needs verification.",
+    "aliases": [
+      "infrastructure history",
+      "Timothy Grimsley",
+      "Dura-Line",
+      "tracer wire",
+      "utility locating",
+      "underground locators"
+    ]
   }
 ]

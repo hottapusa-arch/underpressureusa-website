@@ -10628,5 +10628,82 @@
       "sewage pumping",
       "wet well"
     ]
+  },
+  {
+    "url": "/werribee-sewage-farm",
+    "title": "When Melbourne Sent Sewage to a Farm",
+    "description": "At Werribee, a paddock did double duty as a summer treatment bed and grazing land. Melbourne Water records how that cycle changed over a century.",
+    "headings": "Where the sewer ended A field had a schedule What happened the rest of the time? The farm changed jobs",
+    "body": "In 1897 Melbourne began sending sewage to Werribee Farm, west of the city. Low rainfall and suitable soils helped put the farm on the map. The same conditions that mattered to farmers also mattered to the engineers who had to find somewhere for the water to go. Melbourne Water describes a summer cycle of about three weeks. Flooding a paddock took a day or two. Water seeped through the soil over roughly five more days. Grass took up nutrients and organisms in the soil broke down organic matter. Drainage from the lower end traveled toward Port Phillip Bay. Sheep and cattle grazed for about two weeks before the next flooding. Meanwhile, the city kept sending sewage. Every field resting or in use for grazing meant the incoming flow needed somewhere else to go. In the 1930s, grass filtration became the main winter method. A 2004 upgrade ended both land and grass filtration there. The farm still needed irrigation, but recycled water replaced raw sewage on the fields.",
+    "aliases": [
+      "infrastructure history",
+      "Werribee",
+      "sewage farm",
+      "Melbourne",
+      "wastewater treatment",
+      "sewage treatment"
+    ]
+  },
+  {
+    "url": "/exeter-cameron-commin-martin-septic-tank",
+    "title": "Three Names Behind Exeter’s Septic Tank",
+    "description": "Donald Cameron, Frederick Commin and Arthur Martin described how a covered tank could separate solids and keep air away from sewage.",
+    "headings": "The quiet part of the system Read the names above the drawing Why keep the air out? What left the tank",
+    "body": "Follow a drain from a house into a septic tank. The flow has room to slow down. Heavy material settles, lighter material collects at the surface and liquid passes on. What happens to the material that stays behind occupied three inventors in Exeter, England. Donald Cameron, Frederick James Commin and Arthur John Martin filed their American application in 1897. The U.S. patent issued October 3, 1899. Their account describes a covered chamber and a layer of scum that formed as gas carried particles to the surface. The inventors wanted conditions where decomposition could take place with little oxygen. Today we call that anaerobic digestion. Some of the settled organic material breaks down. The rest can accumulate, which explains why a tank that looks quiet from above still needs attention. The patent discusses further treatment, including filtration. A clearer outlet stream can still carry pollutants and disease-causing organisms. That’s why the treatment path beyond the tank matters as much as the chamber itself.",
+    "aliases": [
+      "infrastructure history",
+      "Donald Cameron",
+      "Frederick Commin",
+      "Arthur Martin",
+      "septic tank",
+      "wastewater treatment",
+      "sewage treatment"
+    ]
+  },
+  {
+    "url": "/ardern-lockett-milwaukee-activated-sludge",
+    "title": "From Manchester’s Lab to Milwaukee’s Jones Island",
+    "description": "Edward Ardern and William Lockett kept the solids that settled out. Milwaukee faced a second question when its treatment plant began producing more of them.",
+    "headings": "What stayed behind Two cities in 1914 The plant gets bigger A second outlet",
+    "body": "At Davyhulme near Manchester, chemists Edward Ardern and William Lockett let solids settle after aerating sewage. They drew off the clearer liquid and kept the settled material for the next batch. The microorganisms in that material could go right back to work on the incoming waste. On April 3, 1914, the chemists presented their work in Manchester. Across the Atlantic, Milwaukee’s Sewerage Commission dates its own activated sludge experiments to that same year. A pilot plant followed at the tip of Jones Island. Milwaukee opened its Jones Island facility in June 1925. At plant scale, keeping an active population of organisms created another problem. As the organisms consumed material in the wastewater, the mass of solids grew. The plant had to remove the excess. In 1926 Milwaukee turned excess solids into a fertilizer called Milorganite. Follow the pipes around a modern activated sludge plant and you’ll still find those two destinations for settled sludge. Some returns to treatment and some leaves for solids processing.",
+    "aliases": [
+      "infrastructure history",
+      "Edward Ardern",
+      "William Lockett",
+      "Jones Island",
+      "Milorganite",
+      "activated sludge",
+      "wastewater treatment",
+      "sewage treatment"
+    ]
+  },
+  {
+    "url": "/stott-jones-sewage-aeration",
+    "title": "Oswald Stott and Ernest Jones Put the Surface to Work",
+    "description": "A 1920 British aeration design used mechanical circulation to bring more of the tank’s contents into contact with air.",
+    "headings": "One patch of water at a time A Birmingham connection Follow a trip around the tank What the splashing tells you",
+    "body": "Air touches the top of an open tank. Most of the liquid in that tank is somewhere else. If the organisms treating the sewage need oxygen, the designer has to find a way to bring air and liquid together throughout the working volume. Oswald Stott of Birmingham and Ernest Reginald Jones of Stourbridge filed a U.S. application in 1919. Their patent issued in June 1920, six years after Ardern and Lockett presented their activated sludge work. Stott and Jones described moving the liquid mechanically so fresh portions reached the surface. Breaking up that surface brought air into the moving liquid. Circulation could then carry entrained air down below the top layer. Look at the section and the overhead view together to see where that movement began. A photograph captures spray beautifully. It can’t tell an operator how much oxygen actually dissolved or whether the far end of a basin received enough. Those are questions about transfer and mixing that still matter whenever a plant replaces an aerator.",
+    "aliases": [
+      "infrastructure history",
+      "Oswald Stott",
+      "Ernest Jones",
+      "aeration",
+      "wastewater treatment",
+      "sewage treatment"
+    ]
+  },
+  {
+    "url": "/karl-imhoff-activated-sludge-digestion",
+    "title": "Karl Imhoff and the Sludge That Went Two Ways",
+    "description": "In 1927 Karl Imhoff patented a combined treatment layout that sent settled solids back to aeration or onward to digestion.",
+    "headings": "Two destinations for the same material A particular Imhoff drawing Find the flap Keep some, remove some",
+    "body": "A sewer carries wastewater to the plant. Once inside, some of the material can travel through the same tank many times. That circulation is easy to miss if you follow only the water leaving the site. Karl Imhoff of Essen, Germany, filed this American application in August 1924. The patent issued in September 1927. If you know the Imhoff name from two-story settling tanks, look closely at this drawing. Here he included an activated sludge aeration tank as well as settling and digestion. Imhoff described a movable flap that influenced where the settled sludge went. An intermediate position let the system divide the flow between a route back to aeration and a route toward digestion. One small part in the drawing represents a decision that affects the entire plant. The returning solids carry organisms that help treat incoming wastewater. Diverting excess solids keeps the inventory from growing unchecked. Modern plants may use separate pumps and controls, but the operator still has to account for both streams.",
+    "aliases": [
+      "infrastructure history",
+      "Karl Imhoff",
+      "sludge digestion",
+      "wastewater treatment",
+      "sewage treatment"
+    ]
   }
 ]

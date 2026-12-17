@@ -9644,5 +9644,75 @@
       "valve exercising",
       "valve operation"
     ]
+  },
+  {
+    "url": "/technofirst-leak-detection-headphones",
+    "title": "Why Technofirst Put Microphones Inside the Headphones",
+    "description": "A 1998 French design tackled street noise at the ears of the person trying to locate a buried pipe leak.",
+    "headings": "Along comes a truck Follow the wires Why listen inside the cup? Two ways into the headphones",
+    "body": "You’ve got a sound in the headphones that you want to hear again. Then a truck pulls up beside you. Crank up the volume and you may just get a louder version of everything the pickup heard. In 1998, Christian Carme, Virginie Delemotte, Jean Rene Ardouin and Alain Del Tatto received a U.S. patent assigned to Technofirst and Gaz de France. Their design covered fluid leaks in buried pipe systems. Start at the top of Figure 1 with the two pickup sensors. Follow the drawing down to the headset. Inside each cup, the inventors placed another microphone close to the speaker and the listener’s ear. That microphone gave the electronics a way to measure sound where the operator actually heard it. The circuit could feed a correction back through the speaker to reduce ambient noise. Think about that truck again. Some sound comes through the air. Some vibration can reach the pickup through the street. Quieting the air noise around your ears still leaves you with the job of sorting out what came through the ground.",
+    "aliases": [
+      "infrastructure history",
+      "Christian Carme",
+      "Technofirst",
+      "acoustic leak detection",
+      "water leaks"
+    ]
+  },
+  {
+    "url": "/peter-paulson-rolling-pipeline-sensor",
+    "title": "Peter Paulson’s Rolling Pipeline Sensor",
+    "description": "Pure Technologies engineer Peter Paulson described a way to relate a sound inside a pipeline to distance traveled by a rolling instrument.",
+    "headings": "The difference between a clock and a wheel Let the package roll A second record Try it on a table",
+    "body": "Say a recording has a burst of noise ten minutes into a twenty-minute run. Would you put a mark halfway down the line? Only if the instrument covered the same distance in each half of the trip. Peter O. Paulson’s 2012 U.S. patent for Pure Technologies describes a sensor package that rolls along the inside wall. Figure 1 shows a spherical foam covering. The specification considers travel along either the bottom or the crown of the pipe. Alongside the readings from instruments such as an acoustic sensor, Paulson described recording revolutions. Think of a measuring wheel on a sidewalk. Every complete turn represents one circumference when the wheel rolls cleanly. That gives a crew another way to relate a spot on the recording to a stretch of pipe, even when the speed changes. Put a chalk mark on a ball and roll it once. Now slide it another foot without rotating it. The mark tells you exactly why a rotation count is an estimate. A location on the main still needs a reference point.",
+    "aliases": [
+      "infrastructure history",
+      "Peter Paulson",
+      "Pure Technologies",
+      "acoustic leak detection",
+      "water leaks"
+    ]
+  },
+  {
+    "url": "/harald-schuberth-leak-noise-loggers",
+    "title": "Harald Schuberth and the Pitch of a Leak",
+    "description": "A Seba Dynatronic patent paired frequency with sound level to help compare leak noise readings along a pipe.",
+    "headings": "A tie on the screen Two readings at one point What went into the number What a crew would still want",
+    "body": "Two loggers come back with the same sound level. Play the recordings and one has a low rumble while the other has a much higher pitch. Anybody listening can tell them apart. How do you put that difference on the report? Harald Schuberth took up that question in a 2015 U.S. patent assigned to Seba Dynatronic. An acceleration sensor picked up vibration at the pipe. The logger could measure both the level and the frequency of the noise. Schuberth described combining the level with the base-ten logarithm of frequency and a scaling factor. He called the result ESA. Hold the level and factor steady and change the frequency. Now those two readings can come out differently. Hand me the original readings along with that number. If I come back next week and the score has changed, I want to know whether the pipe got louder or the sound shifted in pitch. A single score can hide that distinction.",
+    "aliases": [
+      "infrastructure history",
+      "Harald Schuberth",
+      "Seba Dynatronic",
+      "acoustic leak detection",
+      "water leaks"
+    ]
+  },
+  {
+    "url": "/mueller-burtea-leak-recording-time",
+    "title": "How Mueller’s Valentin Burtea Lined Up Leak Recordings",
+    "description": "A 2020 Mueller patent used a pulse every second to give two acoustic recorders a common time reference.",
+    "headings": "Two clocks on one main Put a mark on the recording Keep the delay that matters Back to the map",
+    "body": "Imagine a leak exactly halfway between two pickups on a uniform main. The sound reaches both at the same instant. Start one recording a little late and the files can make that leak look closer to one end. Valentin Mircea Burtea’s 2020 patent for Mueller International describes tagging acoustic samples using a pulse per second, or PPS, from a precise time source. Think of a pencil mark across two strips of paper laid side by side. The recorders kept the time values associated with the marked samples. That gave the person comparing the files a way to line up matching seconds after the recordings arrived. Once those time marks agree, the leak noise itself can still be offset. That’s the difference in arrival time the correlator needs. Lining up the noise peaks first would throw away the very thing you came to measure. The time marks can’t tell you whether somebody replaced a run of iron with plastic. Converting that delay into a distance still depends on the sound speed along the actual pipe route.",
+    "aliases": [
+      "infrastructure history",
+      "Valentin Burtea",
+      "Mueller PPS",
+      "acoustic leak detection",
+      "water leaks"
+    ]
+  },
+  {
+    "url": "/mcwane-remote-hydrant-monitoring",
+    "title": "How McWane Put a Listening Point Inside a Hydrant",
+    "description": "A McWane design separated the sensor in contact with main water from the equipment that sent readings across a network.",
+    "headings": "Start at the shoe Six names on the drawing Getting the reading out When the report comes in",
+    "body": "Look at a dry-barrel hydrant from the sidewalk and most of what you see is supposed to be empty between uses. Down at the shoe, the supply side of the closed main valve stays under water pressure. That distinction matters if you want to listen through the water. Brian Morrow, Mike Vore, Charles Kitowski, Daniel Copeland, Leon G. McCullough and John Thomas Bohrer shared a 2024 U.S. patent assigned to McWane. Their design put a measuring device where it could stay in contact with water supplied by the main. Sensors could pick up acoustic vibrations or measure water characteristics. A separate device elsewhere on the hydrant could pass information along to a network. Open the patent to Figure 3 and follow one proposed communication path along the valve stem. A hydrant makes a convenient point to identify on a map. Sound travels to it from elsewhere in the system. If that point gets noisy overnight, the first question for the morning crew is what the neighboring listening points heard.",
+    "aliases": [
+      "infrastructure history",
+      "Brian Morrow",
+      "McWane",
+      "acoustic leak detection",
+      "water leaks"
+    ]
   }
 ]

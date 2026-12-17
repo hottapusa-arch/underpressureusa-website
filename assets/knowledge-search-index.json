@@ -11058,5 +11058,76 @@
       "pipe thawing",
       "frozen pipes"
     ]
+  },
+  {
+    "url": "/pitot-tube-hydrant-flow-history",
+    "title": "How a Bent Tube Became a Hydrant Flow Gauge",
+    "description": "Follow Pitot’s 1732 experiment to a Vermont hydrant test and see why 44 psi, 51 psi and 55 psi all belong on one report.",
+    "headings": "A Thursday morning in Milton Go back almost 300 years How 44 psi became a flow rate The blank worth keeping",
+    "body": "On July 2, 2020, a crew in Milton, Vermont, recorded 55 psi at hydrant A-3 on Westford Road. With water flowing down the street at B-68, the reading at A-3 dropped to 51 psi. A third reading, 44 psi, came from the stream leaving B-68. If you’re reading the report on your phone, it’s easy to run those numbers together. The trick is to follow the gauge. Two readings tell you what happened to pressure in the system. The third lets you estimate the speed of the water coming out. In 1732 Henri Pitot observed a curious thing about a tube bent at a right angle. With its mouth facing into a current, water rose in the upright leg. The faster the current, the higher the column could rise. At the mouth of the tube, moving water slows to a stop. Some of the energy of motion shows up as pressure. In a free jet exposed to the atmosphere, a pitot gauge uses that pressure to tell us about velocity. The gauge still reads in pounds per square inch. The Milton sheet gives us two more pieces of information. The outlet measured 2½ inches and the engineers used a discharge coefficient of 0.90. The diameter gives us the area. The coefficient accounts for how the actual outlet discharges compared with an ideal opening. In the units on that sheet, multiply 29.83 by 0.90, by 2.5 squared and by the square root of 44. The printed inputs give about 1,113 gallons per minute. The reported figure on the form is 1,114. The difference is about a gallon a minute. The sheet doesn’t give enough precision to explain that last gallon. The crew saw a drop of only 4 psi at A-3. The project team wanted 10 psi and noted the nearby storage tank and looped main. The observed discharge already exceeded the project requirement, so the engineers left the projection at 20 psi residual uncalculated. That’s the note I’d keep with the test result. Years later, somebody looking at 1,114 GPM needs to know it describes the water discharged that morning. The report leaves open how much the system could deliver at 20 psi.",
+    "aliases": [
+      "infrastructure history",
+      "Henri Pitot",
+      "Milton Vermont",
+      "pitot gauge",
+      "hydrant flow testing",
+      "fire flow"
+    ]
+  },
+  {
+    "url": "/freeman-lawrence-fire-stream-tests",
+    "title": "John Freeman’s Fire Streams and the Price of a Rough Hose",
+    "description": "John R. Freeman’s Lawrence experiments measured the effects of hose lining, bends and nozzle shape on fire streams.",
+    "headings": "Follow the water to the nozzle The same size on the jacket What about a bend around a corner? Two numbers for two nozzle shapes From a fire stream to a meter",
+    "body": "A hydrant supplies a hose. At the other end a firefighter needs a stream that will reach the fire. In between, some of the available pressure goes into overcoming friction. How much did a crew give up just by using the hose it had on the wagon? John Ripley Freeman had a professional reason to care. He worked for mutual fire insurers, whose members had money riding on whether the equipment at a mill could control a fire. His experiments in Lawrence, Massachusetts, put numbers to questions equipment buyers could ask. S. E. Slocum’s engineering textbook places the tests in 1888 and 1890. It reports roughly two and a half times as much friction loss in unlined linen hose as in smooth rubber hose of the same diameter under comparable flow conditions. Picture a run where the smooth hose lost 10 psi. At that ratio the linen hose would lose about 25 psi. That’s an illustration of the reported comparison. A crew working with modern hose needs the loss data for its own equipment. The experiments also compared straight hose with hose laid in ordinary smooth curves. The curves added about six percent to the loss. The investigators specifically excluded cramped bends and kinks. That little qualification keeps a reader from applying the result to a line folded hard over a curb. Slocum reported average discharge coefficients of 0.974 for smooth cone nozzles and 0.74 for square ring nozzles. Read down the page to see where the pressure was measured. Freeman’s formulas describe pressure at the base of the nozzle. A pitot reading taken in the free stream is a different measurement. Freeman published his fire stream research in 1889 and followed it with The Nozzle as an Accurate Water Meter in 1891. The titles tell you where the work was headed. Once you know the geometry and exactly where the pressure was taken, a nozzle can help measure the water passing through it.",
+    "aliases": [
+      "infrastructure history",
+      "John Ripley Freeman",
+      "Lawrence hose",
+      "hydrant flow testing",
+      "fire flow"
+    ]
+  },
+  {
+    "url": "/deweese-smith-hydrant-diffuser",
+    "title": "The Four Screens Inside a 1977 Hydrant Diffuser",
+    "description": "Harry DeWeese and Gary Smith designed a hydrant diffuser with four screens, a measuring opening and protection from debris.",
+    "headings": "A minute is a lot of water Start at the small end Why put heavy bars ahead of fine metal? The measurement question",
+    "body": "A Vermont hydrant test recorded 1,114 gallons per minute. Imagine collecting that discharge in 55-gallon drums. You’d fill more than twenty in a minute. Now picture that stream headed across a sidewalk. The Vermont report gives us a sense of scale. It doesn’t identify the equipment in this drawing. For that we have to go back to San Bernardino, California, and two inventors named Harry R. DeWeese and Gary L. Smith. Their 1977 patent shows a housing that grows wider as it gets farther from the hydrant. At the narrow end, between the hydrant connection and the screens, the inventors provided an opening for a measuring instrument. That order matters. The crew wants a reading from the stream before it breaks up. A few inches farther along, the very purpose of the equipment is to break it up. Look through the cutaway and find the two crossbars. In the written description the inventors explain what worried them. A rock or other debris coming out of a water main could strike the screens. The heavier bars could take a harder hit and intercept some of that material. Behind the bars sit four spaced metal screens. The fourth is larger than the other three. It also helps support them. The drawing shows why replacing a damaged screen would raise questions about both the opening size and the support behind it. Breaking up a jet and restricting a discharge can look much the same from across the street. A useful test would compare discharge with and without the attachment under matched conditions. The inventors describe how they intended to limit back pressure. Their drawing alone can’t tell us the loss through a particular unit after years of service.",
+    "aliases": [
+      "infrastructure history",
+      "Harry DeWeese",
+      "Gary Smith",
+      "hydrant flow testing",
+      "fire flow"
+    ]
+  },
+  {
+    "url": "/james-jerman-hydrant-flow-disc",
+    "title": "Why James Jerman Put a Disc in a Hydrant Stream",
+    "description": "James K. Jerman’s 1989 design separated the measuring throat from a disc that spread the discharge from hydrants and pump trucks.",
+    "headings": "Read the drawing from both ends Why give the meter a straight section? Where the stream changes Two ways to handle the same water",
+    "body": "Start at the wide end of James K. Jerman’s flow tester. A rod spans the opening and carries a solid disc facing the incoming water. It looks like an odd place for a meter. Turn the drawing around and follow the water from the inlet. The meter belongs back in the neck. Jerman, of Northport, New York, received a U.S. patent in September 1989. He described equipment for testing a discharge from either a hydrant or a pump truck. The neck has a uniform inside diameter. For water flowing steadily through a full passage, average velocity depends on the flow rate and the area available. Keep the diameter constant and the area stays the same along that section. There’s a limit to what the shape tells us. Average speed across a section and speed at one point inside it can differ. A drawing can tell you where an instrument belongs. Calibration tells you how to interpret its reading. Past the neck the housing widens. Water reaching the face of the disc has to turn and pass around its edge. The rod holds the disc across the flow while leaving room around it for discharge. Jerman also described a version with a bend and a rotating coupling. Now the crew could change which way the discharge pointed. That feature makes sense when you picture a hydrant outlet aimed at a storefront. Jerman’s patent lists the earlier DeWeese and Smith diffuser among its references. Open the two drawings side by side. One spreads the water through a series of screens. The other puts a single solid face in the stream. Both give the measuring instrument its own space upstream. Comparing the drawings tells us how the designs differ. Deciding which performed better would take test data.",
+    "aliases": [
+      "infrastructure history",
+      "James Jerman",
+      "dispersing device",
+      "hydrant flow testing",
+      "fire flow"
+    ]
+  },
+  {
+    "url": "/frederick-grenning-pitotless-nozzle",
+    "title": "Frederick Grenning and the Pitotless Nozzle",
+    "description": "Compare Frederick Grenning’s 2005 nozzle and 2014 differential pressure system to see how flow testing moved inside the instrument.",
+    "headings": "The detail missing from a flow report The shape became part of the measurement A second pressure enters the drawing What I’d keep with the reading",
+    "body": "You find an old test sheet with a pressure reading and a flow rate. The instrument box is blank. Can you work backward from the pressure and check the gallons per minute? The answer depends on where the instrument picked up that pressure. A conventional pitot gauge looks into moving water. Frederick H. Grenning of Illinois, wanted to get a useful pressure reading inside the nozzle itself. His 2005 patent called the device a Pitotless Nozzle. The patent describes a shaped passage intended to make the pressure at a selected location more consistent. Think about what that means for the person holding the test sheet. The contour inside the nozzle and the location of the pressure opening are now part of the measuring instrument. Grenning described the flow in the patent as laminar. That’s a claim about how the water moves. A steady needle by itself can’t establish that the flow is laminar throughout a working nozzle. For a field reading, the useful evidence is how closely the instrument agrees with a known flow over its rated range. In 2014 Grenning received another patent, this time for a fluid flow testing system. One pressure port communicated with the nozzle chamber. A second opened into a downstream section. A differential gauge could compare the two. Imagine two gauge readings of 35 and 25 psi. The difference is 10 psi. Those illustrative numbers tell us nothing about gallons per minute until we know how that particular device relates the difference to flow. A test report is much easier to check years later if it identifies the instrument, the nozzle size, the type of pressure reading and the chart used to convert it. The 2020 Milton report, for example, gives the pitot pressure, diameter and coefficient together. Those details let a reader check the arithmetic without guessing which kind of gauge was on the truck.",
+    "aliases": [
+      "infrastructure history",
+      "Frederick Grenning",
+      "pitotless nozzle",
+      "hydrant flow testing",
+      "fire flow"
+    ]
   }
 ]

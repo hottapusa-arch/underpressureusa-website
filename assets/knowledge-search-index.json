@@ -10549,5 +10549,84 @@
       "sewer bypass pumping",
       "temporary pumps"
     ]
+  },
+  {
+    "url": "/boston-calf-pasture-sewage-pumping-station",
+    "title": "The 35-Foot Lift at Boston’s Calf Pasture Pumping Station",
+    "description": "Steam pumps at Dorchester raised sewage for the trip to Moon Island, where the outgoing tide set the discharge schedule.",
+    "headings": "Gravity runs out of room The building beside the harbor Two engines for ordinary flow Then the city waited",
+    "body": "Start a sewer downhill and keep following it toward the harbor. By the time it reaches the shore, its bottom can be well below the elevation needed for the next stretch. Boston had a long way to go even after the sewage reached Dorchester. The Massachusetts Water Resources Authority dates construction of the main drainage system to 1877–1884. At Calf Pasture, the pumps raised sewage 35 feet for the trip toward Moon Island. Look at the smokestack in the winter photograph. Coal fired the boilers that supplied steam to the engines. UMass Boston’s archive describes two Leavitt pumping engines, each capable of moving up to 25 million gallons a day. Two additional engines helped with storm flows. Rain mattered because Boston’s combined sewers also carried runoff. At Moon Island the system held sewage until the outgoing tide. The engines solved an elevation problem. The reservoirs solved a timing problem. Raw sewage still entered the harbor, a public health problem that took generations of treatment work to address.",
+    "aliases": [
+      "infrastructure history",
+      "Calf Pasture",
+      "Boston",
+      "Moon Island",
+      "Leavitt",
+      "sewer lift stations",
+      "sewage pumping",
+      "wet well"
+    ]
+  },
+  {
+    "url": "/hannu-sarvanne-submersible-pump-guides",
+    "title": "Hannu Sarvanne and the Guide That Let a Pump Tilt",
+    "description": "A Finnish design addressed a familiar wet well problem. The rails that guide a pump into place can bind when it comes back out.",
+    "headings": "A good fit on day one Leave it in the well Four points of contact Why a little tilt mattered",
+    "body": "A submersible sewage pump has to meet a fixed discharge pipe near the bottom of a wet well. A track guides the pump down from above. On a clean shop floor, a sleeve sliding over a rail looks like a straightforward way to keep everything lined up. Hannu Sarvanne of Vantaa, Finland, pointed out what rust and deposits could do to that close fit. A sleeve surrounding the rail could bind during lifting or lowering. His U.S. patent issued in April 1982 to Oy E. Sarlin AB. Sarvanne used two guides and a slide attached at the pump outlet. Two projections sat above the outlet and two below it. The projecting parts rested against the guides without wrapping all the way around them. Compare the angled pump with the seated one in the drawing. As the pump came away from the discharge, the open contact arrangement gave it room to change angle. The designer had to think about the trip back up as carefully as the trip down.",
+    "aliases": [
+      "infrastructure history",
+      "Hannu Sarvanne",
+      "Sarlin",
+      "submersible pump",
+      "sewer lift stations",
+      "sewage pumping",
+      "wet well"
+    ]
+  },
+  {
+    "url": "/albert-sloan-hydraulic-sewer-lift-station",
+    "title": "Albert Sloan’s Two Power Sources for One Sewage Pump",
+    "description": "A 1985 Florida design put a hydraulic pump in the wet well’s drive system and gave it an engine-powered backup above ground.",
+    "headings": "Start with the wet well Two ways to make hydraulic pressure The signal from below What the backup covered",
+    "body": "Gravity delivers sewage to a collection chamber called a wet well. From there a pump pushes it into a pressurized pipe called a force main. Albert H. Sloan of Fort Lauderdale drew one submersible sewage pump doing that work. Two other pumps on his drawing handled an entirely different liquid. In Sloan’s July 1985 patent, two trailer-mounted units supplied hydraulic fluid to drive the submerged pump. An electric motor powered the main unit. An internal combustion engine powered the standby unit. Check valves kept the running unit from sending hydraulic fluid through the idle one. Float switches followed the sewage level and controlled the unit in service. Sloan also described an emergency float. The level in the well could tell the controls something a power indicator alone could miss. Trace both power sources down to the same pump. An engine gave the station another way to drive it during an electrical outage. A blockage at that shared pump would still be there whichever unit supplied the power.",
+    "aliases": [
+      "infrastructure history",
+      "Albert Sloan",
+      "hydraulic drive",
+      "sewer lift stations",
+      "sewage pumping",
+      "wet well"
+    ]
+  },
+  {
+    "url": "/liberty-pumps-pohler-float-switch-hanger",
+    "title": "How Liberty Pumps Hung a Float Switch From the Cover",
+    "description": "Donald Pohler brought the switch support, cord seal and access opening together in a sewage basin cover.",
+    "headings": "Look under the cover A smaller opening in a bigger lid Follow the cord Where the switch can move",
+    "body": "There’s a lot competing for space at the top of a small sewage basin. The discharge pipe needs an opening. Electrical cords have to pass through. The float below needs room to rise and fall without catching on anything. Donald M. Pohler of Rochester, New York, described a main cover and a separate access cover in a patent issued to Liberty Pumps in July 2009. The main cover carried the pipe opening. Flat surfaces around the access opening provided a place for a gasket. Pohler made provision for sealing a cord where the covers met. Underneath, a hook-shaped rod engaged the cover assembly and supported a level switch. One version used a float switch. The drawing puts the support and the cord passage close enough to study together. Picture the arc a tethered float sweeps as the basin fills. Shift its support and that arc moves too. The location of a small hook above the liquid can determine whether the float has a clear path below it.",
+    "aliases": [
+      "infrastructure history",
+      "Donald Pohler",
+      "Liberty Pumps",
+      "float switches",
+      "sewer lift stations",
+      "sewage pumping",
+      "wet well"
+    ]
+  },
+  {
+    "url": "/nasser-mehr-lift-station-pump-rotation",
+    "title": "Nasser Mehr and the Pump That Took the Next Shift",
+    "description": "A 2013 control patent rotated three station pumps through primary, support and emergency assignments on a 30-day schedule.",
+    "headings": "Three pumps, three jobs A clock in the circuit Follow one pump for a month The hour meters tell another story",
+    "body": "The first pump handles ordinary inflow. Another joins when the station needs help. A third waits for an emergency. Leave those jobs fixed and three identical pumps installed the same day can have very different service histories. Nasser Fred Mehr of Fort Lauderdale received a patent in February 2013 for a system with three equal-horsepower pumps. His design called for continuous primary duty under its design conditions. A timer completed one revolution in 30 days, with changes in assignment at ten-day intervals. Label one unit A on a copy of Figure 2. Over a complete cycle it spends ten days in each role. The hardware stays in place while the control circuit changes which unit gets the first call. Equal time assigned to each role doesn’t guarantee equal running hours. A storm during one ten-day stretch can keep the support pump busy. The next stretch might be dry. Comparing the schedule with actual hours gives an operator a way to see what the station experienced.",
+    "aliases": [
+      "infrastructure history",
+      "Nasser Mehr",
+      "automatic pump controls",
+      "sewer lift stations",
+      "sewage pumping",
+      "wet well"
+    ]
   }
 ]

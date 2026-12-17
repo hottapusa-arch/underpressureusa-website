@@ -9941,5 +9941,79 @@
       "water service connections",
       "service lines"
     ]
+  },
+  {
+    "url": "/mueller-smith-tapping-machine-chain",
+    "title": "The Chain That Held a Mueller Tapping Machine",
+    "description": "Frank Mueller and John Smith traced early chain failures to the shape of the part that caught a link against the machine.",
+    "headings": "One link took a beating What’s a chain harp? A bend in the hardware What the patent preserves",
+    "body": "The cutter gets most of the attention on a service tap. But follow the chain around the bottom of the main and back up to the machine. All that pull comes through a few small contact points. Frank H. Mueller and John J. Smith of Decatur, Illinois, had seen one of those points wear out chains early. That’s the name the two inventors used for the slotted part that catches a link. In their earlier arrangement, a link bore against the bottom of the slot. They reported wear and eventual breakage right there. In their 1958 patent for Mueller Co., the inventors described bending the harp near the point where the narrow slot opened out. Follow links 190 and 192 in the enlarged drawings. The change shifted bending load onto the curved portion of the adjacent link. The last page reads like a report back from the field. It tells us where the old part wore, which link broke and why the new part had that particular bend.",
+    "aliases": [
+      "infrastructure history",
+      "Frank Mueller",
+      "John Smith",
+      "chain harp",
+      "tapping machine",
+      "service line installation",
+      "service equipment"
+    ]
+  },
+  {
+    "url": "/alfons-hesse-front-hose-ram-borer",
+    "title": "Why Alfons Hesse Put the Air Hose Out Front",
+    "description": "A German ram boring design cleared the back of the machine for crews joining short lengths of pipe underground.",
+    "headings": "The next length of pipe A problem that repeats Turn the drawing around Where does the hose go?",
+    "body": "Picture a pneumatic tool working its way along an old pipe. An air hose runs out the back toward the crew. Now picture the crew trying to feed a string of short pipe sections into that same space. Every new piece has to get past the hose. Alfons Hesse of Lennestadt, Germany, pointed out that crews could thread the sections onto the hose in advance or keep disconnecting it. A pushing machine behind the pipe also needed room for the air line. The shorter the sections, the more often the connection got in the way. Hesse’s U.S. patent, issued in 1991 and assigned to Paul Schmidt, shows a supply connection on the leading end. A tapered head sheltered the connection. The space behind the striking piston was now available for the work of joining pipe. Trace the hose beyond the nose. An old line or an existing passage gives it a route ahead. That detail matters when comparing this drawing with a piercing tool starting a fresh crossing in undisturbed soil.",
+    "aliases": [
+      "infrastructure history",
+      "Alfons Hesse",
+      "ram borer",
+      "service line installation",
+      "service equipment"
+    ]
+  },
+  {
+    "url": "/wentworth-reversible-pneumatic-piercing-tool",
+    "title": "How Steven Wentworth Reversed a Pneumatic Piercing Tool",
+    "description": "An Earth Tool patent used a second air line to change the direction of impact inside a buried piercing tool.",
+    "headings": "A hammer inside a tube Coming back A second air path One more possibility",
+    "body": "Imagine a hammer sliding back and forth inside a steel casing. At the front of the piercing tool, the hammer delivers a blow to an anvil. The casing moves ahead a little. Repeat the blow and the tool can work its way through suitable soil. The hammer already travels backward on every cycle. So why doesn’t the tool come right back where it started? The important part is where the hammer lands a blow. On an ordinary return stroke the air system turns the striker around before it delivers a driving blow at the rear. Steven W. Wentworth of Brookfield, Wisconsin, received a 1996 patent assigned to Earth Tool. His design routed a supplemental air line to a side opening in the internal air distributor. That gave the operator a way to change the stroke from outside the bore without a separate moving reversing valve down inside the casing. Wentworth also described a shorter forward stroke for a lighter impact. The same air passages that made reversal possible gave him another way to change how hard the tool hit.",
+    "aliases": [
+      "infrastructure history",
+      "Steven Wentworth",
+      "Earth Tool",
+      "pneumatic mole",
+      "service line installation",
+      "service equipment"
+    ]
+  },
+  {
+    "url": "/tric-carter-water-service-pipe-splitter",
+    "title": "TRIC Tools and the Water Pipe That Came to the Splitter",
+    "description": "Robert Williams Carter and Robert Ward Carter described pulling an old water pipe onto a splitter while drawing a replacement in behind it.",
+    "headings": "Start at the receiving end Follow the cable all the way through The pipe meets the blade Why the distinction matters",
+    "body": "Say you’ve got an old service running under a finished driveway. You want the new line to follow that route. In the 2004 patent assigned to TRIC Tools of Alameda, California, the interesting part of the job happens where the old pipe comes out. Robert Williams Carter and Robert Ward Carter described a cable running through the old pipe. At the far end, a fitting on the cable bears against the end of that pipe. The replacement line trails behind the fitting. The pulling machine sits behind a splitter at the receiving end. As the cable comes in, the fitting at the far end forces the old pipe toward the splitter. The blade opens the pipe as it emerges. Meanwhile the replacement follows the retreating end of the old service. Draw a mark on the old pipe halfway across the driveway. In this arrangement that mark has to travel to the blade. That’s a simple way to see why resistance along the outside of the buried pipe matters to the pull.",
+    "aliases": [
+      "infrastructure history",
+      "Robert Williams Carter",
+      "Robert Ward Carter",
+      "TRIC Tools",
+      "service line installation",
+      "service equipment"
+    ]
+  },
+  {
+    "url": "/joseph-nippes-lead-service-pipe-removal",
+    "title": "Joseph Nippes and the Spool for an Old Lead Service",
+    "description": "A Pennsylvania inventor made room for extracted lead service pipe by winding it around a spool on the pulling frame.",
+    "headings": "The old line still takes up space Look halfway up the mast A deliberate detour What the spool accounts for",
+    "body": "A small opening in the yard can give a crew access to a long buried service. Once the pipe starts coming out, all that length has to go somewhere. A straight pull could leave the crew needing a clear run well beyond the excavation. Joseph Timothy Nippes of Lancaster, Pennsylvania, received a U.S. patent in 2020 for extracting lead water service pipe. Figure 1 shows the pulling frame at one end of the run. Follow the cable up from the guide pulley toward the pulling apparatus. Nippes placed a take-up spool between those two points. The cable had to curve around it. As the old pipe emerged, it followed that curve. Successive loops gave the frame room to collect a length of flexible lead pipe in a much shorter space. The drawing gives the removed pipe a place to go. It leaves the utility with separate responsibilities for lead handling, disposal and protecting drinking water during replacement. A coil on a frame is only one part of that job.",
+    "aliases": [
+      "infrastructure history",
+      "Joseph Nippes",
+      "lead service puller",
+      "service line installation",
+      "service equipment"
+    ]
   }
 ]

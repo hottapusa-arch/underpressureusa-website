@@ -9496,5 +9496,84 @@
       "metal seated",
       "resilient wedge"
     ]
+  },
+  {
+    "url": "/smetters-check-valve-dashpot",
+    "title": "The Small Coupling on Top of a Val-Matic Check Valve",
+    "description": "Robert Smetters designed a connection between a tilting disc and the hydraulic device that controls its movement.",
+    "headings": "When the pump stops Look above the disc Two knobs in a shell What the drawing answers",
+    "body": "Water moving away from a pump can keep moving after the motor stops. As forward flow dies away, the check valve disc swings back toward its seat. How far that disc still has to travel when flow reverses can make a big difference to the shock the line experiences. A hydraulic dashpot resists motion by forcing fluid through a restricted path. To influence the moving disc, it needs a mechanical connection. Robert Smetters of Schaumburg, Illinois, focused on the spot where the shaft from the dashpot meets the shaft coming up from the valve. In his 1993 patent for Val-Matic, each shaft ends in an enlarged knob. Two half shells fit around the pair. An outer sleeve slides over the shells to keep them together. Think of the way a collar catches under a bolt head. Here the coupling catches a head at each end. The split lets the connector come apart sideways in the space between the units. The drawing tells you how the two shafts stay connected. To find out how quickly that particular disc closes, you would also need the hydraulic settings and the flow conditions in the line.",
+    "aliases": [
+      "infrastructure history",
+      "Robert Smetters",
+      "dashpot coupling",
+      "Val-Matic",
+      "check valves",
+      "reverse flow"
+    ]
+  },
+  {
+    "url": "/michael-duer-curved-tide-gate",
+    "title": "Michael Duer’s Curved Tide Gate",
+    "description": "A Pittsburgh inventor shaped the flexible lips of a Red Valve tide gate to help a discharge pipe close against returning water.",
+    "headings": "A valve at the riverbank A gap after years of service Give the bill a curve Read it end on",
+    "body": "With water standing high on the river side, an open outfall can become a route back into the drainage system. A flexible tide gate uses the difference in pressure across its outlet. Water trying to leave pushes the lips apart. Water pushing back presses them together. Michael Duer of Pittsburgh opened his patent drawings with an older design. Figure 1 shows a gap between lips that were supposed to meet. Making the rubber thicker to resist distortion raises another question. How much water has to back up in the drain before it can open those lips? In the design patented in March 1998 for Red Valve Company, Duer formed a curve into the closed bill. The lips were thinner and more flexible than the sleeve immediately behind them. He wanted an outlet that could open readily and still hold its shape against reverse pressure. Compare Figures 6 and 7. Trace the seam where the lips meet, then look at the area they enclose when open. That change in shape does the work a hinged disc does in a swing check valve.",
+    "aliases": [
+      "infrastructure history",
+      "Michael Duer",
+      "duckbill",
+      "Red Valve",
+      "check valves",
+      "reverse flow"
+    ]
+  },
+  {
+    "url": "/ted-makowan-spring-return-check-valve",
+    "title": "The Check Valve Spring That Never Bolted to the Disc",
+    "description": "Ted Makowan put a leaf spring inside a Val-Matic check valve and let its free end bear against the moving disc.",
+    "headings": "Start at the hinge One end stays put Watch the tip Two ways to influence closing",
+    "body": "Forward flow lifts the resilient disc away from its angled seat. Follow the top of the drawing back toward the hinge pin. A narrow strip runs out over the back of the disc. That strip is the spring. Ted J. Makowan of Schaumburg, Illinois, secured one end of a leaf spring inside the valve. The other end rested against the disc. The April 2000 patent assigned to Val-Matic specifically describes contact without a fastener joining the spring to the moving disc. As water pushes the disc open, the disc bends the spring. The tip can shift its point of contact as the two parts move through different curves. When forward flow falls away, the stored energy helps push the disc back toward its seat. Compare this drawing with Robert Smetters’ earlier dashpot coupling. The bent leaf makes a return force available. A hydraulic dashpot resists motion. Knowing which device you are looking at helps explain what the designer was trying to change about the last few seconds of a pump run.",
+    "aliases": [
+      "infrastructure history",
+      "Ted Makowan",
+      "leaf spring",
+      "Val-Matic",
+      "check valves",
+      "reverse flow"
+    ]
+  },
+  {
+    "url": "/makowan-check-valve-position-indicator",
+    "title": "How Ted Makowan Made a Check Valve Disc Visible",
+    "description": "A 2000 Val-Matic patent followed the position of a hidden disc through the pressure boundary of a check valve.",
+    "headings": "A movement you can’t see Start inside the casting Through the wall What a pointer can tell you",
+    "body": "A crew can stand beside a check valve and hear the pump start. Looking at the outside of a solid casting tells them very little about the angle of the disc inside. Ted J. Makowan wanted that movement to show up where somebody could see it. His November 2000 patent for Val-Matic shows an arm touching the disc. A mechanism keeps the arm in contact as the disc moves. Follow the arm up toward the wall of the valve. This is where a simple idea gets complicated. The indicator has to move while water stays inside the body. Makowan connected the inside and outside elements to a movable seal. The part on the outside could give a visual indication. He also described an electrical switch that could detect its position. Imagine two observations during a pump start. The indicator rises, then settles partway back. That gives you a record of disc travel to compare with a flow reading. The pointer alone cannot tell you gallons per minute or prove the seat holds tight after shutdown.",
+    "aliases": [
+      "infrastructure history",
+      "Ted Makowan",
+      "position indicator",
+      "Val-Matic",
+      "check valves",
+      "reverse flow"
+    ]
+  },
+  {
+    "url": "/dezurik-check-valve-travel-control",
+    "title": "How DeZURIK Put a Moving Stop on a Check Valve",
+    "description": "Six inventors connected an actuator to a travel stop that could change how far a check valve disc opened.",
+    "headings": "Follow the lever Six names on the grant A straight motion changes an angle A limit and a reading",
+    "body": "Look at the shaft running through the side of the valve. When the disc pivots inside the casting, a lever turns with it outside. The far end of that lever sweeps an arc. Put a stop in its path and you have set a limit on how far the disc can open. Douglas J. Tanner, Forrest Halvorson, David G. Hildebrandt, Donald L. Bartell Jr., Dennis Jay Smith Jr. and Timothy M. O’Shea shared a June 2019 patent assigned to DeZURIK of Sartell, Minnesota. Their design gave that stop a way to move. The motor turns an actuator shaft that travels lengthwise. A contact piece moves with it. Shift the contact point and the lever can swing through a different angle before it meets resistance. In the position shown in Figure 1 the disc cannot begin to open. Ted Makowan’s earlier indicator followed the actual disc position. The DeZURIK arrangement can set a maximum opening. At low flow a disc may never reach that limit. A control setting and an observed position answer two different questions about the same valve.",
+    "aliases": [
+      "infrastructure history",
+      "Douglas Tanner",
+      "Forrest Halvorson",
+      "David Hildebrandt",
+      "Donald Bartell",
+      "Dennis Jay Smith",
+      "Timothy O’Shea",
+      "DeZURIK",
+      "check valves",
+      "reverse flow"
+    ]
   }
 ]

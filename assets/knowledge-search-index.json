@@ -9100,5 +9100,88 @@
       "MEGALUG",
       "mechanical joint restraint"
     ]
+  },
+  {
+    "url": "/murphy-avt-insertion-valve-housing",
+    "title": "Two Valves in One AVT Insertion Drawing",
+    "description": "Kevin and Michael Murphy designed a housing with its own valve so different equipment could share one opening above a live main.",
+    "headings": "The opening above the main A familiar name in Illinois Read across the drawing What stays on the pipe?",
+    "body": "A crew needs a path down to the pipe for the cutter. Later, the new gate needs a path to the same spot. In between, somebody has to change the equipment on top. What keeps the water inside during that change? Kevin P. Murphy appears in the history of line stopping at Hydra-Stop. In December 2010, he and Michael S. Murphy filed a design that put a valve inside the upper part of a split housing. The 2014 patent went to Advanced Valve Technologies, Inc. of Elk Grove Village, Illinois. Start at the bonnet and follow the stem down. Now look across the housing immediately above the pipe. The integral valve can close the access opening. The gate that travels down into the pipe has a different job. It controls flow along the main. The Murphys described a common mounting surface that could accept a cutting machine adapter plate, a valve bonnet or a blind flange. That short list explains a lot about the design. The housing could stay put while the job above it changed.",
+    "aliases": [
+      "infrastructure history",
+      "Kevin Murphy",
+      "Michael Murphy",
+      "AVT",
+      "Advanced Valve Technologies",
+      "insertion valves",
+      "valve inserts"
+    ]
+  },
+  {
+    "url": "/hydra-stop-insertion-valve-nozzle",
+    "title": "Why a Hydra-Stop Valve Nozzle Changed Shape Inside",
+    "description": "Four Illinois inventors gave a valve cartridge a round sealing surface and a separate guide to keep it from twisting.",
+    "headings": "Draw a line across the pipe The part that guides the cartridge Round down low A socket wrench in reverse",
+    "body": "Picture a gate that has to come down across a water main. Now imagine turning that gate a quarter turn before it reaches the bottom. The stem could still be perfectly vertical while the gate faced the wrong way. Christopher C. Vazzana, Carl Mastny, Stephen Roehrig and Panagiotis Tsafaras tackled that problem in a patent issued to Hydra-Stop in May 2017. They divided the passage through the nozzle above the main into two sections with different profiles. The part closer to the main has a circular bore. A wiper seal on the cartridge bears against that round surface. Farther from the main, the passage changes shape. A matching section on the cartridge fits the noncircular opening. Think about sliding a socket onto a nut. The matching flats let the socket slide on while keeping the two parts from turning independently. Here the nozzle stays fixed and guides the cartridge. The next time you see a round flange in a job photo, remember how little it tells you about the bore below it.",
+    "aliases": [
+      "infrastructure history",
+      "Hydra-Stop",
+      "Stephen Roehrig",
+      "Panagiotis Tsafaras",
+      "Christopher Vazzana",
+      "Carl Mastny",
+      "insertion valves",
+      "valve inserts"
+    ]
+  },
+  {
+    "url": "/team-weld-on-insert-valve",
+    "title": "Inside TEAM’s Weld-On Insert Valve Patent",
+    "description": "Six Texas inventors designed a removable cartridge with a wedge that turns across the line and then expands to seal.",
+    "headings": "Look below the stem Six names on the grant Turn, then seal From the Patent to the Field",
+    "body": "On the outside of an insert valve you can see where the operator connects. From the surface it is much harder to tell what moves down inside the fitting. A 2018 patent assigned to Team Industrial Services gives us a cutaway of one weld-on design. J. Patrick Kearns, Glenn R. Peters, Darrell Gatlin, Keith Kobayashi, Frede J. Maxwell and Mark Furtado described a valve cartridge that could come back out for service. The drawings separate two motions inside that cartridge. The wedge assembly rotates across the flow path. Once it reaches the closed position, compression moves the wedge components so the sealing elements bear against the housing. Picture turning a book across a narrow opening, then spreading its covers until they touch both sides. In John Hamling’s photo of a 12-inch TEAM valve insert installation, the red gland and blue screw heads belong to the external MEGALUG restraint. The photo gives us a good look at that connection. It leaves the internal valve design out of sight, so we cannot identify it as the weld-on model shown here.",
+    "aliases": [
+      "infrastructure history",
+      "TEAM",
+      "Patrick Kearns",
+      "Glenn Peters",
+      "Darrell Gatlin",
+      "Keith Kobayashi",
+      "Frede Maxwell",
+      "Mark Furtado",
+      "insertion valves",
+      "valve inserts"
+    ]
+  },
+  {
+    "url": "/hydra-stop-pressure-equalization",
+    "title": "The Small Passage Inside a Hydra-Stop Gate",
+    "description": "How Christopher Vazzana, Carl Mastny and Andrew Nelson made paddle compression control a pressure equalization passage.",
+    "headings": "Water above the gate Two names return Before compression The paddle closes a second opening",
+    "body": "Picture a valve cartridge moving inside a housing full of water. Pressure in the space above the gate matters because it acts on the assembly too. A 2020 Hydra-Stop patent describes a way to let that space communicate with the main during operation. Christopher C. Vazzana and Carl Mastny had worked on the shape of a cartridge guide in a 2017 grant. Their names appear alongside Andrew J. Nelson on this design. Here the detail to watch is a small opening at the end of a passage through the cartridge. Trace the passage down from the stem channel. Its lower opening faces the inside edge of a flexible paddle. With the paddle relaxed, a gap leaves the opening clear. Water can move through the passage to help equalize pressure. As the paddle compresses, its inner edge closes that gap and seals the passage. The inventors describe the arrangement as a built-in check valve. Compare the relaxed and compressed views in the patent and watch the inside edge of the paddle while the outside seals against the pipe.",
+    "aliases": [
+      "infrastructure history",
+      "Hydra-Stop",
+      "Andrew Nelson",
+      "equalization",
+      "Christopher Vazzana",
+      "Carl Mastny",
+      "insertion valves",
+      "valve inserts"
+    ]
+  },
+  {
+    "url": "/aaron-pecora-romac-valve-gate",
+    "title": "Aaron Pecora and the Levers Inside a Romac Gate",
+    "description": "A 2023 Romac patent shows how a threaded rod and two levers push a gate seal outward against the pipe wall.",
+    "headings": "The last bit of travel Start with the threads Follow the levers Put the cover back on",
+    "body": "Lowering a gate into a circular pipe gets it into the flow path. Making contact around the curved wall is another problem. Aaron David Pecora of Bothell, Washington, described a way to spread the seal from inside the gate in a patent granted to Romac Industries in September 2023. Find the vertical rod in the middle of Figure 11. Turning that rod advances a nut along the threads. A movable body travels with the nut. So far the movement is along the same line as the stem. Now look down near the rounded end. The moving body acts on a pair of levers. As they pivot away from the centerline, they press the seal outward against the pipe. The threads produce travel down the gate and the levers redirect part of that motion toward the sides. Compare Figure 11 with the assembled gate in Figure 9. The components that make the sideways movement possible disappear behind the cover. That makes a loose gate from a training bench especially useful for explaining what a crew cannot see from above.",
+    "aliases": [
+      "infrastructure history",
+      "Aaron Pecora",
+      "Romac",
+      "insertion valves",
+      "valve inserts"
+    ]
   }
 ]

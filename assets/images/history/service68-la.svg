@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 375" width="800" height="375">
+<title>Los Angeles water service connection with S-shaped copper tube</title>
+<rect width="800" height="375" fill="#102438" rx="18"/>
+<g font-family="Arial,sans-serif" fill="white" font-size="24">
+<text x="36" y="46" font-weight="bold">LOS ANGELES  /  WATER SERVICE</text>
+<path stroke="#659ac1" stroke-width="66" d="M101 77V303"/>
+<path stroke="#a1c3db" stroke-width="21" d="M101 197H233M553 197H755"/>
+<path stroke="#d59a42" stroke-width="40" d="M151 197H201"/>
+<path stroke="#f0a56a" fill="none" stroke-width="21" d="M233 197C281 197 282 94 336 94S378 294 450 294S503 197 553 197"/>
+<text x="44" y="345">Main</text><text x="150" y="262">Corp stop</text><path stroke="#fff" d="M176 225v13M550 110l-51 108"/>
+<text x="473" y="95" fill="#f0a56a">S-shaped copper</text><text x="584" y="249">Service line</text>
+<text x="546" y="345" font-size="18" fill="#bbd5e9">Schematic · Not to scale</text></g></svg>

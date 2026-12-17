@@ -10705,5 +10705,75 @@
       "wastewater treatment",
       "sewage treatment"
     ]
+  },
+  {
+    "url": "/marius-otto-ozone-water",
+    "title": "Marius Otto and the Ozone Tank of 1899",
+    "description": "See how Marius Otto designed an injector and tank to bring ozone and drinking water together in 1899.",
+    "headings": "Start with Figure 3 A practical question in Paris Two views of one tank Past the outlet",
+    "body": "If you’ve ever stood over a set of plans trying to figure out how two lines tie together, you’ll appreciate Marius Otto. He gave the connection its own drawing. That’s where the water and ozone meet. Otto wanted to treat water on a commercial scale. Getting a gas and a moving stream of water into the same tank was only part of the job. How well would they mix? How long would they stay together? On May 9, 1899, Otto received a U.S. patent for his answer. Look at the upright section first. Now look straight down in Figure 2. Those partitions you see edge-on in the first view divide up the space inside the tank. Otto also worried about fresh contamination after treatment. Follow that thought out of the tank and down the street. A century later, protecting water on the way to customers was still driving major decisions in San Francisco.",
+    "aliases": [
+      "infrastructure history",
+      "Marius Otto",
+      "ozone",
+      "drinking water disinfection",
+      "water treatment"
+    ]
+  },
+  {
+    "url": "/henri-helbronner-recklinghausen-uv",
+    "title": "Why a 1916 UV Water Patent Put the Lamp Outside",
+    "description": "Victor Henri, André Helbronner and Max von Recklinghausen changed the path of water around an ultraviolet lamp.",
+    "headings": "A familiar bend The trouble with cooling a lamp Move the water instead A question for the next century",
+    "body": "Cover up the title on this patent and you might take that winding run for a heating coil. The three men who drew it up wanted the water to spend time in the light. Victor Henri, André Helbronner and Max von Recklinghausen described earlier installations with mercury vapor lamps immersed in the water. Quartz let ultraviolet rays through. The water also carried heat away, and the inventors reported that cooling those lamps cut their UV output. In their U.S. patent issued August 1, 1916, they placed the light source outside the liquid. Baffles in a trough could turn the stream back and forth as it passed the lamp. A piece of ordinary plumbing geometry helped solve an electrical problem. How do you expose a whole city’s water supply to light as it moves? New York’s Catskill–Delaware project gives us a sense of the scale that question eventually reached.",
+    "aliases": [
+      "infrastructure history",
+      "Victor Henri",
+      "ultraviolet",
+      "drinking water disinfection",
+      "water treatment"
+    ]
+  },
+  {
+    "url": "/wallace-tiernan-chlorination-1918",
+    "title": "Wallace and Tiernan Put a Water Main in the Picture",
+    "description": "Explore the 1918 Wallace and Tiernan chlorine patent through its drawings of a water main, a Venturi and a flow meter.",
+    "headings": "The line under the equipment After Boonton Why draw the main? Six sheets of history",
+    "body": "There’s a whole lot going on above that pipe. Follow the main across the drawing and you’ll see it narrow down and open back up. That change in shape is a clue to what Charles F. Wallace and Martin F. Tiernan were working on. The Boonton story takes us back to the decision to chlorinate a public supply. By the time Wallace and Tiernan filed in 1915, they took chlorine’s ability to kill bacteria as common knowledge. They wanted practical equipment to handle the gas. The constriction is a Venturi. As water moves through the narrow section, its velocity increases and its static pressure drops. That pressure difference can tell you something about flow. The inventors devoted several more drawings to the flow meter and its connections. The patent issued November 5, 1918. Flip from Figure 1 to Figure 9 and you can see why a history of chlorination belongs alongside the history of water metering.",
+    "aliases": [
+      "infrastructure history",
+      "Charles Wallace",
+      "Martin Tiernan",
+      "drinking water disinfection",
+      "water treatment"
+    ]
+  },
+  {
+    "url": "/san-francisco-chloramine-2004",
+    "title": "Why San Francisco Changed Its Disinfectant in 2004",
+    "description": "San Francisco’s $47 million chloramine conversion tells the story of maintaining a disinfectant residual in water mains.",
+    "headings": "Take a sample down the line Two things to watch A $47 million change The work in the street",
+    "body": "You can pull a sample at the treatment plant and still have a question about the water across town. How much disinfectant remains after the trip through storage and miles of main? That remaining amount is what water operators call a residual. San Francisco wanted to maintain an effective residual throughout its system. Its Public Utilities Commission explained the catch in a later public health report. Raising chlorine levels could also increase the amount of disinfection byproducts in the water. In 2004 the commission switched from free chlorine to chloramine for its distribution residual. Fifteen years later the agency put the cost of that conversion at about $47 million. That figure covers the conversion, so it tells us little about the annual chemical bill. Keep reading that report and you’ll find familiar work right alongside the chemistry. The commission describes flushing and disinfecting mains, cleaning reservoirs and checking residuals. That’s where the story comes back to the crews.",
+    "aliases": [
+      "infrastructure history",
+      "SFPUC",
+      "chloramine",
+      "drinking water disinfection",
+      "water treatment"
+    ]
+  },
+  {
+    "url": "/catskill-delaware-uv-water",
+    "title": "New York’s 11,760 Ultraviolet Lamps",
+    "description": "How the Catskill–Delaware UV facility added a barrier against Cryptosporidium and Giardia to New York City’s water supply.",
+    "headings": "A story that starts in Milwaukee What the light does When did the water start flowing? Count one unit first",
+    "body": "In 1993 an outbreak of cryptosporidiosis in Milwaukee put a tough little parasite on the minds of water officials across the country. Cryptosporidium resists chlorine disinfection. New York City’s account of its own ultraviolet project points back to that outbreak. New York studied how ultraviolet light affected Cryptosporidium and Giardia. Water carrying those organisms could pass through a UV unit and come out with the organisms still physically present. The important change was that enough UV exposure took away their ability to cause infection. Construction started in 2006. The facility began treating water in late 2012. When the city announced substantial completion in 2013, water had already been running through the project for months. Imagine keeping track of 210 lamps. That’s one unit. The city reported 56 units at the facility, bringing the total to 11,760 lamps. There’s a good question for a maintenance crew in that number. How do you keep records on all of them?",
+    "aliases": [
+      "infrastructure history",
+      "Catskill Delaware",
+      "UV lamps",
+      "drinking water disinfection",
+      "water treatment"
+    ]
   }
 ]

@@ -10986,5 +10986,77 @@
       "early main repairs",
       "water main repair"
     ]
+  },
+  {
+    "url": "/madison-electric-pipe-thawing-1899",
+    "title": "The Winter Madison Froze Five Feet Down",
+    "description": "An 1899 account records frozen water services, a four-inch main and the cost of early electrical thawing in Madison, Wisconsin.",
+    "headings": "One stubborn service A question for the university What did a thaw cost? Word traveled fast",
+    "body": "Madison thought its water pipes were deep enough to clear the frost. Then the winter of 1898–99 froze about 400 service lines and a four-inch main. One stubborn service held out through the plumbers’ attempts to get water moving. That service caught the attention of Professor Wood, who brought the problem to D. C. Jackson. A report on John B. Heim’s paper in Engineering News credits their work with developing an electrical way to thaw the line. The metal pipe itself could generate heat as current passed through it. Heim’s figures cover 101 Madison services at an average of $5.55 each. That’s a smaller group than the total that froze. Rockford, Illinois, reported about 100 services at $4.80 apiece. The account gives us no breakdown of labor or travel to explain the difference. At least 50 cities asked about the work. Decades later, inventors were still wrestling with a dangerous complication. Current could travel beyond the pipe and start a fire elsewhere in a building.",
+    "aliases": [
+      "infrastructure history",
+      "John B. Heim",
+      "Madison",
+      "frozen water main",
+      "pipe thawing",
+      "frozen pipes"
+    ]
+  },
+  {
+    "url": "/seagrave-lee-steam-hydrant-thawer",
+    "title": "William Lee’s Steam Thawer for a Gasoline Fire Engine",
+    "description": "How William E. Lee and the Seagrave Company proposed using engine exhaust heat to thaw frozen fire hydrants in 1914.",
+    "headings": "A second job for the boiler Where did the steam go? Read the solid lines The name on the patent",
+    "body": "William E. Lee of Columbus, Ohio, described a winter problem in his 1914 patent. Firefighters could reach a fire plug only to find it frozen. A horse-drawn steam pumper carried a ready source of heat. Crews could borrow steam from the boiler to thaw the plug. A gasoline engine could drive a pump without carrying a boiler. That left the crew with a new piece of equipment and an old problem on the street. Lee looked at the heat already going out the exhaust. In Figure 1 the truck fades into broken lines. The solid lines pick out Lee’s equipment. Inside the generator, a coil kept the water separate from the hot exhaust gases that supplied the heat. Lee assigned the design to the Seagrave Company of Columbus. The patent gives us a dated drawing of the proposal. A fire department purchase order or an equipment list would help establish which rigs actually carried it.",
+    "aliases": [
+      "infrastructure history",
+      "William E. Lee",
+      "Seagrave",
+      "steam thawer",
+      "pipe thawing",
+      "frozen pipes"
+    ]
+  },
+  {
+    "url": "/james-aubery-water-service-heater",
+    "title": "James Aubery and the Last Few Feet of a Water Service",
+    "description": "A 1915 patent by James M. Aubery put an electric heater at the exposed transition between buried water service pipe and a house.",
+    "headings": "Where the pipe comes up Two tubes in the drawing What happens when the heater quits? Before the next freeze",
+    "body": "Follow a service line from the street toward an old house. Most of the trip might be underground. James M. Aubery of Los Angeles was interested in the short stretch where the pipe came out of the ground and entered the building. One carried the water. The other held an electrical resistance element. Heat traveled through the casing into the adjacent pipe wall. Aubery wanted to keep moisture from the surrounding ground away from the electrical parts. Look at the end marked 11. The threaded plug carried the heater assembly. Aubery designed it so the working part could come out for attention while the outer casing stayed with the pipe. That’s a maintenance detail worth looking for on any equipment drawing. The 1915 patent discusses both thawing and preventing another freeze at an exposed spot. It’s a useful clue when reading a winter trouble report. Where did the service lose the protection of the soil?",
+    "aliases": [
+      "infrastructure history",
+      "James Aubery",
+      "service heater",
+      "pipe thawing",
+      "frozen pipes"
+    ]
+  },
+  {
+    "url": "/nordstrom-electric-pipe-thawer",
+    "title": "Johan Nordstrom’s Three-Panel Pipe Thawer",
+    "description": "A Finnish inventor’s hinged electric thawer addressed a practical problem with fitting one heater around several pipe diameters.",
+    "headings": "One tool, several diameters Read it like a folding rule Why carry a heater? A nine-year paper trail",
+    "body": "A rigid heater made to fit one size of pipe leaves a crew with a problem at the next building. Johan Alarik Nordstrom of Helsinki proposed a heater that could change shape. His drawing makes more sense if you start with the short view at the top. Each long metal plate carried a heating element. Flexible connections let the two outer sections change angle relative to the middle one. The assembly could fold farther around a small pipe or open wider around a larger one. The patent describes people resorting to a blowtorch when a water pipe froze. Fire danger was one reason for developing an enclosed electric heater. A patent’s safety claims alone can’t establish how a tool performed in the field. The record lists a Finnish filing in 1941, a U.S. application in 1948 and a U.S. patent in 1950. It names Nordstrom’s estate administrator and the Helsinki company Oy Ardo Ab. Those dates track the paperwork, leaving the first sale an open question.",
+    "aliases": [
+      "infrastructure history",
+      "Johan Nordstrom",
+      "Ardo",
+      "pipe thawing",
+      "frozen pipes"
+    ]
+  },
+  {
+    "url": "/douglas-hughes-pipe-thawing-trailer",
+    "title": "Douglas Hughes and the Warning on a Thawing Trailer",
+    "description": "Douglas B. Hughes’s 1982 pipe thawing patent explains why current outside a frozen water line could pose a fire hazard.",
+    "headings": "A long wait at the tap Where the heat showed up What the warning measured Back to Madison",
+    "body": "In 1982 Douglas B. Hughes of Rideau Ferry, Ontario, described a temptation familiar to anyone waiting on a machine. When the job seemed to be taking too long, operators wanted to turn up the power. Hughes explained why that could be dangerous. Electrical thawing depended on current heating a metal pipe. Other connected metal paths could carry current too. Hughes described grounding wires getting hot enough to ignite nearby material or melt and arc. The hazard could be out of sight of the operator. His proposed trailer carried a generator and transformer. A current sensor served a warning circuit. That distinction matters when you read the drawing. The machine could flag an electrical condition. It had no way to tell the operator exactly how much ice remained underground. The Madison report of 1899 counted restored services and dollars per thaw. Hughes’s patent gives us another question to ask about those old machines. What could the operator actually see from the street? Electrical thawing presents serious fire and shock hazards. Leave frozen service lines to the utility and qualified professionals.",
+    "aliases": [
+      "infrastructure history",
+      "Douglas Hughes",
+      "thawing trailer",
+      "pipe thawing",
+      "frozen pipes"
+    ]
   }
 ]

@@ -8778,5 +8778,81 @@
       "flotation",
       "uplift"
     ]
+  },
+  {
+    "url": "/cherrington-river-crossing-mud-return",
+    "title": "Where Did the Dirt Go Under the River?",
+    "description": "A 1978 Titan Contractors patent shows how Martin Cherrington brought cuttings back through the steel during a river crossing.",
+    "headings": "A lot more than twice the dirt A different route home Look for the seal Read the drawing from both banks",
+    "body": "Double the diameter of a round hole and the area goes up four times. Over the same distance, the crew has three additional pilot holes’ worth of ground to remove. Getting the cutter through is only part of the job. In a patent granted to Titan Contractors Corporation in May 1978, Martin Dee Cherrington drew a curved pilot string running under a river. A larger casing follows that path. Out front, a reamer cuts the bigger opening and drilling fluid picks up the loose material. Just behind the cutting area, a seal closes the gap between the casing and the newly cut wall. That directs the muddy mixture into the front of the casing. In one version a pipe turning around the pilot string drives both the reamer and a pump. The pump can send the mixture back through the drill string. Trace the casing toward the cutter with one finger. With the other, follow the cuttings away from it inside the steel. Those two paths explain why Cherrington put a pump all the way out at the working end.",
+    "aliases": [
+      "infrastructure history",
+      "Martin Cherrington",
+      "Titan Contractors",
+      "mud return",
+      "pipeline crossings",
+      "trenchless crossing"
+    ]
+  },
+  {
+    "url": "/gas-research-institute-guided-mole",
+    "title": "How a Guided Mole Changed Course Under a Highway",
+    "description": "Five Houston inventors put compressed air and an uneven cutting face to work in a 1989 Gas Research Institute patent.",
+    "headings": "Across the pavement Five names on the drawing board A hammer with a preference Why turn the rod?",
+    "body": "Picture the receiving pit on the far side of a highway. A small error in the first few feet of a bore can put the tool well off target by the time it gets there. A Houston team looked for a way to make a pneumatic boring tool turn underground. William J. McDonald, Gerard T. Pittard, William C. Maurer, Michael R. Wasson and William C. Herben shared the 1989 patent assigned to the Gas Research Institute. Their hollow drill rod served as an air supply line to the mole. Compressed air drove a hammer against an anvil. In one design the face bearing against the ground produced an uneven force. Keep that face pointed the same way through repeated impacts and the bias tends to bend the path. Imagine marking the high side of the tool with paint. As the rod rotates, that mark travels around the clock. The sideways push changes direction with it, tending to cancel out over a turn. In this design, rotation was how the team aimed for a straight run.",
+    "aliases": [
+      "infrastructure history",
+      "Gerard Pittard",
+      "William McDonald",
+      "William Maurer",
+      "Michael Wasson",
+      "William Herben",
+      "pipeline crossings",
+      "trenchless crossing"
+    ]
+  },
+  {
+    "url": "/julian-taylor-road-crossing-casing",
+    "title": "Julian Taylor and the Two Vents Beside the Road",
+    "description": "An Oklahoma inventor turned the space between a pipeline and its highway casing into a chamber crews could monitor.",
+    "headings": "Two pipes and a space A concern inside the casing What the vents did Which pressure was that?",
+    "body": "Start at the center of the round view. The carrier pipe transports the product. A larger pipe called a casing surrounds it beneath the road. The ring of space between the two walls is the annulus. Follow that space along the upper drawing and you reach a vent on each side. Julian S. Taylor of Oklahoma City wanted to limit oxidation on the outside of the carrier pipe. His June 1990 patent describes seals at the casing ends and a way to control the atmosphere around the enclosed length of pipe. Taylor put access and pressure relief valves on the vents. His proposal allowed a selected gas to be introduced into the annulus above atmospheric pressure. The crew could return later and check how much pressure remained. A gauge on Taylor’s access point would be reading the space around the carrier. The product inside could be at an entirely different pressure. The patent describes a particular sealed arrangement. A pair of vent pipes seen from the road gives you no way to confirm what equipment is below.",
+    "aliases": [
+      "infrastructure history",
+      "Julian Taylor",
+      "casing vent",
+      "pipeline crossings",
+      "trenchless crossing"
+    ]
+  },
+  {
+    "url": "/cherrington-railroad-crossing-hole-cleaner",
+    "title": "Cleaning the Bore Beneath a Railroad",
+    "description": "Martin Cherrington’s 1994 hole cleaner paired a reamer with a pump, screen and agitator for crossings under railroads, roads and rivers.",
+    "headings": "Traffic overhead Behind the reamer The screen creates another problem Sixteen years apart",
+    "body": "Martin D. Cherrington named railroads and highways among the obstacles that made open excavation disruptive. His 1994 patent for Cherrington Corporation shows the problem from below. The pilot bore already connects the two sides. The crew still has to enlarge it and clear a path for the line. In the design, the crew pulls a rotating reamer and a hole cleaner through the curved bore together. Turning the drill string also runs a positive displacement pump inside the cleaner. It sends fluid carrying the loosened material back to the surface through a line trailing the cleaner. A screen keeps large pieces out of the pump. Hold a kitchen strainer under running water and add wet leaves. Pretty soon the leaves cover the openings and the water backs up. Cherrington put a rotating agitator near the screen to keep material moving there. In the earlier Titan drawing, look for the seal around the advancing casing. Here, look for the screen at the pump intake. The two patents give you different places to start tracing what happens to the soil after the cutter breaks it loose.",
+    "aliases": [
+      "infrastructure history",
+      "Martin Cherrington",
+      "hole cleaner",
+      "railroad reaming",
+      "pipeline crossings",
+      "trenchless crossing"
+    ]
+  },
+  {
+    "url": "/arthur-kuckes-crossing-guidance",
+    "title": "Arthur Kuckes and the Crossing You Couldn’t Walk",
+    "description": "A 2004 Vector Magnetics patent used magnetic fields to help guide a horizontal drill beneath obstacles where access was limited.",
+    "headings": "The missing stretch Move the reference point Two directions Which way is down?",
+    "body": "A crew may have access to both sides of a railroad and still have no permission to walk the track to follow a drill head. A river presents much the same problem. Arthur F. Kuckes of Ithaca, New York, included both examples in his patent for Vector Magnetics. In the design patented in 2004, a coil of wire called a solenoid generates a magnetic field at a known location on the surface. A magnetometer near the drill bit measures the field underground. Look at how far apart those two pieces of equipment can be in the drawing. Kuckes described producing magnetic fields along two horizontal axes at right angles to each other. One arrangement turned the source between positions. Another used two coils. The measurements gave the crew two views of the same underground location. The instrument can change orientation as the drill assembly turns. Knowing its orientation relative to gravity helps put the field readings into a common frame of reference. That lets the crew relate the calculated position to the planned path even across a stretch they cannot walk.",
+    "aliases": [
+      "infrastructure history",
+      "Arthur Kuckes",
+      "Vector Magnetics",
+      "railroad guidance",
+      "pipeline crossings",
+      "trenchless crossing"
+    ]
   }
 ]

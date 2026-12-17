@@ -8616,5 +8616,81 @@
       "pigging",
       "T D Williamson"
     ]
+  },
+  {
+    "url": "/ripley-mcdonough-pipeline-dam",
+    "title": "A Dam Around a Buried Pipeline",
+    "description": "James Ripley and Robert McDonough designed a trench dam to keep groundwater from washing fill downhill along a pipeline.",
+    "headings": "Follow the ditch A hole in the dam Closing the gap Two different water problems",
+    "body": "Cut a trench down a hill through tight soil and put loose granular material back around the pipe. Where would you expect groundwater to go? If the new fill lets water through more readily than the ground beside it, the whole trench can act like a drain. Moving water can carry some of that fill away. In 1989, New Hampshire inventors James A. Ripley and Robert E. McDonough patented a sheet that stood across the trench and supported the pipe. The tricky part is right in the middle of the drawing. The pipe has to pass through the barrier, leaving a potential path for water along its outside surface. Follow the collar out from the sheet. A flexible sleeve fits around the pipe and a clamp seals the connection. The inventors wanted to interrupt that downhill path and keep the surrounding material in place. A pump can keep an excavation workable during construction. Ripley and McDonough were thinking about what happens when the pumps are gone and groundwater returns. Their drawing gives you a reason to look beyond the pipe joints when you see settlement on a slope.",
+    "aliases": [
+      "infrastructure history",
+      "James Ripley",
+      "Robert McDonough",
+      "trench dam",
+      "pipe laying",
+      "pipe bedding",
+      "trench drainage"
+    ]
+  },
+  {
+    "url": "/william-crook-bedding-spreader",
+    "title": "William Crook and the Pipe Bedding Spreader",
+    "description": "A 1995 Arizona invention combined screening, spreading and depth control for pipe bedding in a ditch.",
+    "headings": "Before the first joint Two ways out Watch the back edge Thickness and elevation",
+    "body": "Look at a load of material beside a ditch. You can have plenty to cover the bottom and still have a problem with the size of the pieces in it. Now picture trying to sort that material and lay an even strip of it in one pass. William A. Crook of Circle City, Arizona, filed his answer in 1994. His patent, granted the following year, shows a spreader with a screened opening. Material small enough to pass drops through. The machine directs the larger pieces ahead of it. If you were watching from the bank, that growing pile out front would tell half the story. The other half is the strip left behind. Side plates limit how far the material spreads across the ditch. An adjustable skid plate at the rear controls the thickness of the layer. Each part answers a different question about the finished bed. Draw a dip in the trench bottom and lay an equal thickness of bedding all the way across it. The dip is still there. That is why a crew laying gravity sewer also cares about the elevation of the invert, the inside bottom of the pipe.",
+    "aliases": [
+      "infrastructure history",
+      "William Crook",
+      "bedding spreader",
+      "pipe laying",
+      "pipe bedding",
+      "trench drainage"
+    ]
+  },
+  {
+    "url": "/william-strobel-pipe-grade-support",
+    "title": "William Strobel’s Reusable Pipe Support",
+    "description": "A New York inventor paired a stake with a sliding lock to hold different pipe diameters at grade.",
+    "headings": "A small amount of fall The stake and the shelf One bar for several sizes Who sets the grade?",
+    "body": "For an example, take a gravity line designed to drop half a percent. Over ten horizontal feet that works out to six tenths of an inch. It gives you an idea how much a small movement can matter while a crew is getting pipe into position. William R. Strobel of Mount Morris, New York, filed for a patent in 1996 on a reusable device for laying pipe. In the drawing one shaft extends into the ground. Beside it sits a second shaft with a short foot that carries the pipe. Now look above the pipe. An angled bar slides down the support shaft until it touches the outside of the barrel. A larger pipe meets the bar sooner. Strobel used that changing point of contact to make a self-locking holder that could accommodate different diameters. The 1999 patent describes holding a run at a substantially constant grade. The crew still needs a reference for that slope. A target can tell you the pipe moved. Strobel was working on keeping it from moving in the first place.",
+    "aliases": [
+      "infrastructure history",
+      "William Strobel",
+      "sewer grade",
+      "pipe laying",
+      "pipe bedding",
+      "trench drainage"
+    ]
+  },
+  {
+    "url": "/klaymar-pipeline-support-benches",
+    "title": "The Pipeline Support Designed to Give Way",
+    "description": "Edward Klaymar’s 2002 patent for KNI Incorporated proposed temporary benches that would transfer the pipe load to the fill.",
+    "headings": "A gap you cannot see later Room underneath A planned handoff Read the drawing twice",
+    "body": "Lay a long straightedge across three blocks and lower the middle block just a little. You still see three blocks. Only two are carrying the straightedge. Edward J. Klaymar used a similar problem to explain uneven loading under a pipeline in a patent granted to KNI Incorporated in 2002. Spaced benches hold the pipe above the bottom of the excavation, leaving room to place padding under the barrel. Once that material is there, the question changes. How much weight stays concentrated on those individual benches? Klaymar proposed benches that would give way at a selected load. His patent describes reaching that load during backfill or as the line fills with water for a hydrostatic test. As the benches yield, the pipe bears on the material beneath it and compacts it. On the first pass, pick out the part supporting the pipe during placement. On the second, picture the finished installation with the surrounding fill carrying the load. The timing depends on the bench design and the actual loads. An ordinary block offers no such controlled transition.",
+    "aliases": [
+      "infrastructure history",
+      "Edward Klaymar",
+      "KNI Incorporated",
+      "pipe laying",
+      "pipe bedding",
+      "trench drainage"
+    ]
+  },
+  {
+    "url": "/donald-coffey-drainage-diverter",
+    "title": "Donald Coffey and the Water That Missed the Drain",
+    "description": "Donald Coffey designed supports that guided water from the surrounding trench into a perforated drainpipe.",
+    "headings": "Take the easy route A stop along the way Why the recess matters Compare two trench dams",
+    "body": "A perforated pipe gives groundwater a place to enter. The open spaces between stones around the pipe give that same water another route downhill. On a drawing both paths may look like one neat line. Down in the trench they are separate channels. Donald Edward Coffey of Littleton, Colorado, proposed putting barriers at intervals across the drainage trench. His 2004 patent shows each barrier reaching across the width of the excavation and down to at least the trench bottom. A recess at the top cradles the pipe. Trace the path of a drop moving downhill through the stone. At the barrier its direct route through the stone ends. As water collects, the perforations give it a way into the pipe so it can continue toward the outlet. The shape of the support puts the drain right at that crossing. Ripley and McDonough wanted to protect fill from washout around a pipeline. Coffey wanted water to enter a drain. Put the two patent sheets side by side and look for the openings in the pipe wall. That detail explains where each designer wanted the water to go.",
+    "aliases": [
+      "infrastructure history",
+      "Donald Coffey",
+      "perforated drain",
+      "pipe laying",
+      "pipe bedding",
+      "trench drainage"
+    ]
   }
 ]

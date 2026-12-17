@@ -9787,5 +9787,85 @@
       "repair clamp",
       "emergency water main repairs"
     ]
+  },
+  {
+    "url": "/mueller-corporation-stop-turning-clearance",
+    "title": "How Mueller Made Room for a Larger Corporation Stop",
+    "description": "Four Decatur inventors found a way to give a corp stop a larger water passage while keeping the valve within the swing of an existing tapping machine.",
+    "headings": "Start at the main The corner that swings wide Four names from Decatur Where the washer earned its keep",
+    "body": "Follow a water service back toward the street. Where the small line takes water off the main, you’ll often find a valve called a corporation stop. Ask for a corp stop at the supply house and you’re talking about that same valve. The curb stop is farther along the service. Picture spinning a socket with a handle sticking out the side. The socket fits a tight space. The handle needs room to sweep a circle. Mueller’s engineers faced a similar clearance problem inside a tapping machine when a larger passage through the valve called for a bigger stopper. Joseph L. Daghe, Ben G. Finley, Amos D. Parks and Wilbur R. Leopold Jr. assigned their design to Mueller Co. The patent issued November 12, 1968. Look for the boss, the raised part of the body that houses the stopper. A washer formed an extension of that housing along the stopper’s axis. That let the designers shorten the boss and reduce its sweep. The payoff was a larger through-bore within the turning clearance of a machine already in service.",
+    "aliases": [
+      "infrastructure history",
+      "Joseph Daghe",
+      "Ben Finley",
+      "Amos Parks",
+      "Wilbur Leopold",
+      "corp stops",
+      "corp stop",
+      "corporation stops",
+      "corporation cock"
+    ]
+  },
+  {
+    "url": "/powerseal-powers-integral-corporation-stop",
+    "title": "PowerSeal’s Corporation Stop and Saddle in One Body",
+    "description": "Patrick Powers put the corporation stop housing directly on the service saddle in a 2021 water main tapping patent.",
+    "headings": "Lay the pieces on a tailgate One connection disappears Follow the drill path What still has to seal?",
+    "body": "Set a threaded service saddle beside a separate corp stop. Point to the saddle outlet, then to the inlet threads on the stop. Once those pieces go together, the joint between them is easy to overlook. Patrick F. Powers of Wichita Falls, Texas, drew a different arrangement. In his 2021 patent for PowerSeal Pipeline Products Corporation, the saddle and corporation stop body form one piece. The base of the valve rises right out of the saddle over the opening in the main. Open the patent to Figure 3. Look down from the connector end through the valve cavity toward the saddle. The same passage that carries water out to the customer also has to accommodate the drilling tool during the tap. Making those bodies integral removes the separate threaded joint between them. You can still point to the seal against the main, the valve closure and the outlet connection. Counting those interfaces is a useful way to compare two fittings that look much the same from above.",
+    "aliases": [
+      "infrastructure history",
+      "Patrick Powers",
+      "PowerSeal",
+      "corp stops",
+      "corp stop",
+      "corporation stops",
+      "corporation cock"
+    ]
+  },
+  {
+    "url": "/amt-water-corporation-stop-replacement",
+    "title": "Replacing a Corporation Stop at the Main",
+    "description": "Douglas Buttz designed a housing with separate workspaces for exchanging a corporation stop on an existing water main.",
+    "headings": "Which valve is leaking? The moment between valves A housing with two workspaces What to look for in the drawings",
+    "body": "A curb stop can shut off water going toward a building. If the leak is back at the corporation stop, the main can still feed it. Trace the service from the building to the main in the drawing and you’ll see why that matters. Think about the instant after the old corp stop clears the opening and before the replacement takes its place. For that interval neither valve can hold back water from the main. Something else has to contain it. Douglas G. Buttz of Arcadia, Indiana, addressed that problem in a patent issued to AMT Water Group in November 2024. His drawings divide a housing into upper and lower workspaces. Separate movable barriers control access through openings in the sides. Follow the housing instead of the wrench. Which part separates the worker from the water at each stage? That’s the question behind a replacement under pressure. The condition of the main and the connection still determine whether a proposed exchange is feasible.",
+    "aliases": [
+      "infrastructure history",
+      "Douglas Buttz",
+      "AMT Water",
+      "corp stops",
+      "corp stop",
+      "corporation stops",
+      "corporation cock"
+    ]
+  },
+  {
+    "url": "/arthur-radichio-pipe-freezing-cradle",
+    "title": "Arthur Radichio and the Ice Outside the Pipe",
+    "description": "A 1982 pipe freezer used an external ice jacket to help form a temporary plug inside a water line.",
+    "headings": "When the valve is the repair A gap under the pipe An ice jacket on the outside What the eye can’t see",
+    "body": "Suppose the valve you want to replace is the only convenient shutoff on a line. One way specialists have approached that problem is to freeze a short section of standing water into a temporary plug. The trick is getting heat out of the water through the pipe wall. Arthur Radichio of Hempstead, New York, patented a pipe freezer in 1982. Look at the curved cradle in his drawing. The pipe sits a little way off the cold inner surface. That gap was deliberate. Radichio described filling the space with water. As it froze, the ice made a thermal connection between the cradle and the pipe. He also described a bag of freezable gel that could conform to the pipe. The refrigeration system could then draw heat through that contact layer and the pipe wall to freeze the water inside. An icy jacket tells you the outside got cold. It can’t establish that a plug spans the bore or holds the pressure difference. Moving water brings in heat, and temporary isolation requires independent verification before the line is opened.",
+    "aliases": [
+      "infrastructure history",
+      "Arthur Radichio",
+      "ice jacket",
+      "pipe freezing",
+      "freeze plug",
+      "temporary isolation"
+    ]
+  },
+  {
+    "url": "/radichio-pipe-freezer-defrost",
+    "title": "How a Pipe Freezer Lets Go",
+    "description": "Arthur Radichio returned to pipe freezing in 2004 with a defrost cycle for releasing the equipment after a repair.",
+    "headings": "The last piece on the job Twenty-two years later Read Figures 1 and 2 together Two things thaw on different schedules",
+    "body": "The repair is complete. The freeze head is still bonded to the pipe by ice. Pulling on the equipment puts the head and its connections at risk. The same close contact that helped pull heat out of the line now makes the equipment hard to recover. Arthur Radichio’s 1982 patent described an ice jacket around a pipe. In April 2004 he received another U.S. patent that addressed releasing the freezer after the work was done. Start at the compressor on the first sheet. In this version Radichio included a line that could carry hot refrigerant gas to the cold side of the system during defrost. Compare the path on the second sheet. Heat from the compressor could help loosen the bond at the heads. The contact surface outside the pipe and the plug inside it occupy different places. A head coming loose tells the crew about that surface. It doesn’t establish how much ice remains inside or whether the line is ready for service.",
+    "aliases": [
+      "infrastructure history",
+      "Arthur Radichio",
+      "defrost cycle",
+      "pipe freezing",
+      "freeze plug",
+      "temporary isolation"
+    ]
   }
 ]

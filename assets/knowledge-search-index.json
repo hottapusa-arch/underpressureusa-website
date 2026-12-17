@@ -10471,5 +10471,83 @@
       "sewer cleaning",
       "drain cleaning"
     ]
+  },
+  {
+    "url": "/godwin-shepard-automatic-pump-priming",
+    "title": "John Shepard and the Air Inside a Godwin Pump",
+    "description": "A 2001 Godwin patent put two valves on a common float shaft to handle priming and keep liquid out of the air ejector.",
+    "headings": "The first load is air A second path out When the liquid catches up Why the return trip matters",
+    "body": "Picture a portable pump on the street with its suction line down in a wet well. The hose can be full of air even with the end underwater. A centrifugal impeller spinning in air has a hard time creating enough pressure difference to lift the sewage to the pump. John P. C. Shepard of Gloucestershire described a solution in a U.S. patent issued to Godwin Pumps Limited in June 2001. Compressed air passing through a venturi in the ejector drew air out of a chamber connected to the pump inlet. As pressure in the suction line fell, atmospheric pressure on the wet well surface pushed liquid up the hose. Follow the float stem in the drawing. Shepard mounted two valve elements on that shaft. One controlled the connection between chamber and ejector. The other controlled a vent to atmosphere. The rising float kept pumped liquid out of the ejector. The arrangement could remove air again if the pump lost prime. On a bypass, a running engine and a moving column of wastewater are two different things to verify.",
+    "aliases": [
+      "infrastructure history",
+      "John Shepard",
+      "Godwin",
+      "automatic priming",
+      "sewer bypass pumping",
+      "temporary pumps"
+    ]
+  },
+  {
+    "url": "/patrik-andersson-sewage-pump-rags",
+    "title": "Patrik Andersson and the Rag on the Impeller",
+    "description": "An ITT patent from 2004 paired swept vanes with a scraper and relief grooves to move stringy material off a sewage pump impeller.",
+    "headings": "A different kind of obstruction A Swedish inventor’s answer Watch one vane go by A question for the bypass supplier",
+    "body": "A round object that fits through a passage may travel right through it. A rag can fold over the leading edge of a vane and hang there with material trailing down both sides. The next piece of debris now has something to catch on. Patrik Andersson of Skogås, Sweden, received a U.S. patent assigned to ITT Manufacturing Enterprises in October 2004. The impeller vanes curved backward. Inside the surrounding housing, Andersson provided relief grooves and a stationary scraper. In the patent drawing, follow the leading edge marked 6 past the scraper marked 10. The two formed a narrow slot as the vane passed. The scraper directed material caught on the edge toward a groove marked 8. That gave the material somewhere to go as it came off the vane. When somebody quotes a solids passage size, ask what the pump has to do with wipes and rags, too. A dimension tells you about clearance. The shape of the vane and the surfaces beside it help explain what happens to flexible debris.",
+    "aliases": [
+      "infrastructure history",
+      "Patrik Andersson",
+      "ITT",
+      "ragging",
+      "sewer bypass pumping",
+      "temporary pumps"
+    ]
+  },
+  {
+    "url": "/gorman-rupp-cutwater-impeller-clearance",
+    "title": "The Gap Gorman-Rupp Engineers Made Bigger",
+    "description": "Three Ohio inventors studied the space between the impeller and the cutwater in a self-priming centrifugal pump.",
+    "headings": "A noise that repeats Find the cutwater The Ohio team Two clearances in one drawing",
+    "body": "Every time an impeller vane goes past the same fixed edge in a pump casing, the flow at that edge changes. With a whole row of vanes going around, those changes repeat many times a second. That’s one place a designer can look when trying to quiet a pump. The volute is the curved passage that collects liquid leaving the impeller. The cutwater is the projecting edge near the discharge where that passage comes around toward itself. The tips of the spinning vanes pass close by it. Thomas Scott, Michael Keith and Donald Racer shared a 2013 patent assigned to The Gorman-Rupp Co. of Mansfield. They described increasing the distance from the impeller’s outside diameter to the cutwater. The team reported lower noise and improved efficiency in its design while retaining self-priming capability. Look at the wear plate facing the impeller. The space at that face is a different measurement from the gap out at the cutwater. The patent describes a design choice. Service clearances come from the manufacturer’s instructions for the specific pump.",
+    "aliases": [
+      "infrastructure history",
+      "Thomas Scott",
+      "Michael Keith",
+      "Donald Racer",
+      "Gorman-Rupp",
+      "sewer bypass pumping",
+      "temporary pumps"
+    ]
+  },
+  {
+    "url": "/albany-county-godwin-sewer-bypass",
+    "title": "How Albany County Kept Two Plants Running During a UV Upgrade",
+    "description": "In 2014, BCI Construction and Xylem combined Godwin pumps at two wastewater plants with different space and flow demands.",
+    "headings": "A treatment project becomes a pumping job Who had to make it fit? The two plants had different lineups Three weeks and eight weeks",
+    "body": "Albany County, New York, was replacing chlorine disinfection tanks with ultraviolet treatment in the summer of 2014. Wastewater kept arriving. Xylem’s project account gives an 88 million gallon per day bypass requirement for the project across the North and South plants. Mark Bacon managed the temporary pumping work for BCI Construction. Xylem engineers Seth Morris and Darrin Ruiz helped develop the layout. Morris described putting equipment inside below-grade tanks so the contractor could keep roads open and construction moving. Each phase used three Godwin CD400M Dri-Prime pumps. At North, the team also used three Heidra 750AX axial-flow pumps. South used two of those units. Level sensors let the controls adjust pumping as the effluent level changed. Xylem reports three weeks of bypass operation at North and eight at South. Those durations matter to a rental and maintenance plan. A list of pumps alone misses how long the temporary equipment had to do the plant’s everyday work.",
+    "aliases": [
+      "infrastructure history",
+      "Albany County",
+      "Mark Bacon",
+      "Seth Morris",
+      "Darrin Ruiz",
+      "sewer bypass pumping",
+      "temporary pumps"
+    ]
+  },
+  {
+    "url": "/onondaga-west-side-sewer-bypass",
+    "title": "The 11 Million Gallon Gap at Onondaga’s West Side Pump Station",
+    "description": "A 2018 New York bypass paired Flygt submersibles with Godwin diesel pumps and remote monitoring to handle a 30 MGD peak requirement.",
+    "headings": "Three numbers for the same station The missing capacity Where the pumps went March through September",
+    "body": "Onondaga County’s West Side station served communities west of Syracuse. Xylem reported a typical intake of about 8 million gallons per day. The temporary system needed to handle a peak rate of 30 million gallons per day during upgrades. The original plan counted on the station’s own pumps. Xylem’s review put their capacity under the proposed conditions at 19 MGD. Subtract that from the peak requirement and the gap is 11 MGD. That shortfall alone was larger than the station’s typical daily flow rate. C.O. Falter Construction and Xylem used two Flygt N 3312 submersibles connected to existing piping. One Godwin CD300M sat at grade away from construction. Two more diesel units stood by as backups. Counting all five as running pumps would give the wrong picture. The temporary system ran around the clock from March through September 2018. A remote panel collected level and drive data. Xylem credits that visibility with helping the team follow changes in flow as the student population at nearby Syracuse University shifted.",
+    "aliases": [
+      "infrastructure history",
+      "Onondaga",
+      "West Side",
+      "Flygt",
+      "Godwin",
+      "sewer bypass pumping",
+      "temporary pumps"
+    ]
   }
 ]

@@ -11140,5 +11140,49 @@
       "hydrant flow testing",
       "fire flow"
     ]
+  },
+  {
+    "url": "/awwa-c530-pilot-valves-2026",
+    "title": "AWWA Seeks Comment on Pilot Filtration and Valve Installation",
+    "description": "The proposed C530 revision addresses pilot filtration, valve position and pressure relief. Written comments are due February 1, 2027.",
+    "headings": "Three details in a control valve vault The small line on a big valve What a reviewer can check How to weigh in Source Related reading",
+    "body": " Three details in a control valve vault  The American Water Works Association is asking for public comments on changes to C530, its standard for pilot-operated control valves. The December 18 notice identifies three items that crews encounter when a valve goes into a vault and when somebody has to come back to service it.  The proposed revision would recommend filtration for the control pilot system in Section 7.1.4. It would also clarify installation position in Section 7.1.5 and pressure relief design in Section 7.4.1. AWWA has opened the proposal for review. The published notice summarizes the changes and leaves the detailed wording to the review copy.   Feb 1  2027 comment deadline   The small line on a big valve  Look at a pilot-operated pressure reducing valve and follow the tubing around the main casting. On a typical diaphragm design, the pilot controls pressure in a chamber that helps position the main valve. A restriction in a small passage can change the way the larger valve responds.  That makes filtration a maintenance question as well as a purchasing question. Picture a submittal drawing that shows the filter clearly in plan view. Now add the vault wall, the bypass and the access hatch. Does the person responsible for servicing that filter have room to reach it?  What a reviewer can check  The installation position item gives designers a reason to compare the orientation shown on a project drawing with the manufacturer’s installation requirements. A separate question for the pressure relief review is which design conditions the project engineer considered. The notice alone doesn’t give enough detail to prescribe a mounting position or a relief setting.  How to weigh in  AWWA says the review copy is available through ETSsupport@awwa.org during the comment period. Written comments should identify the section, explain the concern and suggest replacement wording where appropriate. The association lists the submission contact in its notice. The deadline is February 1, 2027.   Source  AWWA public review notice for C530  Related reading    Pressure-Reducing Valves    How UL and AWWA Got Their Start    ",
+    "aliases": [
+      "industry news",
+      "Industry News / Standards"
+    ]
+  },
+  {
+    "url": "/nyc-catch-basin-upgrades-december-2026",
+    "title": "New York City Reports 2,366 Catch Basin Upgrades This Year",
+    "description": "City testimony puts the work in the context of a $108 million initiative covering more than 6,700 storm drains.",
+    "headings": "Where runoff meets the sewer Two reasons water can stay in the street What the numbers cover Beyond the curb Source Related reading",
+    "body": " Where runoff meets the sewer  New York City had modernized 2,366 catch basins this year by the time Department of Environmental Protection Commissioner Lisa Garcia spoke to a City Council committee on December 10. Garcia described a $108 million initiative covering more than 6,700 basins across the city.  The city wants the upgraded inlets to admit more water while keeping litter out. Those goals meet at the curb, where a pile of wet leaves can change the path of water in a single storm.   2,366  basins upgraded this year through the Dec. 10 report   Two reasons water can stay in the street  Picture water moving down a gutter and passing straight across a grate covered in leaves. The sewer below could have room to spare. The bottleneck is the opening between the pavement and the pipe.  Now picture a clear grate with water rising through it. During heavy rainfall the downstream system can fill and the water level in connected structures can rise. In that case, adding another opening into the same full system may do little to lower the water in the street.  That distinction is useful when documenting a flooding complaint. A photograph showing the direction water was moving at the inlet, taken from a safe location, can tell the investigator something a photograph of the puddle afterward cannot.  What the numbers cover  Garcia put the city’s sewer network at 7,000 miles. She described nearly $1 billion per year in planned drainage investments over ten years, including both sewers and catch basins. The basin initiative is one piece of that broader work. Dividing its full budget by the count completed this year would give a misleading cost per basin.  Beyond the curb  The commissioner also reported that four newly opened school playgrounds together manage nearly two million gallons of stormwater annually. That’s a yearly volume. How much runoff those sites can keep out of a sewer during the busiest minutes of a particular storm is a separate engineering question.   Source  NYC DEP commissioner’s December 10 testimony  Related reading    What Is a Stormwater Catch Basin?    What Is the Hydraulic Grade Line in Storm Drainage?    ",
+    "aliases": [
+      "industry news",
+      "Industry News / Stormwater"
+    ]
+  },
+  {
+    "url": "/nc-lead-service-funding-december-2026",
+    "title": "North Carolina Utilities Request $10.5 Million for Lead Service Work",
+    "description": "Nine applications split between locating service line materials and replacing known lead lines, according to a December state staff report.",
+    "headings": "What the applications tell us Where the money was requested Why a record can stop short of the house The next document to look for Source Related reading",
+    "body": " What the applications tell us  North Carolina’s Division of Water Infrastructure counted nine applications requesting $10,497,910 in lead service line funding for the State Water Infrastructure Authority’s December 9 meeting. Five requests were for inventory work alone. Four were for replacing known lead lines.  The figures come from the preliminary staff report for Agenda Item E. Staff proposed funding all nine applications. The totals here describe the requests received August 4 through November 2. Final awards and construction contracts require separate records.   $3.87M  requested for inventory work alone   Where the money was requested  The four replacement applications accounted for $6,631,200. The five inventory applications totaled $3,866,710, or about 37 cents of every dollar requested. The state also offered a category for finding and replacing lines in areas suspected of having lead. No applications in this group fell into that category.  Counting applications alone gives a different impression of the workload. Inventory projects were the majority by count. Known replacements made up nearly two thirds of the dollars. Neither measure tells us how many properties will need a crew.  Why a record can stop short of the house  Imagine opening a service card that says copper from the main to the meter. The next question is what runs from the meter to the building. An entry documenting a replacement on one side leaves the other side unresolved unless the record covers both.  That’s the practical value of inventory work. Before a utility can group confirmed replacements into a contract, it needs a reliable account of which segments have been identified and where verification is still needed. A material entry without a location can leave the next crew asking the same question.  The next document to look for  The preliminary scenario breaks financing into principal forgiveness and repayable loans. A dollar requested under the program can carry a repayment obligation. For a local project, check the authority’s final funding decision and the utility’s bid documents before treating a request as a grant or a scheduled excavation.   Source  NC Division of Water Infrastructure staff report, Item E, Tables 2 and 3 (PDF)  Related reading    Lead Service Lines    Joseph Nippes and the Spool for an Old Lead Service    ",
+    "aliases": [
+      "industry news",
+      "Industry News / North Carolina"
+    ]
+  },
+  {
+    "url": "/industry-news",
+    "title": "Industry News",
+    "description": "Water and sewer projects, funding requests and proposed standards, with a look at what they mean for crews in the field.",
+    "headings": "AWWA Seeks Comment on Pilot Filtration and Valve Installation New York City Reports 2,366 Catch Basin Upgrades This Year North Carolina Utilities Request $10.5 Million for Lead Service Work",
+    "body": "  Standards · Dec 18, 2026  AWWA Seeks Comment on Pilot Filtration and Valve Installation  The proposed C530 revision addresses pilot filtration, valve position and pressure relief. Written comments are due February 1, 2027.  Read story →    Stormwater · Dec 18, 2026  New York City Reports 2,366 Catch Basin Upgrades This Year  City testimony puts the work in the context of a $108 million initiative covering more than 6,700 storm drains.  Read story →    North Carolina · Dec 18, 2026  North Carolina Utilities Request $10.5 Million for Lead Service Work  Nine applications split between locating service line materials and replacing known lead lines, according to a December state staff report.  Read story →  ",
+    "aliases": [
+      "industry news",
+      "Under Pressure USA"
+    ]
   }
 ]

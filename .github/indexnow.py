@@ -42,6 +42,19 @@ def changes(base):
     return urls
 
 
+def restore_email_markup(data):
+    """Reverse only Cloudflare's email protection when comparing the live body."""
+    def address(match):
+        raw = bytes.fromhex(match[1].decode())
+        return bytes(byte ^ raw[0] for byte in raw[1:])
+
+    data = re.sub(rb'/cdn-cgi/l/email-protection#([a-fA-F0-9]+)',
+                  lambda m: b'mailto:' + address(m), data)
+    data = re.sub(rb'<(?:span|a href="/cdn-cgi/l/email-protection") class="__cf_email__" '
+                  rb'data-cfemail="([a-fA-F0-9]+)">[^<]*</(?:span|a)>', address, data)
+    return re.sub(rb'<script[^>]*src="/cdn-cgi/scripts/[a-f0-9]+/cloudflare-static/email-decode.min.js"></script>', b'', data)
+
+
 def ready(item):
     url, path = item
     result = subprocess.run(['curl', '-sS', '--max-time', '20', '-w', '%{http_code}', url],
@@ -56,7 +69,7 @@ def ready(item):
     if path == KEY + '.txt':
         return data.strip() == KEY.encode()
     # Hosting may inject metadata into the HTML head.
-    return (b'<body' in data and data.split(b'<body', 1)[1] ==
+    return (b'<body' in data and restore_email_markup(data).split(b'<body', 1)[1] ==
             Path(path).read_bytes().split(b'<body', 1)[1])
 
 

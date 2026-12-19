@@ -17,7 +17,8 @@
     const words = normalize(query.value).split(' ');
     let count = 0;
     for (const {card, text} of cards) {
-      card.hidden = !!(topic.value && topic.value !== card.dataset.group) ||
+      card.hidden = !!(topic.value && topic.value !== card.dataset.group &&
+        !(topic.value === 'tools-equipment-history' && card.dataset.tools === 'yes')) ||
         !words.every(word => text.includes(word));
       if (!card.hidden) count++;
     }

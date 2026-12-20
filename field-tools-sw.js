@@ -1,7 +1,7 @@
 'use strict';
 
 const CACHE_PREFIX = 'upusa-field-tools-';
-const CACHE_NAME = CACHE_PREFIX + 'v31';
+const CACHE_NAME = CACHE_PREFIX + 'v32';
 const pages = new Set([
   '/field-tools',
   '/product-documents',
@@ -18,6 +18,7 @@ const pages = new Set([
   '/water-loss-calculator',
   '/non-revenue-water-calculator',
   '/tank-volume-calculator',
+  '/open-channel-flow-calculator',
   '/field-conversions',
   '/pump-horsepower-calculator',
 ]);
@@ -27,7 +28,7 @@ const assets = new Set([
   '/assets/field-tool-share.css',
   '/assets/field-tool-share.js',
   '/assets/field-tools-app.js',
-  '/assets/vendor/exifr-lite.js',
+  '/vendor/exifr-lite.js',
   '/assets/job-photos.js',
   '/assets/cast-iron-od.js',
   '/assets/water-loss.js',
@@ -58,7 +59,11 @@ const assets = new Set([
   '/assets/pipe-id-and-barrel-od.js',
   '/assets/head-loss-and-end-pressure.js',
   '/assets/hydrotest-make-up-water.js',
-  '/assets/tank-volume.js?v=2',
+  '/assets/tank-volume.js?v=3',
+  '/assets/open-channel.js?v=1',
+  '/assets/field-stopwatch.js',
+  '/assets/calculator-result-share.js?v=flow-test-1',
+  '/assets/field-tools-jobs.js?v=flow-test-1',
   '/assets/calculator-result-share.js?v=tank-volume-2',
   '/assets/field-tools-jobs.js?v=tank-volume-2',
   '/assets/calculator-result-share.js?v=conversions-pump-1',

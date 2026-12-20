@@ -24,6 +24,7 @@
     hydrotest: 'Hydrotest',
     fieldConversions: 'Field Conversions',
     pumpHorsepower: 'Pump Horsepower',
+    openChannel: 'Open Channel Flow',
     tankVolume: 'Tank Volume',
     nonRevenueWater: 'Non-Revenue Water',
     waterLoss: 'Water Loss',

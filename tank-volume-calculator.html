@@ -55,13 +55,19 @@ body.cutter-page{margin:0;background:#0a1016;color:#f1f5fa;font-family:Inter,sys
 .tank-water{position:absolute;inset:auto 0 0;height:var(--fill,55%);background:#164775;border-top:2px solid #8dceff}
 .tank-cutaway span{position:absolute;left:.5rem;top:.4rem;padding:.12rem .35rem;background:#09111b;color:#f1f5fa;border-radius:.2rem;font-size:.78rem}
 .tank-cutaway i{position:absolute;bottom:0;right:15%;height:var(--fill,55%);border-left:2px dashed #f1f5fa}
+[hidden]{display:none!important}
+.cutter-page select{max-width:100%}
+.cutter-inputs>div{min-width:0}
+[data-clock]{margin-top:.45rem;font-size:.87rem!important}
+@media(prefers-reduced-motion:no-preference){.tank-water{transition:height .8s ease}}
 </style>
+<script defer src="/assets/field-stopwatch.js"></script>
 
-<script src="/assets/tank-volume.js?v=2" defer></script>
+<script src="/assets/tank-volume.js?v=3" defer></script>
 <link rel="stylesheet" href="/assets/calculator-result-share.css">
-<script src="/assets/calculator-result-share.js?v=tank-volume-2" defer></script>
+<script src="/assets/calculator-result-share.js?v=flow-test-1" defer></script>
 <link rel="stylesheet" href="/assets/field-tools-jobs.css?v=20261207-web">
-<script src="/assets/field-tools-jobs.js?v=tank-volume-2" defer></script>
+<script src="/assets/field-tools-jobs.js?v=flow-test-1" defer></script>
 <link rel="canonical" href="https://underpressureusa.us/tank-volume-calculator">
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-RQNLJW3FHK"></script>
 <script>
@@ -79,7 +85,7 @@ gtag('config', 'G-RQNLJW3FHK');
 <main>
   <header class="cutter-intro">
     <h1>Tank Volume &amp; Wet Well Drawdown</h1>
-    <p>Calculate water in a rectangular or vertical round tank, then compare two levels to see how much was added or drawn down.</p>
+    <p>Calculate tank volume or estimate pump discharge from drawdown and a measured inflow or timed refill.</p>
     <p><a href="/field-tools">← All Field Tools</a></p>
   </header>
   <div class="cutter-panels">
@@ -103,13 +109,21 @@ gtag('config', 'G-RQNLJW3FHK');
           <div><label for="tank-start">Starting water depth <span data-tank-unit>(ft)</span></label><input id="tank-start" type="number" min="0" step="any" inputmode="decimal" required></div>
           <div><label for="tank-end">Ending water depth (optional) <span data-tank-unit>(ft)</span></label><input id="tank-end" type="number" min="0" step="any" inputmode="decimal"></div>
         </div>
-        <p class="cutter-muted">Leave ending depth blank for a single reading. Measure both depths from the same point.</p>
+        <p class="cutter-muted">Leave ending depth blank for a single reading. Stop each timer before editing other fields. Measure both depths from the same point.</p>
         <h3>Wet well pump test (optional)</h3>
+<label for="tank-mode">Test method</label>
+<select id="tank-mode"><option value="quick">Quick · known or unknown inflow</option><option value="refill">Advanced · timed refill</option></select>
         <div class="cutter-inputs">
-          <div><label for="tank-minutes">Elapsed minutes</label><input id="tank-minutes" type="number" min="0" step="any" inputmode="decimal" placeholder="2.5"></div>
+          <div><label for="tank-minutes">Drawdown minutes</label><input id="tank-minutes" type="number" min="0" step="any" inputmode="decimal" placeholder="2.5"><button type="button" data-clock="tank-minutes" data-minutes="1">Time drawdown</button></div>
+<div hidden><label for="tank-refill">Refill minutes</label><input type="number" step="any" min="0" id="tank-refill"><button type="button" data-clock="tank-refill" data-minutes="1">Time refill</button></div>
           <div><label for="tank-inflow">Average inflow (US GPM)</label><input id="tank-inflow" type="number" min="0" step="any" inputmode="decimal" placeholder="0 if confirmed"></div>
         </div>
-        <p class="cutter-muted">Enter ending depth and elapsed time for net drawdown. Enter measured inflow (or zero if confirmed) for estimated pump discharge. Assumes constant cross-section and no other flow paths. Follow your site's approved test procedure; do not enter a wet well.</p>
+        <div id="tank-test" hidden>
+<p>Use an observed pump-off rise from the ending depth back to the starting depth. Assumes steady inflow, no other discharge and unchanged storage. Follow site procedures. Do not interrupt pumping to obtain a reading without authorization.</p>
+<div class="cutter-inputs"><div><label for="tank-set">Pumps observed</label><select id="tank-set"><option>Single pump</option><option>Combined pumps</option></select></div>
+<div><label for="tank-base">Previous discharge (US GPM, optional)</label><input id="tank-base" type="number" step="any" min="0"></div></div>
+<p class="cutter-muted">Compare only the same pumps under similar head and level conditions. Use the job note for pump IDs. Save each run to My Jobs.</p></div>
+<p id="tank-help" class="cutter-muted">Enter ending depth and elapsed time for net drawdown. Enter measured inflow (or zero if confirmed) for estimated pump discharge. Assumes constant cross-section and no other flow paths. Follow your site's approved test procedure; do not enter a wet well.</p>
         <div class="cutter-actions">
           <button type="submit">Calculate</button>
           <button type="button" id="tank-example">Load example</button>
@@ -130,7 +144,9 @@ gtag('config', 'G-RQNLJW3FHK');
         <p id="tank-prompt" class="cutter-muted">Enter your tank measurements and select Calculate.</p>
         <dl id="tank-results" class="cutter-results" hidden>
           <div hidden><dt>Estimated pump discharge</dt><dd id="tank-pump-result"></dd></div>
-          <div hidden><dt>Net drawdown rate</dt><dd id="tank-rate-result"></dd></div>
+          <div hidden><dt>Estimated inflow from refill</dt><dd id="tank-rise-result"></dd></div>
+<div hidden><dt>Change from previous discharge</dt><dd id="tank-delta-result"></dd></div>
+<div hidden><dt>Net drawdown rate</dt><dd id="tank-rate-result"></dd></div>
           <div data-primary-result><dt>Starting water volume</dt><dd id="tank-start-result"></dd></div>
           <div><dt>Full tank capacity</dt><dd id="tank-capacity-result"></dd></div>
           <div hidden><dt>Ending water volume</dt><dd id="tank-end-result"></dd></div>
@@ -171,7 +187,7 @@ gtag('config', 'G-RQNLJW3FHK');
   </div>
   <section class="cutter-notes" aria-labelledby="tank-notes">
     <h2 id="tank-notes">When to use this calculator</h2>
-    <p>Use inside dimensions for a flat-bottom tank with straight vertical walls. For a horizontal tank, tapered bottom, or irregular shape, use the tank’s capacity chart.</p>
+    <p>Average discharge equals net drawdown plus inflow. A combined test measures the group, not individual pump rates. Account for displaced volume and backflow. Use inside dimensions for a flat-bottom tank with straight vertical walls. For a horizontal tank, tapered bottom, or irregular shape, use the tank’s capacity chart.</p>
     <p>Full capacity is based on the inside height you enter. Use the maximum operating water depth as the height if you need capacity at that level.</p>
   </section>
 </main>

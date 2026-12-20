@@ -54,8 +54,19 @@ const resultFields = {
     inputs: [["Flow rate", "field-flow", "GPM"], ["Total dynamic head", "field-head", "ft"], ["Pump efficiency", "field-efficiency", "%"]],
     outputs: [["Estimated pump shaft horsepower", "field-shaft-result"], ["Water horsepower", "field-hydraulic-result"]],
   },
+  openChannel: {
+    inputs: [
+      ['Test method','oc-mode'], ['Cross section','oc-shape'],
+      ['Bottom width','oc-width','@oc-unit'], ['Diameter','oc-diameter','@oc-unit'],
+      ['Side slope H/V','oc-slope'], ['Depth','oc-depth','@oc-unit'],
+      ['Travel','oc-distance','@oc-unit'], ['Run 1','oc-time1','s'],
+      ['Run 2','oc-time2','s'], ['Run 3','oc-time3','s'], ['Velocity factor','oc-factor']
+    ],
+    outputs: [['Flow estimate', 'oc-flow-result'], ['US gallons per minute', 'oc-gpm-result'], ['Cubic feet per second', 'oc-cfs-result'], ['Liters per second', 'oc-liters-result'], ['Wetted cross section', 'oc-area-result'], ['Mean surface speed', 'oc-speed-result'], ['Velocity used', 'oc-velocity-result'], ['Calculation basis', 'oc-basis-result']],
+  },
   tankVolume: {
     inputs: [
+      ['Test method','tank-mode'], ['Pumps','tank-set'], ['Refill','tank-refill','min'], ['Previous discharge','tank-base','GPM'],
       ['Tank shape', 'tank-shape'],
       ['Measurement units', 'tank-unit'],
       ['Inside length', 'tank-length', '@tank-unit'],
@@ -72,6 +83,7 @@ const resultFields = {
       ['Full tank capacity', 'tank-capacity-result'],
       ['Ending water volume', 'tank-end-result'],
       ['Volume change', 'tank-change-result'],
+      ['Refill inflow','tank-rise-result'], ['Change','tank-delta-result'],
       ['Net drawdown rate', 'tank-rate-result'],
       ['Estimated pump discharge', 'tank-pump-result'],
     ],

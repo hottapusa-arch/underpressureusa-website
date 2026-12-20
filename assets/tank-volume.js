@@ -9,6 +9,13 @@
   const format = new Intl.NumberFormat('en-US', {maximumFractionDigits: 2});
 
   function refresh() {
+    const refill = field('mode').value === 'refill';
+    field('test').hidden = !refill;
+    field('help').hidden = refill;
+    for (const key of ['set','base','refill']) field(key).disabled = !refill;
+    field('inflow').disabled = refill;
+    field('inflow').parentElement.hidden = refill;
+    field('refill').parentElement.hidden = !refill;
     const round = shape.value === 'round';
     const metric = field('unit').value === 'm';
     for (const name of ['diameter', 'length', 'width']) {
@@ -70,25 +77,44 @@
     }
 
     const timed = field('minutes').value !== '';
-    const hasInflow = field('inflow').value !== '';
+    const refill = field('mode').value === 'refill';
+    const hasInflow = refill || field('inflow').value !== '';
+    if (refill && (!(number('refill') > 0) || (field('base').value && !(number('base') > 0)))) {
+      field('error').textContent = 'Enter positive refill minutes and a positive previous discharge if comparing.';
+      return;
+    }
     const minutes = number('minutes');
     if ((timed || hasInflow) && (!timed || !hasEnd || start <= end || !(minutes > 0))) {
       field('error').textContent = 'For a pump drawdown test, enter a lower ending depth and elapsed minutes greater than zero.';
       return;
     }
-    for (const key of ['rate','pump']) {
+    for (const key of ['rate','pump','rise','delta']) {
       field(key+'-result').parentElement.hidden = true;
       field(key+'-result').textContent = '';
     }
     if (timed) {
       const gpm = change * (metric ? 264.172052 : 1) / minutes;
-      const pump = hasInflow ? gpm + number('inflow') : null;
-      if (!Number.isFinite(gpm) || (hasInflow && (!Number.isFinite(pump) || number('inflow') < 0))) {
+      const inflow = refill ? change * (metric ? 264.172052 : 1) / number('refill') : number('inflow');
+      const pump = hasInflow ? gpm + inflow : null;
+      if (!Number.isFinite(gpm) || (hasInflow && (!Number.isFinite(pump) || inflow < 0))) {
         field('error').textContent = 'Check elapsed time and inflow.'; return;
       }
       show('rate', gpm, 'GPM');
       field('rate-result').parentElement.hidden = false;
       if (hasInflow) {
+        if (refill) {
+          show('rise', inflow, 'GPM');
+          field('rise-result').parentElement.hidden = false;
+          if (field('base').value) {
+            const delta = (pump/number('base') - 1)*100;
+            if (!Number.isFinite(delta)) {
+              field('error').textContent = 'Check previous discharge.';
+              return;
+            }
+            show('delta',delta,'%');
+            field('delta-result').parentElement.hidden = false;
+          }
+        }
         show('pump', pump, 'GPM');
         field('pump-result').parentElement.hidden = false;
       }
@@ -101,20 +127,28 @@
     field('change-result').textContent = '';
     if (hasEnd) {
       show('end', endingVolume, unit);
+      field('diagram').style.setProperty('--fill', end/height*100+'%');
+      field('diagram-level').textContent = 'Ending water level';
       show('change', change, unit);
       field('change-result').textContent += end < start ? ' drawn down' : end > start ? ' added' : ' change';
     }
+    result.querySelector('[data-primary-result]')?.removeAttribute('data-primary-result');
+    const primary = timed ? (hasInflow ? 'pump' : 'rate') : 'start';
+    field(primary+'-result').parentElement.setAttribute('data-primary-result','');
     field('prompt').hidden = true;
     result.hidden = false;
     if (typeof gtag === 'function') gtag('event', 'calculator_calculated', {calculator_id: 'tank-volume'});
   });
 
   field('example').addEventListener('click', () => {
-    for (const [name, value] of Object.entries({shape:'rect', unit:'ft', length:10, width:8, height:6, start:5, end:3, minutes:'', inflow:''})) {
+    form.reset();
+    queueMicrotask(() => {
+    for (const [name, value] of Object.entries({shape:'rect', unit:'ft', length:10, width:8, height:6, start:5, end:3, minutes:5, inflow:0})) {
       field(name).value = value;
     }
     refresh();
     form.requestSubmit();
+    });
   });
   refresh();
 })();

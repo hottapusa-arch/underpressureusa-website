@@ -1,9 +1,24 @@
 'use strict';
 
 const CACHE_PREFIX = 'upusa-field-tools-';
-const CACHE_NAME = CACHE_PREFIX + 'v33';
+const CACHE_NAME = CACHE_PREFIX + 'v34';
 const pages = new Set([
   '/field-tools',
+  '/non-revenue-water',
+  '/product-documents-guide',
+  '/pipe-spec-finder-guide',
+  '/hydrotest-make-up-water-guide',
+  '/head-loss-end-pressure-guide',
+  '/pipe-id-barrel-od-guide',
+  '/sewer-run-builder-guide',
+  '/sewer-slope-invert-guide',
+  '/water-in-a-pipe-guide',
+  '/water-loss-guide',
+  '/pump-horsepower-guide',
+  '/field-conversions-guide',
+  '/elevation-pressure-guide',
+  '/line-stop-flow-velocity-guide',
+  '/hot-tap-cutter-travel-guide',
   '/wet-well-drawdown-guide',
   '/open-channel-flow-guide',
   '/product-documents',

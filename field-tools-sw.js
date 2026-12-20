@@ -1,9 +1,11 @@
 'use strict';
 
 const CACHE_PREFIX = 'upusa-field-tools-';
-const CACHE_NAME = CACHE_PREFIX + 'v32';
+const CACHE_NAME = CACHE_PREFIX + 'v33';
 const pages = new Set([
   '/field-tools',
+  '/wet-well-drawdown-guide',
+  '/open-channel-flow-guide',
   '/product-documents',
   '/hot-tap-cutter-travel-calculator',
   '/line-stop-flow-velocity-calculator',

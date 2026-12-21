@@ -164,6 +164,10 @@
         } else {
           status.textContent = matches.length === 1 ? "1 result" : `${matches.length} results`;
         }
+        if (records[0]?.savedTool) {
+          status.textContent = 'Searching saved Field Tools only. ' + status.textContent;
+          index = null; // Retry the full library on the next search after reconnecting.
+        }
         if (focusResult && visible.length) results.querySelector("a").focus();
       } catch {
         if (request === revision) status.textContent = "Search couldn’t load. Press Search to try again.";

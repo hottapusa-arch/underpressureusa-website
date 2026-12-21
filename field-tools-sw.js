@@ -1,7 +1,7 @@
 'use strict';
 
 const CACHE_PREFIX = 'upusa-field-tools-';
-const CACHE_NAME = CACHE_PREFIX + 'v37';
+const CACHE_NAME = CACHE_PREFIX + 'v38';
 const pages = new Set([
   '/field-tools',
   '/non-revenue-water',
@@ -40,6 +40,10 @@ const pages = new Set([
   '/pump-horsepower-calculator',
 ]);
 const assets = new Set([
+  '/assets/placement.js',
+  '/assets/knowledge-search.css',
+  '/assets/knowledge-search.js',
+  '/assets/tool-search-index.json',
   '/style.css',
   '/assets/field-tools.css',
   '/assets/field-tool-share.css',
@@ -116,7 +120,8 @@ self.addEventListener('fetch', event => {
   const target = request.mode === 'navigate'
     ? url.pathname.replace(/\/$/, '').replace(/\.html$/, '')
     : url.pathname + url.search;
-  if (!(request.mode === 'navigate' ? pages : assets).has(target)) return;
+  const search = target === '/assets/knowledge-search-index.json';
+  if (!search && !(request.mode === 'navigate' ? pages : assets).has(target)) return;
 
   event.respondWith((async () => {
     try {
@@ -126,7 +131,7 @@ self.addEventListener('fetch', event => {
       // A fully installed offline snapshot is available below.
     }
     const cache = await caches.open(CACHE_NAME);
-    return await cache.match(target)
+    return await cache.match(search ? '/assets/tool-search-index.json' : target)
       ?? new Response('Open Field Tools while online to download the offline tools.', { status: 503 });
   })());
 });

@@ -50,3 +50,37 @@
     status.textContent = 'Offline setup did not finish. Reopen Field Tools while online to retry.';
   });
 })();
+
+// Filter the existing links locally, including when the device is offline.
+(() => {
+  const input = document.getElementById('tool-query');
+  if (!input) return;
+  const count = document.getElementById('tool-count');
+  const terms = {
+    '/tank-volume-calculator': 'pump rate gpm inflow refill wetwell',
+    '/pipe-spec-finder': 'pipe size inside outside diameter id od',
+    '/line-stop-flow-velocity-calculator': 'gpm feet per second fps',
+    '/water-in-a-pipe-calculator': 'pipe volume gallons capacity',
+    '/sewer-slope-and-invert-calculator': 'grade fall drop',
+    '/hydrotest-make-up-water-calculator': 'pressure test makeup',
+    '/hot-tap-cutter-travel-calculator': 'hottap tapping'
+  };
+  const normalize = s => s.toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
+  const tools = Array.from(document.querySelectorAll('.tools-grid .tools-card'), card => {
+    const path = card.querySelector('h2 a').pathname;
+    return {card, words: normalize(card.textContent + ' ' + (terms[path] || ''))};
+  });
+  function filter() {
+    const query = normalize(input.value).split(' ');
+    let matches = 0;
+    for (const {card, words} of tools) {
+      card.hidden = !query.every(term => words.includes(term));
+      if (!card.hidden) matches++;
+    }
+    count.textContent = matches ? matches + (matches === 1 ? ' tool with a step-by-step guide' : ' tools with step-by-step guides')
+      : 'No matches. Try a shorter term or clear the search.';
+  }
+  input.addEventListener('input', filter);
+  window.addEventListener('pageshow', filter);
+  filter();
+})();

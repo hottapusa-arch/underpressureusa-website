@@ -1,7 +1,7 @@
 'use strict';
 
 const CACHE_PREFIX = 'upusa-field-tools-';
-const CACHE_NAME = CACHE_PREFIX + 'v36';
+const CACHE_NAME = CACHE_PREFIX + 'v37';
 const pages = new Set([
   '/field-tools',
   '/non-revenue-water',
@@ -79,7 +79,7 @@ const assets = new Set([
   '/assets/tank-volume.js?v=3',
   '/assets/open-channel.js?v=1',
   '/assets/field-stopwatch.js',
-  '/assets/guide-offer.js?v=1',
+  '/assets/guide-offer.js?v=2',
   '/assets/calculator-result-share.js?v=flow-test-1',
   '/assets/field-tools-jobs.js?v=flow-test-1',
   '/assets/calculator-result-share.js?v=tank-volume-2',

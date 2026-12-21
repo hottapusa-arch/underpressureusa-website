@@ -1,0 +1,19 @@
+/* Under Pressure Weekly: page-scoped additions; shared site styles remain intact. */
+.weekly-page>.site-header{position:relative;inset:auto;background:#080e14;backdrop-filter:none;gap:18px;flex-wrap:wrap}
+.weekly-page>.site-header nav{display:flex;flex-wrap:wrap;gap:clamp(8px,2vw,26px)}
+.weekly-page .weekly-hero{background:linear-gradient(135deg,#142638,#070b10);padding:clamp(36px,6vw,80px) 0;border-bottom:1px solid var(--line)}
+.weekly-hero-grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(24px,4vw,52px);align-items:center}
+.weekly-page h1{font-size:clamp(2.6rem,5.6vw,5.2rem);line-height:1.03;overflow-wrap:break-word}
+.weekly-page h2{font-size:clamp(1.5rem,3vw,2.2rem);line-height:1.2;text-transform:uppercase}
+.weekly-page h3{font-size:clamp(1.25rem,2.4vw,1.72rem);line-height:1.25;margin-bottom:12px}
+.weekly-page p,.weekly-page li{color:#c9d3de;line-height:1.75}
+.weekly-page .weekly-kicker,.weekly-page .eyebrow{color:#69c0ff;font-weight:800;letter-spacing:.08em;text-transform:uppercase;font-size:.8rem;margin-bottom:8px}
+.weekly-page .weekly-hero figure{margin:0}.weekly-hero figure img{width:100%;height:auto;border-radius:10px}.weekly-hero figcaption{font-size:.78rem;color:#bcc9d6;margin-top:8px}
+.weekly-page .weekly-date{color:#afc1d1;font-size:.9rem}.weekly-back{display:inline-block;color:#74caff;font-weight:800;margin-bottom:15px}
+.weekly-layout{display:grid;grid-template-columns:minmax(0,1fr) 260px;gap:clamp(24px,5vw,65px);padding-block:48px 72px;align-items:start}.weekly-article,.weekly-aside{min-width:0}
+.weekly-page .weekly-lead{font-size:1.15rem}.weekly-story{margin:0 0 32px;padding:20px 0 26px;border-bottom:1px solid var(--line);scroll-margin-top:24px}
+.weekly-page .weekly-source{font-size:.9rem;margin-bottom:0}.weekly-page .weekly-article a:not(.btn),.weekly-page .weekly-aside a,.weekly-page .weekly-note a{color:#74caff;text-decoration:underline;text-underline-offset:3px;overflow-wrap:anywhere}
+.weekly-aside{background:#111c27;padding:24px;border:1px solid var(--line);border-radius:12px}.weekly-aside h2{font-size:1.15rem}.weekly-aside ul,.weekly-events{padding-left:20px}.weekly-aside li,.weekly-events li{margin-bottom:9px}.weekly-aside hr{border:0;border-top:1px solid var(--line);margin:18px 0}
+.weekly-stat{background:#102235;border-left:4px solid var(--blue);padding:20px;margin:20px 0}.weekly-stat strong{display:block;color:#69c0ff;font-size:clamp(2rem,6vw,3.6rem);line-height:1.15;overflow-wrap:anywhere}.weekly-stat span{display:block;font-weight:700}.weekly-stat p{margin:12px 0 0;font-size:.9rem}
+.weekly-archive{padding-block:44px 70px}.weekly-archive-card{background:#111c27;border:1px solid var(--line);border-radius:12px;padding:clamp(20px,4vw,32px);max-width:850px;margin-bottom:24px}.weekly-archive-card h3 a:hover{color:#74caff}.weekly-note{font-size:.9rem}.weekly-footer{border-top:1px solid var(--line);padding:28px 0;background:#020304}.weekly-footer a{color:#74caff}.weekly-page a:focus-visible{outline:3px solid #ffd52e;outline-offset:4px}
+@media(max-width:760px){.weekly-hero-grid,.weekly-layout{grid-template-columns:1fr}.weekly-layout{padding-block:30px 44px}.weekly-aside{grid-row:1}.weekly-page>.site-header nav a{display:inline-flex;min-height:32px;align-items:center}.weekly-page .weekly-hero{padding-block:34px}}

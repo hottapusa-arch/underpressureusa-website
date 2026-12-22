@@ -35,6 +35,7 @@ ALIASES = {
     "/how-to-become-a-utility-foreman": ["pipe foreman", "pipeline foreman", "utility crew supervisor"],
     "/how-to-become-a-utility-superintendent": ["utility construction superintendent", "pipeline superintendent", "foreman to superintendent"],
     "/water-main-valve-box-access": ["valve box", "valve key won’t reach", "operating nut", "valve box alignment"],
+    "/insertion-valve-first-operation": ["valve insert first shutdown", "valve turn count", "insertion valve torque"],
     "/insertion-valve-handover": ["insertion valve handover", "valve insert closeout"],
     "/when-a-hot-tap-coupon-is-not-recovered": ["missing hot tap coupon", "lost tapping coupon"],
     "/hot-tap-cutter-and-valve-clearance": ["hot tap cutter clearance", "hot tap machine travel"],

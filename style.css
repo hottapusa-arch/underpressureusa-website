@@ -681,3 +681,9 @@ body.partner-page .partner-hero p {
 @media (max-width: 560px) {
   .about-image::before { right: -10px; }
 }
+
+/* Field Tools guides */
+.first-example li { margin-bottom: .85rem; line-height: 1.6; }
+.first-example .example-result { padding: 1rem; border-left: 4px solid #74caff; background: #142538; color: #f5faff; }
+.first-example summary, .guide-notes > summary { padding: 1rem .25rem; color: #91d6ff; cursor: pointer; font-weight: 700; line-height: 1.5; }
+.first-example details, .guide-notes { border-top: 1px solid #405367; margin: 1rem 0; }

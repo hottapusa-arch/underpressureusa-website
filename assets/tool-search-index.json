@@ -9,120 +9,120 @@
   {
     "url": "/non-revenue-water",
     "title": "What Is Non-Revenue Water and How Do You Calculate It?",
-    "description": "How water utilities use a water balance to separate real losses, apparent losses, and authorized use that was never billed.",
-    "headings": "",
+    "description": "How much water went into the system without showing up on bills?",
+    "headings": "Try this example • More options explained",
     "savedTool": true, "body": "", "aliases": []
   },
   {
     "url": "/product-documents-guide",
     "title": "How to Find the Right Manufacturer Document for a Pipe Fitting",
-    "description": "Open this saved Field Tools page.",
-    "headings": "",
+    "description": "Where can you find the maker’s instructions for a fitting?",
+    "headings": "Try this example • More options explained",
     "savedTool": true, "body": "", "aliases": []
   },
   {
     "url": "/pipe-spec-finder-guide",
     "title": "How to Read Pipe Sizes in the Pipe Spec Finder",
-    "description": "Open this saved Field Tools page.",
-    "headings": "",
+    "description": "Which pipe dimensions match the writing on the pipe?",
+    "headings": "Try this example • More options explained",
     "savedTool": true, "body": "", "aliases": []
   },
   {
     "url": "/hydrotest-make-up-water-guide",
     "title": "How to Compare Hydrotest Make-Up Water With a Project Allowance",
-    "description": "Open this saved Field Tools page.",
-    "headings": "",
+    "description": "How much water did you add per hour during the pressure test?",
+    "headings": "Try this example • More options explained",
     "savedTool": true, "body": "", "aliases": []
   },
   {
     "url": "/head-loss-end-pressure-guide",
     "title": "How to Estimate Pressure at the End of a Flowing Main",
-    "description": "Open this saved Field Tools page.",
-    "headings": "",
+    "description": "How much pressure might be left at the far end?",
+    "headings": "Try this example • More options explained",
     "savedTool": true, "body": "", "aliases": []
   },
   {
     "url": "/pipe-id-barrel-od-guide",
     "title": "How to Calculate Pipe ID and Barrel OD",
-    "description": "Open this saved Field Tools page.",
-    "headings": "",
+    "description": "How wide is the opening inside a pipe?",
+    "headings": "Try this example • More options explained",
     "savedTool": true, "body": "", "aliases": []
   },
   {
     "url": "/sewer-run-builder-guide",
     "title": "How to Build and Check a Sewer Run Profile",
-    "description": "Open this saved Field Tools page.",
-    "headings": "",
+    "description": "How steep is the sewer between manholes?",
+    "headings": "Try this example • More options explained",
     "savedTool": true, "body": "", "aliases": []
   },
   {
     "url": "/sewer-slope-invert-guide",
     "title": "How to Check Sewer Slope and Invert Elevations",
-    "description": "Open this saved Field Tools page.",
-    "headings": "",
+    "description": "How much does the sewer drop along the run?",
+    "headings": "Try this example • More options explained",
     "savedTool": true, "body": "", "aliases": []
   },
   {
     "url": "/water-in-a-pipe-guide",
     "title": "How Many Gallons Are in a Pipe?",
-    "description": "Open this saved Field Tools page.",
-    "headings": "",
+    "description": "How much water fits in a full pipe?",
+    "headings": "Try this example • More options explained",
     "savedTool": true, "body": "", "aliases": []
   },
   {
     "url": "/water-loss-guide",
     "title": "How to Estimate Gallons Lost From a Leak",
-    "description": "Open this saved Field Tools page.",
-    "headings": "",
+    "description": "How many gallons did a leak lose?",
+    "headings": "Try this example • More options explained",
     "savedTool": true, "body": "", "aliases": []
   },
   {
     "url": "/pump-horsepower-guide",
     "title": "How to Estimate Pump Horsepower From Flow and Head",
-    "description": "Open this saved Field Tools page.",
-    "headings": "",
+    "description": "How much power does a pump need to move water?",
+    "headings": "Try this example • More options explained",
     "savedTool": true, "body": "", "aliases": []
   },
   {
     "url": "/field-conversions-guide",
     "title": "How to Convert GPM, MGD, Cubic Feet and Gallons",
-    "description": "Open this saved Field Tools page.",
-    "headings": "",
+    "description": "How do you put a flow or amount of water into different units?",
+    "headings": "Try this example • More options explained",
     "savedTool": true, "body": "", "aliases": []
   },
   {
     "url": "/elevation-pressure-guide",
     "title": "How Elevation Changes Static Water Pressure",
-    "description": "Open this saved Field Tools page.",
-    "headings": "",
+    "description": "How does going uphill or downhill change water pressure?",
+    "headings": "Try this example • More options explained",
     "savedTool": true, "body": "", "aliases": []
   },
   {
     "url": "/line-stop-flow-velocity-guide",
     "title": "How to Calculate Water Velocity at a Line Stop",
-    "description": "Open this saved Field Tools page.",
-    "headings": "",
+    "description": "How fast is water moving through a full pipe?",
+    "headings": "Try this example • More options explained",
     "savedTool": true, "body": "", "aliases": []
   },
   {
     "url": "/hot-tap-cutter-travel-guide",
     "title": "How to Read Hot Tap Cutter Travel",
-    "description": "Open this saved Field Tools page.",
-    "headings": "",
+    "description": "How far does the cutter travel through the first wall of the pipe?",
+    "headings": "Try this example • More options explained",
     "savedTool": true, "body": "", "aliases": []
   },
   {
     "url": "/wet-well-drawdown-guide",
     "title": "How to Estimate Pump Flow With a Wet Well Drawdown Test",
-    "description": "Open this saved Field Tools page.",
-    "headings": "",
+    "description": "How much water is in the tank?",
+    "headings": "Try this example • More options explained",
     "savedTool": true, "body": "", "aliases": []
   },
   {
     "url": "/open-channel-flow-guide",
     "title": "How to Measure Open Channel Flow With a Float",
-    "description": "Open this saved Field Tools page.",
-    "headings": "",
+    "description": "How much water flows down an open channel?",
+    "headings": "Try this example • More options explained",
     "savedTool": true, "body": "", "aliases": []
   },
   {
@@ -260,8 +260,8 @@
   {
     "url": "/pipe-drain-time-guide",
     "title": "How to Read a Pipe Drain Time Estimate",
-    "description": "Estimate how long a vented, depressurized pipe takes to drain by gravity and how much water may remain.",
-    "headings": "",
+    "description": "How long might it take water to drain out of a pipe?",
+    "headings": "Try this example • More options explained",
     "body": "",
     "aliases": [
       "pipe drain",
@@ -287,8 +287,8 @@
   {
     "url": "/blowoff-pump-demand-guide",
     "title": "How to Compare Blowoff Flow and Pump Demand",
-    "description": "Compare assumed leak-by with steady blowoff discharge and estimated excavation pump demand.",
-    "headings": "",
+    "description": "How much water might the pumps have to handle if some gets past the shutoffs?",
+    "headings": "Try this example • More options explained",
     "body": "",
     "aliases": [
       "blow off",

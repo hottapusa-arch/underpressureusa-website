@@ -22,15 +22,25 @@
 .topic-main figcaption{color:#c1cbd7;line-height:1.5;text-align:center;margin-top:.9rem}
 .worked{border-left:4px solid #47a7fc}.worked p:last-child{margin-bottom:0}
 .topic-main a.open-tool{display:inline-block;padding:.85rem 1rem;background:#9dd6ff;color:#051523;font-weight:800;border-radius:8px;text-decoration:none}
-</style></head><body><header class="site-header"><a class="brand" href="index.html"><img alt="Under Pressure USA" src="assets/images/logo.png"/></a><nav><a href="index.html">Home</a><a href="learn.html">Learn</a><a class="shop-nav" href="shop.html">Shop</a></nav></header><main><section class="topic-hero"><div class="container"><p class="eyebrow blue">Knowledge Center / Field Tools</p><h1>How to Compare Blowoff Flow and Pump Demand</h1><p>Compare assumed leak-by with steady blowoff discharge and estimated excavation pump demand.</p><p>By <a class="topic-back" href="/john-hamling">John Hamling</a></p><a class="topic-back" href="/field-tools">← All Field Tools</a></div></section>
-<section class="topic-main"><div class="container topic-layout"><article><a class="open-tool" href="/blowoff-pump-demand-calculator">Open Blowoff &amp; Pump Demand Calculator →</a><h2>What does a 99 percent shutdown mean here?</h2>
-<p>In this model it means one percent of the reference flow at each leaking end. A percentage alone tells you very little until you know the flow it applies to. The percentage is an assumption. It cannot establish actual isolation or predict a particular valve’s performance.</p>
-<h2>Try the 200 GPM example</h2>
-<ol><li>Use Imperial units and sample dimensions. Choose <strong>Known available flow</strong> as the basis and enter 10000 GPM per end. Estimated velocity uses a different calculation. Static pressure by itself cannot supply a flow rate.</li>
-<li>Enter 1 for leak-by and choose two leaking isolation points. Use percent flow at both boundaries with no individual flow overrides.</li>
-<li>Set routed discharge and other incoming water to zero. Calculate and read the reference leakage column. One percent of 10,000 is 100 GPM at each end, or 200 GPM combined.</li></ol>
-<h2>Why the next column can be different</h2>
-<p>The reference figure uses the assumed differential at each boundary. The modeled junction pressure changes the differential driving leakage. The steady discharge may therefore differ from 200 GPM. The excavation estimate subtracts the portion routed elsewhere and adds other water entering the excavation.</p>
-<p>For a separate arithmetic example, imagine a steady discharge of 180 GPM. Half goes elsewhere and 20 GPM enters from another source. That leaves 90 plus 20, or 110 GPM entering the excavation.</p>
-<h2>What a capacity comparison leaves out</h2>
-<p>Use a pump curve or test result at the assumed total dynamic head. A maximum flow rating alone is insufficient. A positive margin cannot establish safe entry or adequate isolation. The model excludes initial stored water discharge, surges and reserve requirements. Use sample data only. Never rely on these estimates to authorize cutting, opening or entering a work area.</p><a class="open-tool" href="/blowoff-pump-demand-calculator">Open Blowoff &amp; Pump Demand Calculator →</a></article><aside class="topic-aside"><h2>Related tools and reading</h2><p><a href="/blowoffs-in-line-stop-operations">Blowoffs in Line Stop Operations</a></p><p><a href="/field-tools">All Field Tools</a></p></aside></div></section></main><footer class="topic-footer"><div class="container"><p><a href="learn.html">Knowledge Center</a> · <a href="water-systems.html">Water Systems</a> · <a href="index.html">Home</a></p><small>© <span id="year"></span> Under Pressure USA</small></div></footer><script>document.getElementById('year').textContent=new Date().getFullYear()</script></body></html>
+</style></head><body><header class="site-header"><a class="brand" href="index.html"><img alt="Under Pressure USA" src="assets/images/logo.png"/></a><nav><a href="index.html">Home</a><a href="learn.html">Learn</a><a class="shop-nav" href="shop.html">Shop</a></nav></header><main><section class="topic-hero"><div class="container"><p class="eyebrow blue">Knowledge Center / Field Tools</p><h1>How to Compare Blowoff Flow and Pump Demand</h1><p>How much water might the pumps have to handle if some gets past the shutoffs?</p><p>By <a class="topic-back" href="/john-hamling">John Hamling</a></p><a class="topic-back" href="/field-tools">← All Field Tools</a></div></section>
+<section class="topic-main"><div class="container topic-layout"><article><a class="open-tool" href="/blowoff-pump-demand-calculator">Open Blowoff &amp; Pump Demand Calculator →</a>
+
+<section class="first-example">
+<h2>Try this example</h2>
+<p>Sample numbers only. A 99% shutdown is an assumption. Keep a controlled blowoff. Never use a pipe cut as an outlet or these numbers to authorize work or confirm isolation.</p>
+<ol>
+<li>Use the starting pipe and outlet settings. Enter 1 for leak-by and choose 2 leaking ends.</li>
+<li>Change Available flow basis to Known available flow.</li>
+<li>Enter 10000 GPM per end and tap Calculate. Look for Ref. leak in the Entered row.</li>
+</ol>
+<p class="example-result"><strong>What you should see</strong><br>One percent of 10,000 gallons per minute is 100 at each end. Together that’s 200 GPM of assumed leakage. With the starting settings, To pit shows about 199.35 GPM reaching the hole.</p>
+<details>
+<summary>More options explained (optional)</summary>
+<p><strong>Available flow</strong><br>Use the available flow at each end before shutdown. If 10,000 is the total for both ends, do not enter it twice. Estimated velocity uses an assumed speed instead. Pressure alone cannot tell you the flow.</p>
+<p><strong>Why To pit can differ</strong><br>Pressure inside the pipe can slow leakage. The tool subtracts water sent elsewhere and adds other water entering the hole. It estimates steady flow and leaves out the first rush of water.</p>
+<p><strong>Pump capacity</strong><br>Use the pump chart for the actual lift and resistance in the hose. This combined load is called head. Compare that capacity with water reaching the hole. A shortfall means water could build up. Allow separately for backup and changing conditions.</p>
+<p><strong>Different ends and outlets</strong><br>Use individual settings when the two ends have different pressures or leakage. Count multiple outlets together only when they are alike and share the same connection.</p>
+<p><strong>Pressure and hose settings</strong><br>Target residual means pressure you want left at the outlet connection. A higher discharge point, pressure pushing back, a long hose or a partly open valve can limit flow. Material stiffness affects how much water comes out as pressure falls. That time is separate from gravity draining.</p>
+</details>
+</section>
+<a class="open-tool" href="/blowoff-pump-demand-calculator">Open Blowoff &amp; Pump Demand Calculator →</a></article><aside class="topic-aside"><h2>Related tools and reading</h2><p><a href="/blowoffs-in-line-stop-operations">Blowoffs in Line Stop Operations</a></p><p><a href="/field-tools">All Field Tools</a></p></aside></div></section></main><footer class="topic-footer"><div class="container"><p><a href="learn.html">Knowledge Center</a> · <a href="water-systems.html">Water Systems</a> · <a href="index.html">Home</a></p><small>© <span id="year"></span> Under Pressure USA</small></div></footer><script>document.getElementById('year').textContent=new Date().getFullYear()</script></body></html>

@@ -22,8 +22,27 @@
 .topic-main figcaption{color:#c1cbd7;line-height:1.5;text-align:center;margin-top:.9rem}
 .worked{border-left:4px solid #47a7fc}.worked p:last-child{margin-bottom:0}
 .topic-main a.open-tool{display:inline-block;padding:.85rem 1rem;background:#9dd6ff;color:#051523;font-weight:800;border-radius:8px;text-decoration:none}
-</style></head><body><header class="site-header"><a class="brand" href="index.html"><img alt="Under Pressure USA" src="assets/images/logo.png"/></a><nav><a href="index.html">Home</a><a href="learn.html">Learn</a><a class="shop-nav" href="shop.html">Shop</a></nav></header><main><section class="topic-hero"><div class="container"><p class="eyebrow blue">Knowledge Center / Field Tools</p><h1>How to Estimate Pressure at the End of a Flowing Main</h1><p>Separate the pressure used to climb a hill from the pressure lost to friction along one full pipe.</p><p>By <a class="topic-back" href="/john-hamling">John Hamling</a></p><a class="topic-back" href="/field-tools">← All Field Tools</a></div></section>
-<section class="topic-main"><div class="container topic-layout"><article><a class="open-tool" href="/head-loss-and-end-pressure-calculator">Open Head Loss &amp; End Pressure Calculator →</a><p>Imagine two gauges connected by a thousand feet of pipe. The second gauge is uphill. Even at rest it will read lower. When water starts moving, friction takes another bite out of the pressure.</p>
+</style></head><body><header class="site-header"><a class="brand" href="index.html"><img alt="Under Pressure USA" src="assets/images/logo.png"/></a><nav><a href="index.html">Home</a><a href="learn.html">Learn</a><a class="shop-nav" href="shop.html">Shop</a></nav></header><main><section class="topic-hero"><div class="container"><p class="eyebrow blue">Knowledge Center / Field Tools</p><h1>How to Estimate Pressure at the End of a Flowing Main</h1><p>How much pressure might be left at the far end?</p><p>By <a class="topic-back" href="/john-hamling">John Hamling</a></p><a class="topic-back" href="/field-tools">← All Field Tools</a></div></section>
+<section class="topic-main"><div class="container topic-layout"><article><a class="open-tool" href="/head-loss-and-end-pressure-calculator">Open Head Loss &amp; End Pressure Calculator →</a>
+
+<section class="first-example">
+<h2>Try this example</h2>
+<p>Use starting pressure measured while that much water is moving. A reading with the flow off can give a misleading answer.</p>
+<ol>
+<li>Enter 80 pounds per square inch (psi) at the start and 500 gallons per minute for flow.</li>
+<li>Enter 8 inches inside diameter and 1000 feet of pipe. The end is 30 feet higher, so enter 30.</li>
+<li>Use 130 for the C factor in this example. Leave fittings blank and tap Calculate.</li>
+</ol>
+<p class="example-result"><strong>What you should see</strong><br>About 64.82 psi remains. Some pressure goes into climbing the hill and some is lost as water moves through the pipe.</p>
+<details>
+<summary>More options explained (optional)</summary>
+<p><strong>Elevation</strong><br>Enter 0 on level ground. Enter −30 if the end is 30 feet lower.</p>
+<p><strong>C factor</strong><br>This number describes how easily water moves through the pipe. A lower value means more resistance. Use the project value for that pipe’s condition.</p>
+<p><strong>Fittings</strong><br>Bends and valves slow water too. If the design gives their resistance as extra feet of straight pipe, enter those feet once.</p>
+</details>
+</section>
+<details class="guide-notes"><summary>More background and examples</summary>
+<p>Imagine two gauges connected by a thousand feet of pipe. The second gauge is uphill. Even at rest it will read lower. When water starts moving, friction takes another bite out of the pressure.</p>
 <h2>Set up one run</h2>
 <ol>
 <li>Enter a Starting pressure of 80 psi measured at the upstream end while 500 gallons per minute are flowing. Enter 500 for Flow. A reading taken with everything shut can give a misleading starting point.</li>
@@ -36,4 +55,6 @@
 <p>Enter documented fitting losses as equivalent feet of the same pipe. If a fitting has the same friction loss as 20 feet of straight pipe at the stated conditions, add 20 in the fittings field once. It doesn’t change the actual elevation difference.</p>
 <h2>Where an endpoint estimate can fool you</h2>
 <p>A high point along the route may have lower pressure than either end. A pump, regulator, branch or loop can change the flow or pressure along the way. This steady water calculation won’t predict surge or solve the whole network. Check actual pressure at critical points.</p>
-<details class="worked"><summary style="cursor:pointer;font-weight:700;color:#9dd6ff">Check yourself — What changes if the end is 30 feet lower?</summary><p>With the other values unchanged the elevation term adds 12.99 psi. Friction still costs 2.19 psi. Expect about 90.80 psi at the end.</p></details><a class="open-tool" href="/head-loss-and-end-pressure-calculator">Open Head Loss &amp; End Pressure Calculator →</a><section class="upusa-related-reading"><h2>Technical reference</h2><p><a href="https://19january2021snapshot.epa.gov/sites/static/files/2020-05/documents/epanet_userss_manual_2.2.0.pdf#page=32">EPA EPANET manual, Table 3.1</a></p></section></article><aside class="topic-aside"><p class="eyebrow blue">Keep learning</p><p><a href="/elevation-pressure-guide">How Elevation Changes Static Water Pressure</a></p><p><a href="/line-stop-flow-velocity-guide">How to Calculate Water Velocity at a Line Stop</a></p></aside></div></section></main><footer class="topic-footer"><div class="container"><p><a href="learn.html">Knowledge Center</a> · <a href="water-systems.html">Water Systems</a> · <a href="index.html">Home</a></p><small>© <span id="year"></span> Under Pressure USA</small></div></footer><script>document.getElementById('year').textContent=new Date().getFullYear()</script></body></html>
+<details class="worked"><summary style="cursor:pointer;font-weight:700;color:#9dd6ff">Check yourself — What changes if the end is 30 feet lower?</summary><p>With the other values unchanged the elevation term adds 12.99 psi. Friction still costs 2.19 psi. Expect about 90.80 psi at the end.</p></details>
+</details>
+<a class="open-tool" href="/head-loss-and-end-pressure-calculator">Open Head Loss &amp; End Pressure Calculator →</a><section class="upusa-related-reading"><h2>Technical reference</h2><p><a href="https://19january2021snapshot.epa.gov/sites/static/files/2020-05/documents/epanet_userss_manual_2.2.0.pdf#page=32">EPA EPANET manual, Table 3.1</a></p></section></article><aside class="topic-aside"><p class="eyebrow blue">Keep learning</p><p><a href="/elevation-pressure-guide">How Elevation Changes Static Water Pressure</a></p><p><a href="/line-stop-flow-velocity-guide">How to Calculate Water Velocity at a Line Stop</a></p></aside></div></section></main><footer class="topic-footer"><div class="container"><p><a href="learn.html">Knowledge Center</a> · <a href="water-systems.html">Water Systems</a> · <a href="index.html">Home</a></p><small>© <span id="year"></span> Under Pressure USA</small></div></footer><script>document.getElementById('year').textContent=new Date().getFullYear()</script></body></html>

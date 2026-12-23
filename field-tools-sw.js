@@ -1,9 +1,14 @@
 'use strict';
 
 const CACHE_PREFIX = 'upusa-field-tools-';
-const CACHE_NAME = CACHE_PREFIX + 'v38';
+const CACHE_NAME = CACHE_PREFIX + 'v39';
 const pages = new Set([
   '/field-tools',
+  '/pipe-drain-time-calculator',
+  '/pipe-drain-time-guide',
+  '/blowoff-pump-demand-calculator',
+  '/blowoff-pump-demand-guide',
+
   '/non-revenue-water',
   '/product-documents-guide',
   '/pipe-spec-finder-guide',

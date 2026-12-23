@@ -57,6 +57,8 @@
   if (!input) return;
   const count = document.getElementById('tool-count');
   const terms = {
+    '/blowoff-pump-demand-calculator': 'blow off pump sizing pumping leak by shutdown gpm line stop',
+    '/pipe-drain-time-calculator': 'drainage drain down empty pipe draining clock saw cut',
     '/tank-volume-calculator': 'pump rate gpm inflow refill wetwell',
     '/pipe-spec-finder': 'pipe size inside outside diameter id od',
     '/line-stop-flow-velocity-calculator': 'gpm feet per second fps',

@@ -1,26 +1,36 @@
 (() => {
-  // Columns match the five career cards. Rotate their display order each round.
+  // Each job appears once per question. Match by stable ID, independent of card order.
   const rounds = [
     ['Your class is building a model town. Which part do you want?',
-      'Map the pipes hidden under the streets.', 'Fit the pipe sections together.',
-      'Use a camera to inspect hard-to-see spots.', 'Track how much water the town uses.',
-      'Organize the team and plan the day.'],
-    ['Which challenge sounds the most fun?',
-      'Follow clues on a treasure map.', 'Make a marble roll down a track you built.',
-      'Spot tiny differences in two pictures.', 'Figure out why a graph suddenly changed.',
-      'Help a group finish a project on time.'],
-    ['A new park needs drinking fountains. What would you ask first?',
-      'Which buried lines cross the park?', 'What parts will fit together?',
-      'Can we see inside the old drain?', 'Will there be enough water on busy days?',
-      'Who needs to be there before work starts?'],
-    ['Which school project would you show a friend?',
-      'A map I drew from landmarks.', 'A working model I built by hand.',
-      'A video with notes on what I spotted.', 'An experiment with readings I compared.',
-      'A group project I helped everyone finish.'],
-    ['You get to interview a utility crew. What do you want to learn?',
-      'How do you find a pipe you can’t see?', 'How do you get a joint to seal?',
-      'How can you tell a root from a crack on screen?', 'Why does water pressure change during the day?',
-      'What do you do when the plan falls apart?']
+      ['Map the streets and plan where pipes go.', 'locator survey engineer'],
+      ['Build the roads and fit the pipe sections together.', 'pipe equipment welder'],
+      ['Look for small problems in the finished model.', 'camera inspector meter'],
+      ['Figure out how to keep water moving and organize repairs.', 'water sewer foreman'],
+      ['Plan what each team needs and what it will cost.', 'manager super estimate']],
+    ['Which school challenge would you enjoy most?',
+      ['Compare a finished model with its drawing.', 'inspector pipe survey'],
+      ['Organize three teams for a school event.', 'foreman manager super'],
+      ['Use a remote control to finish an obstacle course.', 'equipment camera sewer'],
+      ['Compare measurements and work out a missing number.', 'water engineer estimate'],
+      ['Use a handheld tool to do precise work.', 'welder locator meter']],
+    ['You get to interview a crew. What do you ask?',
+      ['How do you trace a problem you can’t see?', 'locator camera sewer'],
+      ['How do you explain unexpected changes to customers?', 'meter water manager'],
+      ['How do you decide where to put a machine or a pipe?', 'equipment pipe foreman'],
+      ['How do you check whether a joint meets the plan?', 'welder inspector engineer'],
+      ['How do measurements help you plan tomorrow’s work?', 'survey estimate super']],
+    ['Pick a project to show your friends.',
+      ['A drawing that shows how all the pieces fit.', 'pipe engineer estimate'],
+      ['A log of readings that helped me solve a mystery.', 'water meter camera'],
+      ['A map showing which areas need a crew first.', 'locator sewer super'],
+      ['A video showing how people use tools and machines safely.', 'equipment welder foreman'],
+      ['A report comparing the original plan with what got built.', 'survey inspector manager']],
+    ['Which part of a new school project sounds most satisfying?',
+      ['Keeping several jobs on schedule when plans change.', 'super manager foreman'],
+      ['Getting a tricky measurement or a joint just right.', 'welder pipe survey'],
+      ['Spotting something easy to miss before it causes trouble.', 'inspector camera locator'],
+      ['Solving a problem with a machine, pump or electronic reader.', 'equipment sewer meter'],
+      ['Using numbers to decide how much the school needs.', 'estimate water engineer']]
   ];
   const byId = id => document.getElementById(id);
   const panel = byId('career-play');
@@ -40,24 +50,38 @@
     answers.replaceChildren();
     result.replaceChildren();
     if (done) {
-      const points = cards.map((_, i) => choices.filter(v => v === i).length);
+      const points = cards.map(card => choices.reduce((total, slot, round) => {
+        const jobs = rounds[round][slot + 1][1].split(' ');
+        return total + Number(jobs.includes(card.dataset.job));
+      }, 0));
       const best = Math.max(...points);
       const winners = cards.filter((_, i) => points[i] === best);
       question.textContent = winners.length === 1 ? 'A career to explore' : 'Your interests overlap';
       const note = document.createElement('p');
       note.textContent = winners.length === 1 ? `${best} of your choices point to this job.` :
         `These jobs tied with ${best} of your five choices each. Try the activities and compare.`;
-      result.append(note, ...winners.map(card => card.cloneNode(true)));
+      result.append(note);
+      for (const card of winners) {
+        const copy = card.cloneNode(true);
+        if (winners.length <= 2) {
+          result.append(copy);
+          continue;
+        }
+        const details = document.createElement('details');
+        const summary = document.createElement('summary');
+        summary.textContent = card.querySelector('h3').textContent;
+        details.append(summary, copy);
+        result.append(details);
+      }
     } else {
       question.textContent = rounds[index][0];
-      cards.forEach((_, slot) => {
-        const role = (slot + index) % cards.length;
+      rounds[index].slice(1).forEach(([label], slot) => {
         const button = document.createElement('button');
         button.type = 'button';
-        button.textContent = rounds[index][role + 1];
-        button.setAttribute('aria-pressed', choices[index] === role);
+        button.textContent = label;
+        button.setAttribute('aria-pressed', choices[index] === slot);
         button.addEventListener('click', () => {
-          choices[index] = role;
+          choices[index] = slot;
           for (const item of answers.children) item.setAttribute('aria-pressed', item === button);
           panel.querySelector('progress').value = choices.length;
           next.disabled = false;

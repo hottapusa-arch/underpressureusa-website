@@ -5,7 +5,7 @@ from datetime import datetime, timezone
 from itertools import combinations
 from pathlib import Path
 import argparse, hashlib, json, re
-from urllib.parse import unquote, urlsplit
+from urllib.parse import quote, unquote, urlsplit
 from lxml import html
 from crawl import BASE, internal, link
 
@@ -473,6 +473,28 @@ def markdown(result):
                     + url.replace("<", "").replace(chr(96), "")[:175]
                 )
     lines += ["## Counts by check"] + [f"- {k} — {n}" for k, n in counts.most_common()]
+    broken = [
+        f for f in findings if f["kind"] in ("Internal 404/410", "External 404/410")
+    ]
+    if broken:
+        lines.append("## Broken destinations by referring page")
+        lines.append(
+            "Filtered URLs count once per page here. Open the source and check its citation before making a change. Up to 50 destinations appear below."
+        )
+        for f in broken[:50]:
+            status, sources = f["evidence"]
+            unique = sorted({urlsplit(u).path for u in sources})
+            target = f["url"]
+            label = (
+                urlsplit(target).hostname
+                + " / "
+                + urlsplit(target).path.split("/")[-1][:72]
+            )
+            label = re.sub(r"[^a-zA-Z0-9 ./_-]", "", label)
+            lines.append(f"**{status}** [{label}]({quote(target, safe=':/?&=%')})")
+            if unique:
+                paths = [f"[{quote(u)}]({BASE}{quote(u)})" for u in unique[:4]]
+                lines.append(f"{len(unique)} source page(s) · " + " · ".join(paths))
     lines += ["## Priority guides"]
     for slug in (
         "hot-tapping-water-mains",

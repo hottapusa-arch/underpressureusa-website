@@ -15,10 +15,10 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 50
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v6
         with:
           persist-credentials: false
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
       - name: Check audit logic
@@ -45,7 +45,7 @@ jobs:
           else
             echo 'Incomplete run. Inspect the failed step before relying on these results.' >> "$GITHUB_STEP_SUMMARY"
           fi
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         if: always()
         with:
           name: seo-report
@@ -53,7 +53,7 @@ jobs:
             ${{ runner.temp }}/output/report.md
             ${{ runner.temp }}/output/audit.json
           retention-days: 35
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: seo-history
           path: ${{ runner.temp }}/output/history.json

@@ -87,7 +87,7 @@ class AuditTests(unittest.TestCase):
                 if u.endswith("/deny"):
                     return 403, {}, b"", ""
                 return ok(
-                    f'<title>Water testing</title><link rel="canonical" href="{u}"><main><h1>Test</h1><h3>Gap</h3><p>'
+                    f'<title>Water testing</title><link rel="canonical" href="{u}"><main><h1>Test</h1><svg><title>Illustration</title></svg><h3>Gap</h3><p>'
                     + ("water pipe testing valve size pump " * 30)
                     + '</p><img src="/bad"><a href="/old#missing">tap</a><a href="/blocked">blocked</a><a href="https://example.org/deny">External</a></main>'
                 )
@@ -111,4 +111,5 @@ class AuditTests(unittest.TestCase):
             ]:
                 self.assertIn(check, kinds)
             self.assertNotIn("External 404/410", kinds)
+            self.assertNotIn("Multiple title", kinds)
             self.assertIn("Review first", markdown(result))

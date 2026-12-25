@@ -137,6 +137,8 @@ def analyze(folder, signals, history):
     for u, n in Counter(data["sitemap"]).items():
         if n > 1:
             flag("Repeated sitemap URL", u, n, 1)
+    for u in site - repo:
+        flag("Sitemap URL without repository page", u, "Check dynamic route", 2, 2)
     for u, r in rec.items():
         if not internal(u):
             continue
@@ -174,7 +176,7 @@ def analyze(folder, signals, history):
             '//link[translate(@rel,"CANONICAL","canonical")="canonical"]/@href'
         )
         can = link(v, cans[0]) if cans else ""
-        title = clean(d.xpath("string(//title)"))
+        title = clean(d.xpath("string(//head/title)"))
         desc = clean(" ".join(meta("description")))
         h1 = [clean(e.text_content()) for e in d.xpath("//h1")]
         topic = next(
@@ -247,7 +249,10 @@ def analyze(folder, signals, history):
                 flag("Heading jump", v, [prev, level, clean(h.text_content())], 1, 2)
             prev = level
         for k, t in [("title", title), ("description", desc)]:
-            if len(d.xpath("//title") if k == "title" else meta("description")) > 1:
+            if (
+                len(d.xpath("//head/title") if k == "title" else meta("description"))
+                > 1
+            ):
                 flag("Multiple " + k, v, t)
             if not t:
                 flag("Missing " + k, v, "", 3 if k == "title" else 2)
@@ -377,7 +382,7 @@ def analyze(folder, signals, history):
         ranked = [(u, n) for u, n in counts.most_common() if n >= 3 and u in pages]
         if len(ranked) > 1:
             flag("Shared Google query", ranked[0][0], [q, ranked], 2, 2, 2, q)
-    if set(inv for inv in data["external"] if inv not in rec):
+    if set(data["external"]).difference(rec):
         raise ValueError("External checks still running")
     delta = changes(history, seen)
     labels = history.get("labels", {})
@@ -420,10 +425,17 @@ def markdown(result):
     inv = result["inventory"]
     delta = result["history"]
     counts = Counter(f["kind"] for f in findings)
+    coverage = set(inv["sitemap"])
+    healthy = sum(
+        inv["records"].get(u, {}).get("status") == 200
+        and pages.get(u, {}).get("eligible", False)
+        for u in coverage
+    )
     lines = [
         "# UPUSA weekly search audit",
         result["date"][:10] + " UTC",
         f"**{len(pages)} live HTML pages** · {len(inv['repo'])} repository routes · {len(inv['sitemap'])} sitemap entries · {len(inv['external'])} external targets",
+        f"**{healthy} of {len(coverage)} unique sitemap URLs** returned 200 with no observed indexability conflict. Parameter views and previews can increase the live HTML count.",
         "Analytics period — "
         + (result["period"] or "No optional analytics snapshot supplied"),
         "## Movement",
@@ -461,6 +473,23 @@ def markdown(result):
                     + url.replace("<", "").replace(chr(96), "")[:175]
                 )
     lines += ["## Counts by check"] + [f"- {k} — {n}" for k, n in counts.most_common()]
+    lines += ["## Priority guides"]
+    for slug in (
+        "hot-tapping-water-mains",
+        "line-stops",
+        "line-stopping-water-mains",
+        "valve-inserts",
+        "valve-insertion-in-the-field",
+        "how-water-distribution-systems-work",
+        "how-sewer-systems-work",
+    ):
+        page = pages.get(BASE + "/" + slug)
+        if not page:
+            continue
+        stats = f"Depth {page['depth']} · {page['contextual']} contextual sources"
+        if result["period"]:
+            stats += f" · {page['query_impressions']:.0f} reported query impressions · {page['views']:.0f} views"
+        lines.append(f"- [{slug}]({BASE}/{slug}) — {stats}")
     lines += ["## Frequent redirect paths"]
     redirects = sorted(
         (f for f in findings if f["kind"] == "Linked redirect"),
@@ -468,7 +497,7 @@ def markdown(result):
     )
     for f in redirects[:5]:
         lines.append(
-            f"- {len(f['evidence'][1])} sources link to {urlsplit(f['url']).path}. Prefer {urlsplit(f['evidence'][0]).path} when updating navigation."
+            f"- {len(f['evidence'][1])} sources link to {f['url'].removeprefix(BASE)}. Prefer {f['evidence'][0].removeprefix(BASE)} when updating navigation."
         )
     lines += [
         "## Topic coverage",

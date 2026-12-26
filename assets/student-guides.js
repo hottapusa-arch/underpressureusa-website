@@ -13,9 +13,12 @@
       return;
     }
     result.textContent = ['A', 'B'].map(plan => {
+      const inputs = [...form.querySelectorAll('input[type=number][id^="cost' + plan + '"]')];
+      const count = inputs.filter(input => input.value !== '').length;
+      if (!count) return 'Plan ' + plan + ' — no amounts entered';
       const cents = i => Math.round(Number(form.querySelector('#cost' + plan + i).value) * 100);
       const balance = cents(1) + cents(2) + cents(3) - cents(4);
-      return 'Plan ' + plan + '  ' + usd.format(Math.max(0, balance) / 100);
+      return 'Plan ' + plan + '  ' + usd.format(Math.max(0, balance) / 100) + (count < inputs.length ? ' (partial)' : '');
     }).join('  •  ');
   }
   form.querySelector('button').hidden = false;

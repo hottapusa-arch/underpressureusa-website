@@ -321,6 +321,8 @@ tasks=['Read aloud. Have children draw rain and point to where it lands. Ask whe
  'For a 10 ft rise, allow 10 × 0.433 = 4.33 psi. Have students separate the effect of height from losses during flow.',
  'A rise from 50 to 75 is 25 above normal, or 25 ÷ 50 × 100 = 50%. Ask what the three readings leave unknown.',
  'At 5 mg/L and 3 million liters per day, the load is 15 kg/day. Compare the two days. Ask what we need from the inlet.']
+briefs=Path('teach.txt').read_text().splitlines()
+assert len(briefs)==len(data.splitlines())==20
 for n,r in enumerate(data.splitlines()):
  g,i=divmod(n,5);grade=grades[g];name=grade.lower().replace('–','-')+'-'+slugs[i]
  title,*terms,case,q1,q2,a1,a2,exit=r.split('|')
@@ -331,6 +333,20 @@ for n,r in enumerate(data.splitlines()):
  elif g==1:elementary()
  else:technical()
  start(True)
+ background,draw,say,ask,answer=briefs[n].split('|')
+ txt(39,135,'TEACH FIRST    /    1 OF 2     •     '+topics[i].upper(),11,'strong',sea)
+ y=para(160,'Use a board and marker during the first seven minutes on page 2. Keep the examples on paper. No water samples or site visits are needed.',11)
+ for label,body in [('Before class',background),('Draw together',draw),('Read aloud','“'+say+'”'),('Students may ask',ask),('Try this answer',answer)]:
+  y+=14
+  txt(39,y,label,14,'strong',sea)
+  y=para(y+21,body,12)
+ assert y<692,(name,y)
+ txt(39,710,'Connect to River to Tap and Back    /    Open the full journey',11,'strong',sea)
+ c.linkURL('https://underpressureusa.us/assets/riverton/'+grade.lower().replace('–','-')+'-journey.pdf',(38,74,550,96))
+ path([39,731,572,731])
+ txt(39,751,'NEXT    /    Activity, answers and exit question',10,'strong',sea)
+ c.showPage()
+ header(grade,i+1,title)
  mins=[15,20,25,30][g]
  txt(39,132,str(mins)+' minutes    /    One student sheet per learner and '+('crayons' if g<2 else 'pencils'),12,'strong',sea)
  y=para(160,'Goal   '+goals[g][i],13,'strong')
@@ -346,5 +362,5 @@ for n,r in enumerate(data.splitlines()):
  assert y<705,(n,y)
  txt(39,715,'Open the background guide   /   '+topics[i],11,'strong',sea)
  c.linkURL('https://underpressureusa.us/'+paths[i],(39,70,480,94))
- path([39,731,572,731]);txt(39,751,'UNDER PRESSURE USA     /     RIVERTON     •     Teacher copy',10,'strong',sea)
+ path([39,731,572,731]);txt(39,751,'UNDER PRESSURE USA     /     RIVERTON     •     Activity and answers    /    2 of 2',10,'strong',sea)
  c.showPage();c.save()

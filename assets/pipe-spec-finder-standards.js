@@ -28,6 +28,12 @@ function pipeCard({ product, row }) {
     makeElement('p', product.ratingLabel),
   );
 
+  if (product.id === 'ductile-tc' && row.size === 14 && row.class === 56) {
+    card.append(makeElement('p', 'Check the manufacturer. McWane lists a 0.51 in. wall for this size and class. U.S. Pipe lists 0.52 in. The bore below uses McWane dimensions.'));
+  }
+  if (product.id === 'ductile-pc' && row.size === 64) {
+    card.append(makeElement('p', 'This unlined bore uses the AMERICAN Fastite 65.67 in. outside diameter. The U.S. Pipe chart lists a different bore. Verify the approved pipe drawing before using this result.'));
+  }
   const dimensions = makeElement('dl');
   for (const [label, value] of [
     ['OD series', product.series],
@@ -53,6 +59,14 @@ function pipeCard({ product, row }) {
     const a = makeElement('a', label);
     a.href = address;
     item.append(a);
+    links.append(item);
+  }
+  if (product.id === 'ductile-pc' || product.id === 'ductile-tc') {
+    const item = makeElement('li');
+    const pressure = product.id === 'ductile-pc';
+    const link = makeElement('a', pressure ? 'AMERICAN Fastite pressure classes' : 'McWane special thickness classes');
+    link.href = pressure ? 'https://american-usa.com/products/ductile-iron-pipe-and-fittings/unrestrained-joint-pipe/fastite-joint-pipe/pressure-classes' : 'https://www.mcwaneductile.com/upl/downloads/catalog/products/dimension-weights-for-special-classes-of-ductile-iron-pipe-3e3c8d89.pdf';
+    item.append(link);
     links.append(item);
   }
   card.append(links);
